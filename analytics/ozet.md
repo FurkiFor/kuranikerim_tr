@@ -1,9 +1,9 @@
-# Zernio özeti — 2026-11-29T07:20+04:00
+# Zernio özeti — 2026-11-29T15:06+04:00
 
-## instagram @kuranikerim_tr — 967 takipçi, 194 gönderi (son 90 gün)
-- Takipçi değişimi (kayıtlı ilk gün → bugün): 9 → 967 (+958, 43 gün)
-- Ortalama: 1758.593 izlenme, 93.082 beğeni, 22.969 kaydetme, 9.17 paylaşım, 0.0 takip/video, ort. izleme 8.432 sn
-- Saat (Dubai) → ort. izlenme [gönderi]: 05:00 → 117 [1], 10:00 → 1689 [39], 12:00 → 50 [2], 13:00 → 1579 [39], 15:00 → 66 [1], 16:00 → 1196 [18], 18:00 → 1823 [26], 19:00 → 1551 [14], 20:00 → 2901 [37], 21:00 → 60 [3], 22:00 → 296 [2], 23:00 → 1227 [12]
+## instagram @kuranikerim_tr — 972 takipçi, 195 gönderi (son 90 gün)
+- Takipçi değişimi (kayıtlı ilk gün → bugün): 9 → 972 (+963, 43 gün)
+- Ortalama: 1750.687 izlenme, 92.718 beğeni, 22.882 kaydetme, 9.123 paylaşım, 0.0 takip/video, ort. izleme 8.41 sn
+- Saat (Dubai) → ort. izlenme [gönderi]: 05:00 → 117 [1], 10:00 → 1650 [40], 12:00 → 50 [2], 13:00 → 1579 [39], 15:00 → 66 [1], 16:00 → 1196 [18], 18:00 → 1823 [26], 19:00 → 1552 [14], 20:00 → 2902 [37], 21:00 → 60 [3], 22:00 → 296 [2], 23:00 → 1227 [12]
 
 | id | tarih | izl. | beğ. | kay. | paylş | 2sn | ilk satır |
 |---|---|---|---|---|---|---|---|
@@ -22,21 +22,21 @@
 
 ## tiktok @kuranikerim_tr — 1881 takipçi, 164 gönderi (son 90 gün)
 - Takipçi değişimi (kayıtlı ilk gün → bugün): 1660 → 1881 (+221, 43 gün)
-- Ortalama: 376.848 izlenme, 43.652 beğeni, 11.823 kaydetme, 2.311 paylaşım, 1.677 takip/video, ort. izleme 5.28 sn
+- Ortalama: 377.256 izlenme, 43.659 beğeni, 11.829 kaydetme, 2.311 paylaşım, 1.677 takip/video, ort. izleme 5.28 sn
 - 2. saniyede kalan izleyici: %43 · 6. saniyede: %19 · aramadan gelen pay: %10
-- Saat (Dubai) → ort. izlenme [gönderi]: 03:00 → 191 [3], 04:00 → 167 [1], 05:00 → 180 [1], 10:00 → 218 [34], 12:00 → 280 [5], 13:00 → 169 [25], 15:00 → 170 [3], 18:00 → 219 [31], 19:00 → 186 [1], 20:00 → 212 [26], 21:00 → 4268 [6], 22:00 → 199 [1], 23:00 → 334 [27]
+- Saat (Dubai) → ort. izlenme [gönderi]: 03:00 → 191 [3], 04:00 → 167 [1], 05:00 → 180 [1], 10:00 → 218 [34], 12:00 → 280 [5], 13:00 → 169 [25], 15:00 → 170 [3], 18:00 → 220 [31], 19:00 → 186 [1], 20:00 → 213 [26], 21:00 → 4268 [6], 22:00 → 199 [1], 23:00 → 335 [27]
 
 | id | tarih | izl. | beğ. | kay. | paylş | 2sn | ilk satır |
 |---|---|---|---|---|---|---|---|
 | v021 | 2026-10-23 | 24654 | 3129 | 1172 | 245 | %56 | Pişmanlığını Allah'a nasıl söylersin? Kur'an'daki  |
-| v098 | 2026-10-22 | 2027 | 234 | 68 | 8 | %60 | Aklına kötü düşünceler gelince ne dersin? Nas Sure |
-| v024 | 2026-10-19 | 1743 | 147 | 29 | 15 | %60 | Çocuğun Allah kim diye sorsa ne dersin? İhlas Sure |
-| v291 | 2026-11-16 | 1365 | 159 | 41 | 8 | %61 | Rabbinle baş başa kalacağın bir vaktin var mı? Gec |
+| v098 | 2026-10-22 | 2041 | 234 | 68 | 8 | %60 | Aklına kötü düşünceler gelince ne dersin? Nas Sure |
+| v024 | 2026-10-19 | 1745 | 147 | 29 | 15 | %60 | Çocuğun Allah kim diye sorsa ne dersin? İhlas Sure |
+| v291 | 2026-11-16 | 1368 | 160 | 42 | 8 | %61 | Rabbinle baş başa kalacağın bir vaktin var mı? Gec |
 | v291 | 2026-11-14 | 1262 | 183 | 34 | 7 | %63 | Rabbinle baş başa kalacağın bir vaktin var mı? Gec |
 | v181 | 2026-11-03 | 1190 | 230 | 49 | 7 | %56 | Allah'tan büyük bir şey istemekten çekiniyor musun |
-| v066 | 2026-10-25 | 940 | 111 | 31 | 1 | %54 | Tövbe duası | Mü'minun 118: Rabbim! Bağışla, merha |
+| v066 | 2026-10-25 | 941 | 111 | 31 | 1 | %54 | Tövbe duası | Mü'minun 118: Rabbim! Bağışla, merha |
 | v043 | 2026-10-22 | 523 | 78 | 17 | 8 | %56 | Hangi sure besmelesiz başlar? Kur'an'ın sırları: T |
-| v025 | 2026-10-19 | 503 | 63 | 8 | 3 | %54 | Günün sonunda kârda mısın, zararda mı? Asr Suresi  |
+| v025 | 2026-10-19 | 504 | 63 | 8 | 3 | %54 | Günün sonunda kârda mısın, zararda mı? Asr Suresi  |
 | v072 | 2026-10-27 | 451 | 74 | 16 | 2 | %51 | Sabrın tükendi mi? Sabır ayeti | Mearic 5: Güzel g |
 | v103 | 2026-10-25 | 384 | 51 | 9 | 0 | %60 | Biri inancından vazgeçmeni isteyince ne dersin? Ka |
 | v065 | 2026-10-25 | 371 | 40 | 4 | 2 | %35 | Üzüntü ve keder ayeti | Enbiya 88 — Hz. Yunus: onu |
