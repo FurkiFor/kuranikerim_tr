@@ -3214,7 +3214,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "10:00 tilavet kartı — Bakara 157 ('Musibete sabredenler için:'), 15,9 sn, yıldız"
+  "not": "10:00 tilavet kartı — Bakara 157 ('Musibete sabredenler için:'), 15,9 sn, yıldız",
+  "zernio_id": "6b0b9c7a3982a88923f27574",
+  "status": "scheduled"
  },
  {
   "id": "v392",
@@ -3222,7 +3224,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — A'râf 140 ('Hz. Musa milletine dedi ki:'), 10,3 sn, yıldız"
+  "not": "13:00 tilavet kartı — A'râf 140 ('Hz. Musa milletine dedi ki:'), 10,3 sn, yıldız",
+  "zernio_id": "6b0b9c7a3982a88923f27578",
+  "status": "scheduled"
  },
  {
   "id": "v405",
@@ -3230,6 +3234,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber kartı — Nahl 122 ('Allah, Hz. İbrahim için buyurdu:'), 11,4 sn, yıldız"
+  "not": "19:00 peygamber kartı — Nahl 122 ('Allah, Hz. İbrahim için buyurdu:'), 11,4 sn, yıldız",
+  "zernio_id": "6b0b9c7a5207003301e5c729",
+  "status": "scheduled"
  }
 ]
