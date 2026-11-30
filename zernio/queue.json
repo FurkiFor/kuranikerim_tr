@@ -3254,7 +3254,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı (30 Kasım haftalık kararı: 10:00 kartı 11:00'e alındı, deney) — Sâd 66 ('Bağışlanmayı umuyorsan:'), 8,8 sn, yıldız"
+  "not": "11:00 tilavet kartı (30 Kasım haftalık kararı: 10:00 kartı 11:00'e alındı, deney) — Sâd 66 ('Bağışlanmayı umuyorsan:'), 8,8 sn, yıldız",
+  "zernio_id": "6b0ced8a379ee3f659bdc293",
+  "status": "scheduled"
  },
  {
   "id": "v386",
@@ -3262,7 +3264,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — Tâhâ 42 ('Allah, Hz. Musa'ya dedi ki:'), 8,4 sn, yıldız"
+  "not": "13:00 tilavet kartı — Tâhâ 42 ('Allah, Hz. Musa'ya dedi ki:'), 8,4 sn, yıldız",
+  "zernio_id": "6b0ced8a379ee3f659bdc298",
+  "status": "scheduled"
  },
  {
   "id": "v390",
@@ -3270,6 +3274,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber sözü kartı — Meryem 36 (deney 12 'Hz. İsa dedi ki:'), 12,9 sn, yıldız"
+  "not": "19:00 peygamber sözü kartı — Meryem 36 (deney 12 'Hz. İsa dedi ki:'), 12,9 sn, yıldız",
+  "zernio_id": "6b0ced8b379ee3f659bdc29c",
+  "status": "scheduled"
  }
 ]
