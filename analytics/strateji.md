@@ -673,3 +673,27 @@ Hesaplar: Instagram **953** (dün 953, ±0 — Zernio 07:19), TikTok **1.880** (
 Dün (27 Kasım) IG 4 kart, hepsi yıldız: 10:00 v382 1.752 · 13:00 v373 1.883 · 19:00 v376 (deney 13) 1.825 · 20:30 v366 1.787 — çöküş yok (26 Kasım'da 2 çöküş vardı; 30 Kasım haftalığında 4 kart/gün çöküş oranına girer). Deney 13 dört kartta: 2.306 · 2.030 · 86 · 1.825.
 Planlanan (SABAH 28 Kasım): IG **10:00 v388** Sâd 39 · **13:00 v383** Meryem 52 · **19:00 v384** Meryem 44 (deney 12) — normal Reel, yıldız. Kart stoku 8'e inecekti → 15 yeni kart (v393–v407); açık adlı peygamber/dua ayeti havuzu tükeniyor, yeni stok teselli ağırlıklı (açık adlı 4/15).
 
+
+### Haftalık güncelleme — 30 Kasım 2026 (Pazartesi, SABAH)
+Kaynak: Zernio stats 07:19 (IG 198, TikTok 164 gönderi) · Kervly `get_youtube_insights` (7 gün) + `get_youtube_stats` (07:16). Kervly sağlıklı (son 3 günde error yok). ElevenLabs yine "subscription has a failed or incomplete payment" (1 parça, v315 hook, ~65 kredi denemesi) → yeni sesli video yok; YouTube'a 18 Kasım'dan, TikTok'a 17 Kasım'dan beri yeni gönderi yok (12. gün).
+Hesaplar: YouTube **1.110** abone / 316.685 toplam izlenme (23 Kasım 1.100 / 315.823 → +862 izlenme/hafta); IG **972** (23 Kasım 892 → +80/hafta); TikTok **1.881** (23 Kasım 1.867 → +14/hafta).
+
+**YouTube (23–27 Kasım, YouTube Analytics):** 626 izlenme, 97 izlenme dakikası, +0/−0 abone, ort. izleme 9 sn; kaynak arama 300 (%48), Shorts akışı 191 (%31). Önceki hafta (16–22 Kasım, yükleme olan iki gün dahil) 17.616 izlenme → **yeni Short olmayınca kanal Shorts akışından neredeyse tamamen düştü; izlenmenin yarısı aramadan geliyor**. 50 Short'un medyanı 2.356; telifsiz nüzul videoları (17–18 Kas, 6 video) 1.878–4.360. Tekrar paylaşım adayı: yeni yok (yeni video yok).
+
+**Instagram (23–29 Kasım, 28 kart, hepsi yıldız — 4 kart/gün düzeninin ilk haftası):** <300 kalan **4/28** (önceki hafta 11/35); medyan 1.798.
+| Slot | Kart | <300 | Çökenler | Ayakta kalanların aralığı |
+|---|---|---|---|---|
+| 10:00 | 7 | **3** | v378 230 (26 Kas), v388 268 (28 Kas), v393 201 (29 Kas) | 1.499–2.126 |
+| 13:00 | 7 | 0 | — | 1.692–1.976 |
+| 19:00 | 7 | 1 | v365 113 (26 Kas, deney 13) | 1.696–2.320 |
+| 20:30 | 7 | 0 | — | 1.582–2.064 |
+Çöken kartlarda içerik ortak değil (teslimiyet, Hz. Süleyman, musibete sabır), ort. izleme düşük değil (4,8–6,4 sn) → dağıtılmama. 10:00 son üç haftada 7'de 1(+2 sınırda) → 7'de 1 → 7'de 3; diğer üç slot bu hafta 21'de 1. Deniz yasağı ve 16:45'in kaldırılması sonrası çöküş oranı %31'den %14'e indi.
+Deney 13 ("dua + gelen cevap", 4 kart): 2.320 · 2.116 · 113 · 1.947 — medyan 2.032, haftanın medyanının (1.798) üstünde; 5 karta ulaşınca karar.
+
+Bulgular → kararlar:
+1. **IG 10:00 kartı 11:00'e alındı** (deney, 1 hafta; ≥5 kart: 10:00'de 7'de 3 çöküş, diğer slotlarda 21'de 1). 11:00 → 13:00 arası 2 sa; 19:00 → 20:30 arası 1,5 sa ve orada çöküş yok, aralık sorun görünmüyor. 7 Aralık haftalığında 11:00 çöküş oranı 10:00'ın bu haftasıyla (3/7) karşılaştırılır; düzelmezse sabah kartı kaldırılır (günde 3 kart).
+2. **4 kart/gün düzeni sürer**, 13:00 / 19:00 / 20:30 değişmez; yıldız varsayılan kalır.
+3. **Furkan'a (tekrar):** ElevenLabs ödeme hatası 15 Kasım'dan beri sürüyor; YouTube haftalık izlenmesi ~17.600'den ~630'a düştü, TikTok'a 13 gündür gönderi yok. Telifsiz meal kartının TikTok'ta denenmesi önerisi (26 Kasım) hâlâ onayında.
+4. vidIQ (format): yeni 3+ kalıp yok; IG'de kazanan şablon yine sabit sahne + tek cümle + ayet künyesi (kart iskeletimiz).
+
+Planlanan (SABAH 30 Kasım): IG **11:00 v400** Sâd 66 "Bağışlanmayı umuyorsan:" · **13:00 v386** Tâhâ 42 "Allah, Hz. Musa'ya dedi ki:" · **19:00 v390** Meryem 36 "Hz. İsa dedi ki:" (deney 12) — normal Reel, yıldız. YouTube ve TikTok boş.
