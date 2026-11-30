@@ -3247,5 +3247,29 @@
   "not": "20:30 tilavet kartı — Âl-i İmrân 46 ('Hz. Meryem'e oğlu için müjde:' beşikte konuşma), 8,9 sn, yıldız",
   "zernio_id": "6b0c13212a30346ab59c39ad",
   "status": "scheduled"
+ },
+ {
+  "id": "v400",
+  "at": "2026-11-30T11:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "11:00 tilavet kartı (30 Kasım haftalık kararı: 10:00 kartı 11:00'e alındı, deney) — Sâd 66 ('Bağışlanmayı umuyorsan:'), 8,8 sn, yıldız"
+ },
+ {
+  "id": "v386",
+  "at": "2026-11-30T13:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "13:00 tilavet kartı — Tâhâ 42 ('Allah, Hz. Musa'ya dedi ki:'), 8,4 sn, yıldız"
+ },
+ {
+  "id": "v390",
+  "at": "2026-11-30T19:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "19:00 peygamber sözü kartı — Meryem 36 (deney 12 'Hz. İsa dedi ki:'), 12,9 sn, yıldız"
  }
 ]
