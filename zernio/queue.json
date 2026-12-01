@@ -3294,7 +3294,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı (30 Kasım kararı 1, deney) — Kâf 37 ('Kalbi olana, kulak verene:'), 11,9 sn, yıldız"
+  "not": "11:00 tilavet kartı (30 Kasım kararı 1, deney) — Kâf 37 ('Kalbi olana, kulak verene:'), 11,9 sn, yıldız",
+  "zernio_id": "6b0e423872a6d1152c0cb091",
+  "status": "scheduled"
  },
  {
   "id": "v391",
@@ -3302,7 +3304,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — Kehf 84 ('Zülkarneyn için:'), 10,5 sn, yıldız"
+  "not": "13:00 tilavet kartı — Kehf 84 ('Zülkarneyn için:'), 10,5 sn, yıldız",
+  "zernio_id": "6b0e4238bd32533e165cf3f9",
+  "status": "scheduled"
  },
  {
   "id": "v404",
@@ -3310,6 +3314,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber kartı — Bakara 52 ('Hz. Musa'nın milletine:'; ust tek satıra indirildi), 11,6 sn, yıldız"
+  "not": "19:00 peygamber kartı — Bakara 52 ('Hz. Musa'nın milletine:'; ust tek satıra indirildi), 11,6 sn, yıldız",
+  "zernio_id": "6b0e4238bd32533e165cf3fd",
+  "status": "scheduled"
  }
 ]
