@@ -3287,5 +3287,29 @@
   "not": "20:30 tilavet kartı — Âl-i İmrân 89 ('Tövbe edip düzelenler için:'), 11,8 sn, yıldız",
   "zernio_id": "6b0d64cfa4e9eb957c7a3993",
   "status": "scheduled"
+ },
+ {
+  "id": "v398",
+  "at": "2026-12-01T11:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "11:00 tilavet kartı (30 Kasım kararı 1, deney) — Kâf 37 ('Kalbi olana, kulak verene:'), 11,9 sn, yıldız"
+ },
+ {
+  "id": "v391",
+  "at": "2026-12-01T13:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "13:00 tilavet kartı — Kehf 84 ('Zülkarneyn için:'), 10,5 sn, yıldız"
+ },
+ {
+  "id": "v404",
+  "at": "2026-12-01T19:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "19:00 peygamber kartı — Bakara 52 ('Hz. Musa'nın milletine:'; ust tek satıra indirildi), 11,6 sn, yıldız"
  }
 ]
