@@ -3317,5 +3317,13 @@
   "not": "19:00 peygamber kartı — Bakara 52 ('Hz. Musa'nın milletine:'; ust tek satıra indirildi), 11,6 sn, yıldız",
   "zernio_id": "6b0e4238bd32533e165cf3fd",
   "status": "scheduled"
+ },
+ {
+  "id": "v401",
+  "at": "2026-12-01T20:30:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "20:30 tilavet kartı — Secde 6 ('Kimse görmese de:'), 7,7 sn, yıldız"
  }
 ]
