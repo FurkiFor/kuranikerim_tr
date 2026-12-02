@@ -16956,7 +16956,7 @@
   ],
   "kart_metin": "Kuran okunduğu zaman ona kulak verin, dinleyin ki merhamet olunasınız",
   "sahne": "yildiz",
-  "hook": "Kur'an okunurken Allah buyuruyor:",
+  "hook": "Kur'an okunduğu zaman:",
   "tema": "Kur'an",
   "etiketler": [
    "kuran dinlemek",
@@ -16983,8 +16983,8 @@
     "metin": "Kuran okunduğu zaman ona kulak verin, dinleyin ki merhamet olunasınız"
    }
   ],
-  "ust": "Kur'an okunurken Allah buyuruyor:",
-  "not": "SABAH 28 Kasım stok kartı (81 harf, meal 69 karakter); yıldız."
+  "ust": "Kur'an okunduğu zaman:",
+  "not": "SABAH 28 Kasım stok kartı (81 harf, meal 69 karakter); yıldız. 2 Aralık: 2 satırlık ust künyeyi örttü → tek satıra indirildi."
  },
  {
   "id": "v396",
@@ -17468,5 +17468,610 @@
   ],
   "ust": "Gönlünde gizlediğin şey:",
   "not": "SABAH 28 Kasım stok kartı (55 harf, meal 57 karakter); yıldız."
+ },
+ {
+  "id": "v408",
+  "tur": "kart",
+  "sure": 26,
+  "ayet": [
+   119,
+   119
+  ],
+  "kart_metin": "Bunun üzerine onu ve beraberinde bulunanları, dolu bir gemi içinde taşıyarak kurtardık",
+  "sahne": "yildiz",
+  "hook": "Hz. Nuh 'beni kurtar' dedi. Cevap:",
+  "tema": "Hz. Nuh",
+  "etiketler": [
+   "hz. nuh",
+   "hznuh",
+   "duanın kabulü",
+   "şuara suresi",
+   "tilavet"
+  ],
+  "aciklama": "Şuarâ Suresi 119. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Bunun üzerine onu ve beraberinde bulunanları, dolu bir gemi içinde taşıyarak kurtardık",
+  "seo": {
+   "yt_baslik": "Hz. Nuh'un duasına gelen cevap | Şuarâ 119",
+   "ilk_satir": "Hz. Nuh'un duasına gelen cevap | Şuarâ 119: Bunun üzerine onu ve beraberinde bulunanları, dolu bir gemi içinde taşıyarak kurt",
+   "aciklama": "Şuarâ Suresi 119. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hz. nuh",
+    "hznuh",
+    "şuara 119"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 119,
+    "metin": "Bunun üzerine onu ve beraberinde bulunanları, dolu bir gemi içinde taşıyarak kurtardık"
+   }
+  ],
+  "ust": "Hz. Nuh 'beni kurtar' dedi. Cevap:",
+  "not": "SABAH 2 Aralık stok kartı (56 harf, meal 86 karakter); yıldız. deney 13 (dua Şuarâ 118 mealinde: 'Beni ve beraberimdeki inananları kurtar'); 19:00 adayı"
+ },
+ {
+  "id": "v409",
+  "tur": "kart",
+  "sure": 11,
+  "ayet": [
+   30,
+   30
+  ],
+  "kart_metin": "Ey milletim! Onları kovarsam, Allah'a karşı beni kim savunur? Düşünmez misiniz",
+  "sahne": "yildiz",
+  "hook": "Hz. Nuh, müminler için dedi ki:",
+  "tema": "Hz. Nuh",
+  "etiketler": [
+   "hz. nuh",
+   "hznuh",
+   "peygamber kıssaları",
+   "hud suresi",
+   "tilavet"
+  ],
+  "aciklama": "Hûd Suresi 30. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Ey milletim! Onları kovarsam, Allah'a karşı beni kim savunur? Düşünmez misiniz",
+  "seo": {
+   "yt_baslik": "Hz. Nuh müminleri kovmadı | Hûd 30",
+   "ilk_satir": "Hz. Nuh müminleri kovmadı | Hûd 30: Ey milletim! Onları kovarsam, Allah'a karşı beni kim savunur? Düşünmez misiniz",
+   "aciklama": "Hûd Suresi 30. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hz. nuh",
+    "hznuh",
+    "hud 30"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 30,
+    "metin": "Ey milletim! Onları kovarsam, Allah'a karşı beni kim savunur? Düşünmez misiniz"
+   }
+  ],
+  "ust": "Hz. Nuh, müminler için dedi ki:",
+  "not": "SABAH 2 Aralık stok kartı (83 harf, meal 78 karakter); yıldız. deney 12 (Hûd 29: 'inananları da kovacak değilim'); 19:00 adayı"
+ },
+ {
+  "id": "v410",
+  "tur": "kart",
+  "sure": 40,
+  "ayet": [
+   38,
+   38
+  ],
+  "kart_metin": "Ey milletim! Bana uyun, sizi doğru yola eriştireyim",
+  "sahne": "yildiz",
+  "hook": "Firavun ailesinden bir mümin:",
+  "tema": "Firavun ailesinden mümin",
+  "etiketler": [
+   "hz. musa",
+   "firavun",
+   "peygamber kıssaları",
+   "mümin suresi",
+   "tilavet"
+  ],
+  "aciklama": "Mü'min Suresi 38. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Ey milletim! Bana uyun, sizi doğru yola eriştireyim",
+  "seo": {
+   "yt_baslik": "Firavun ailesinden müminin sözü | Mü'min 38",
+   "ilk_satir": "Firavun ailesinden müminin sözü | Mü'min 38: Ey milletim! Bana uyun, sizi doğru yola eriştireyim",
+   "aciklama": "Mü'min Suresi 38. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hz. musa",
+    "firavun",
+    "mümin 38"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 38,
+    "metin": "Ey milletim! Bana uyun, sizi doğru yola eriştireyim"
+   }
+  ],
+  "ust": "Firavun ailesinden bir mümin:",
+  "not": "SABAH 2 Aralık stok kartı (74 harf, meal 51 karakter); yıldız. Mü'min 28: 'Firavun ailesinden olup da, inandığını gizleyen bir adam'; deney 12 ailesi; 19:00 adayı"
+ },
+ {
+  "id": "v411",
+  "tur": "kart",
+  "sure": 18,
+  "ayet": [
+   81,
+   81
+  ],
+  "kart_metin": "Rablerinin o çocuktan daha temiz ve onlara daha çok merhamet eden birini vermesini istedik",
+  "sahne": "yildiz",
+  "hook": "Hz. Musa'ya yol arkadaşı dedi ki:",
+  "tema": "Hz. Musa ve Hızır",
+  "etiketler": [
+   "hz. musa",
+   "hızır",
+   "kehf suresi",
+   "peygamber kıssaları",
+   "tilavet"
+  ],
+  "aciklama": "Kehf Suresi 81. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Rablerinin o çocuktan daha temiz ve onlara daha çok merhamet eden birini vermesini istedik",
+  "seo": {
+   "yt_baslik": "Hz. Musa ve yol arkadaşı | Kehf 81",
+   "ilk_satir": "Hz. Musa ve yol arkadaşı | Kehf 81: Rablerinin o çocuktan daha temiz ve onlara daha çok merhamet eden birini vermesini istedi",
+   "aciklama": "Kehf Suresi 81. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hz. musa",
+    "hızır",
+    "kehf 81"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 81,
+    "metin": "Rablerinin o çocuktan daha temiz ve onlara daha çok merhamet eden birini vermesini istedik"
+   }
+  ],
+  "ust": "Hz. Musa'ya yol arkadaşı dedi ki:",
+  "not": "SABAH 2 Aralık stok kartı (83 harf, meal 90 karakter); yıldız. Kehf 65-82 kıssası; 'Hızır' adı ayette geçmediği için yazılmadı; 19:00 adayı"
+ },
+ {
+  "id": "v412",
+  "tur": "kart",
+  "sure": 21,
+  "ayet": [
+   107,
+   107
+  ],
+  "kart_metin": "Biz seni ancak alemlere rahmet olarak gönderdik",
+  "sahne": "yildiz",
+  "hook": "Allah, Peygamberine buyurdu:",
+  "tema": "alemlere rahmet",
+  "etiketler": [
+   "peygamber efendimiz",
+   "rahmet",
+   "enbiya suresi",
+   "tilavet"
+  ],
+  "aciklama": "Enbiyâ Suresi 107. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Biz seni ancak alemlere rahmet olarak gönderdik",
+  "seo": {
+   "yt_baslik": "Alemlere rahmet | Peygamberimiz | Enbiyâ 107",
+   "ilk_satir": "Alemlere rahmet | Peygamberimiz | Enbiyâ 107: Biz seni ancak alemlere rahmet olarak gönderdik",
+   "aciklama": "Enbiyâ Suresi 107. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "peygamber efendimiz",
+    "rahmet",
+    "enbiya 107"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 107,
+    "metin": "Biz seni ancak alemlere rahmet olarak gönderdik"
+   }
+  ],
+  "ust": "Allah, Peygamberine buyurdu:",
+  "not": "SABAH 2 Aralık stok kartı (50 harf, meal 47 karakter); yıldız. 50 harf — kısa olabilir, render sonrası süreye bak"
+ },
+ {
+  "id": "v413",
+  "tur": "kart",
+  "sure": 43,
+  "ayet": [
+   43,
+   43
+  ],
+  "kart_metin": "Sana vahyolunana sarıl, sen, şüphesiz doğru yol üzerindesin",
+  "sahne": "yildiz",
+  "hook": "Allah, Peygamberine dedi ki:",
+  "tema": "doğru yol",
+  "etiketler": [
+   "peygamber efendimiz",
+   "doğru yol",
+   "zuhruf suresi",
+   "tilavet"
+  ],
+  "aciklama": "Zuhruf Suresi 43. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Sana vahyolunana sarıl, sen, şüphesiz doğru yol üzerindesin",
+  "seo": {
+   "yt_baslik": "Sana vahyolunana sarıl | Zuhruf 43",
+   "ilk_satir": "Sana vahyolunana sarıl | Zuhruf 43: Sana vahyolunana sarıl, sen, şüphesiz doğru yol üzerindesin",
+   "aciklama": "Zuhruf Suresi 43. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "peygamber efendimiz",
+    "doğru yol",
+    "zuhruf 43"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 43,
+    "metin": "Sana vahyolunana sarıl, sen, şüphesiz doğru yol üzerindesin"
+   }
+  ],
+  "ust": "Allah, Peygamberine dedi ki:",
+  "not": "SABAH 2 Aralık stok kartı (77 harf, meal 59 karakter); yıldız. deney 10 ailesi (günde en fazla 1)"
+ },
+ {
+  "id": "v414",
+  "tur": "kart",
+  "sure": 38,
+  "ayet": [
+   40,
+   40
+  ],
+  "kart_metin": "Doğrusu onun katımızda yakınlığı ve güzel bir istikbali vardır",
+  "sahne": "yildiz",
+  "hook": "Allah, Hz. Süleyman için buyurdu:",
+  "tema": "Hz. Süleyman",
+  "etiketler": [
+   "hz. süleyman",
+   "hzsuleyman",
+   "peygamber kıssaları",
+   "sad suresi",
+   "tilavet"
+  ],
+  "aciklama": "Sâd Suresi 40. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Doğrusu onun katımızda yakınlığı ve güzel bir istikbali vardır",
+  "seo": {
+   "yt_baslik": "Hz. Süleyman'ın Allah katındaki yeri | Sâd 40",
+   "ilk_satir": "Hz. Süleyman'ın Allah katındaki yeri | Sâd 40: Doğrusu onun katımızda yakınlığı ve güzel bir istikbali vardır",
+   "aciklama": "Sâd Suresi 40. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hz. süleyman",
+    "hzsuleyman",
+    "sad 40"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 40,
+    "metin": "Doğrusu onun katımızda yakınlığı ve güzel bir istikbali vardır"
+   }
+  ],
+  "ust": "Allah, Hz. Süleyman için buyurdu:",
+  "not": "SABAH 2 Aralık stok kartı (48 harf, meal 62 karakter); yıldız. 48 harf — kısa olabilir; Sâd 30-40 Hz. Süleyman pasajı"
+ },
+ {
+  "id": "v415",
+  "tur": "kart",
+  "sure": 37,
+  "ayet": [
+   6,
+   6
+  ],
+  "kart_metin": "Şüphesiz Biz, yakın göğü bir süsle, yıldızlarla süsledik",
+  "sahne": "yildiz",
+  "hook": "Gece gökyüzüne baktığında:",
+  "tema": "gökyüzü",
+  "etiketler": [
+   "yıldızlar",
+   "gökyüzü",
+   "saffat suresi",
+   "tilavet"
+  ],
+  "aciklama": "Sâffât Suresi 6. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Şüphesiz Biz, yakın göğü bir süsle, yıldızlarla süsledik",
+  "seo": {
+   "yt_baslik": "Yıldızlarla süslenen gök | Sâffât 6",
+   "ilk_satir": "Yıldızlarla süslenen gök | Sâffât 6: Şüphesiz Biz, yakın göğü bir süsle, yıldızlarla süsledik",
+   "aciklama": "Sâffât Suresi 6. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "yıldızlar",
+    "gökyüzü",
+    "saffat 6"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 6,
+    "metin": "Şüphesiz Biz, yakın göğü bir süsle, yıldızlarla süsledik"
+   }
+  ],
+  "ust": "Gece gökyüzüne baktığında:",
+  "not": "SABAH 2 Aralık stok kartı (61 harf, meal 56 karakter); yıldız. yıldız sahnesiyle örtüşür"
+ },
+ {
+  "id": "v416",
+  "tur": "kart",
+  "sure": 43,
+  "ayet": [
+   70,
+   70
+  ],
+  "kart_metin": "Siz ve eşleriniz, ağırlanmış olarak cennete giriniz",
+  "sahne": "yildiz",
+  "hook": "Müminlere ve eşlerine denilecek:",
+  "tema": "cennet",
+  "etiketler": [
+   "cennet",
+   "eşler",
+   "zuhruf suresi",
+   "tilavet"
+  ],
+  "aciklama": "Zuhruf Suresi 70. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Siz ve eşleriniz, ağırlanmış olarak cennete giriniz",
+  "seo": {
+   "yt_baslik": "Siz ve eşleriniz cennete | Zuhruf 70",
+   "ilk_satir": "Siz ve eşleriniz cennete | Zuhruf 70: Siz ve eşleriniz, ağırlanmış olarak cennete giriniz",
+   "aciklama": "Zuhruf Suresi 70. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "cennet",
+    "eşler",
+    "zuhruf 70"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 70,
+    "metin": "Siz ve eşleriniz, ağırlanmış olarak cennete giriniz"
+   }
+  ],
+  "ust": "Müminlere ve eşlerine denilecek:",
+  "not": "SABAH 2 Aralık stok kartı (57 harf, meal 51 karakter); yıldız. Zuhruf 68-69: 'Ey kullarım! Bugün size korku yoktur'"
+ },
+ {
+  "id": "v417",
+  "tur": "kart",
+  "sure": 76,
+  "ayet": [
+   22,
+   22
+  ],
+  "kart_metin": "İşte bu sizin işlediklerinizin karşılığıdır, çalışmalarınız şükre değer",
+  "sahne": "yildiz",
+  "hook": "Cennettekilere denilecek ki:",
+  "tema": "emeğin karşılığı",
+  "etiketler": [
+   "cennet",
+   "emek",
+   "insan suresi",
+   "tilavet"
+  ],
+  "aciklama": "İnsân Suresi 22. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "İşte bu sizin işlediklerinizin karşılığıdır, çalışmalarınız şükre değer",
+  "seo": {
+   "yt_baslik": "Çalışmalarınız şükre değer | İnsân 22",
+   "ilk_satir": "Çalışmalarınız şükre değer | İnsân 22: İşte bu sizin işlediklerinizin karşılığıdır, çalışmalarınız şükre değer",
+   "aciklama": "İnsân Suresi 22. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "cennet",
+    "emek",
+    "i̇nsan 22"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 22,
+    "metin": "İşte bu sizin işlediklerinizin karşılığıdır, çalışmalarınız şükre değer"
+   }
+  ],
+  "ust": "Cennettekilere denilecek ki:",
+  "not": "SABAH 2 Aralık stok kartı (63 harf, meal 71 karakter); yıldız. meal sonundaki 'denir' alınmadı"
+ },
+ {
+  "id": "v418",
+  "tur": "kart",
+  "sure": 3,
+  "ayet": [
+   115,
+   115
+  ],
+  "kart_metin": "Ne iyilik yaparlarsa, karşılığını bulacaklardır. Allah sakınanları bilir",
+  "sahne": "yildiz",
+  "hook": "Geceleri secde eden iyiler için:",
+  "tema": "iyilik",
+  "etiketler": [
+   "iyilik",
+   "secde",
+   "ali imran suresi",
+   "tilavet"
+  ],
+  "aciklama": "Âl-i İmrân Suresi 115. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Ne iyilik yaparlarsa, karşılığını bulacaklardır. Allah sakınanları bilir",
+  "seo": {
+   "yt_baslik": "Yapılan iyilik karşılıksız kalmaz | Âl-i İmrân 115",
+   "ilk_satir": "Yapılan iyilik karşılıksız kalmaz | Âl-i İmrân 115: Ne iyilik yaparlarsa, karşılığını bulacaklardır. Allah sakınanları bilir",
+   "aciklama": "Âl-i İmrân Suresi 115. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "iyilik",
+    "secde",
+    "al-i i̇mran 115"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 115,
+    "metin": "Ne iyilik yaparlarsa, karşılığını bulacaklardır. Allah sakınanları bilir"
+   }
+  ],
+  "ust": "Geceleri secde eden iyiler için:",
+  "not": "SABAH 2 Aralık stok kartı (83 harf, meal 72 karakter); yıldız. Âl-i İmrân 113-114: 'geceleri secdeye kapanarak…'"
+ },
+ {
+  "id": "v419",
+  "tur": "kart",
+  "sure": 22,
+  "ayet": [
+   50,
+   50
+  ],
+  "kart_metin": "Cömertçe verilmiş rızık ve mağfiret, inanan ve yararlı iş işleyenleredir",
+  "sahne": "yildiz",
+  "hook": "Bağışlanma ve rızık kimin için?",
+  "tema": "rızık ve mağfiret",
+  "etiketler": [
+   "rızık",
+   "bağışlanma",
+   "hac suresi",
+   "tilavet"
+  ],
+  "aciklama": "Hac Suresi 50. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Cömertçe verilmiş rızık ve mağfiret, inanan ve yararlı iş işleyenleredir",
+  "seo": {
+   "yt_baslik": "Cömert rızık ve mağfiret | Hac 50",
+   "ilk_satir": "Cömert rızık ve mağfiret | Hac 50: Cömertçe verilmiş rızık ve mağfiret, inanan ve yararlı iş işleyenleredir",
+   "aciklama": "Hac Suresi 50. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "rızık",
+    "bağışlanma",
+    "hac 50"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 50,
+    "metin": "Cömertçe verilmiş rızık ve mağfiret, inanan ve yararlı iş işleyenleredir"
+   }
+  ],
+  "ust": "Bağışlanma ve rızık kimin için?",
+  "not": "SABAH 2 Aralık stok kartı (79 harf, meal 72 karakter); yıldız. teselli"
+ },
+ {
+  "id": "v420",
+  "tur": "kart",
+  "sure": 3,
+  "ayet": [
+   74,
+   74
+  ],
+  "kart_metin": "Rahmetini dilediğine tahsis eder, Allah büyük, bol nimet sahibidir",
+  "sahne": "yildiz",
+  "hook": "Rahmet ve nimet Allah'ın elinde:",
+  "tema": "rahmet",
+  "etiketler": [
+   "rahmet",
+   "nimet",
+   "ali imran suresi",
+   "tilavet"
+  ],
+  "aciklama": "Âl-i İmrân Suresi 74. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Rahmetini dilediğine tahsis eder, Allah büyük, bol nimet sahibidir",
+  "seo": {
+   "yt_baslik": "Rahmetini dilediğine verir | Âl-i İmrân 74",
+   "ilk_satir": "Rahmetini dilediğine verir | Âl-i İmrân 74: Rahmetini dilediğine tahsis eder, Allah büyük, bol nimet sahibidir",
+   "aciklama": "Âl-i İmrân Suresi 74. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "rahmet",
+    "nimet",
+    "al-i i̇mran 74"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 74,
+    "metin": "Rahmetini dilediğine tahsis eder, Allah büyük, bol nimet sahibidir"
+   }
+  ],
+  "ust": "Rahmet ve nimet Allah'ın elinde:",
+  "not": "SABAH 2 Aralık stok kartı (72 harf, meal 66 karakter); yıldız. Âl-i İmrân 73: 'bol nimet Allah'ın elindedir'"
+ },
+ {
+  "id": "v421",
+  "tur": "kart",
+  "sure": 50,
+  "ayet": [
+   31,
+   31
+  ],
+  "kart_metin": "Cennet, Allah'a karşı gelmekten sakınanlara yaklaştırılır, zaten uzakta değildir",
+  "sahne": "yildiz",
+  "hook": "Cennet uzak görünüyorsa:",
+  "tema": "cennet",
+  "etiketler": [
+   "cennet",
+   "takva",
+   "kaf suresi",
+   "tilavet"
+  ],
+  "aciklama": "Kâf Suresi 31. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Cennet, Allah'a karşı gelmekten sakınanlara yaklaştırılır, zaten uzakta değildir",
+  "seo": {
+   "yt_baslik": "Cennet uzakta değildir | Kâf 31",
+   "ilk_satir": "Cennet uzakta değildir | Kâf 31: Cennet, Allah'a karşı gelmekten sakınanlara yaklaştırılır, zaten uzakta değildir",
+   "aciklama": "Kâf Suresi 31. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "cennet",
+    "takva",
+    "kaf 31"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 31,
+    "metin": "Cennet, Allah'a karşı gelmekten sakınanlara yaklaştırılır, zaten uzakta değildir"
+   }
+  ],
+  "ust": "Cennet uzak görünüyorsa:",
+  "not": "SABAH 2 Aralık stok kartı (53 harf, meal 80 karakter); yıldız. teselli"
+ },
+ {
+  "id": "v422",
+  "tur": "kart",
+  "sure": 6,
+  "ayet": [
+   127,
+   127
+  ],
+  "kart_metin": "Rablerinin katında selamet yurdu onlarındır. O, işlediklerinden ötürü onların dostudur",
+  "sahne": "yildiz",
+  "hook": "İbret alanlar için:",
+  "tema": "Allah dost",
+  "etiketler": [
+   "allah dost",
+   "selamet",
+   "enam suresi",
+   "tilavet"
+  ],
+  "aciklama": "En'âm Suresi 127. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Rablerinin katında selamet yurdu onlarındır. O, işlediklerinden ötürü onların dostudur",
+  "seo": {
+   "yt_baslik": "Allah'ın dost olduğu kimseler | En'âm 127",
+   "ilk_satir": "Allah'ın dost olduğu kimseler | En'âm 127: Rablerinin katında selamet yurdu onlarındır. O, işlediklerinden ötürü onların dost",
+   "aciklama": "En'âm Suresi 127. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "allah dost",
+    "selamet",
+    "enam 127"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 127,
+    "metin": "Rablerinin katında selamet yurdu onlarındır. O, işlediklerinden ötürü onların dostudur"
+   }
+  ],
+  "ust": "İbret alanlar için:",
+  "not": "SABAH 2 Aralık stok kartı (89 harf, meal 86 karakter); yıldız. En'âm 126: 'İbret alan kimselere ayetleri…'"
  }
 ]
