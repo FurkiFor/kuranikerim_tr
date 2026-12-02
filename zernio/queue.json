@@ -3327,5 +3327,29 @@
   "not": "20:30 tilavet kartı — Secde 6 ('Kimse görmese de:'), 7,7 sn, yıldız",
   "zernio_id": "6b0eb781fa19e839a4def8bd",
   "status": "scheduled"
+ },
+ {
+  "id": "v402",
+  "at": "2026-12-02T11:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "11:00 tilavet kartı — Bakara 163 ('Allah buyuruyor:' — tek Tanrı, merhametli), 11,7 sn, yıldız"
+ },
+ {
+  "id": "v395",
+  "at": "2026-12-02T13:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "13:00 tilavet kartı — A'râf 204 ('Kur'an okunduğu zaman:'; ust tek satıra indirildi), 10,2 sn, yıldız"
+ },
+ {
+  "id": "v406",
+  "at": "2026-12-02T19:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "19:00 peygamber kartı — En'âm 75 ('Hz. İbrahim'e gösterilen:'), 13,8 sn, yıldız"
  }
 ]
