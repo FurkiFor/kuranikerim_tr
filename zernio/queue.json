@@ -3334,7 +3334,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı — Bakara 163 ('Allah buyuruyor:' — tek Tanrı, merhametli), 11,7 sn, yıldız"
+  "not": "11:00 tilavet kartı — Bakara 163 ('Allah buyuruyor:' — tek Tanrı, merhametli), 11,7 sn, yıldız",
+  "zernio_id": "6b0f954c1864e623db0e9097",
+  "status": "scheduled"
  },
  {
   "id": "v395",
@@ -3342,7 +3344,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — A'râf 204 ('Kur'an okunduğu zaman:'; ust tek satıra indirildi), 10,2 sn, yıldız"
+  "not": "13:00 tilavet kartı — A'râf 204 ('Kur'an okunduğu zaman:'; ust tek satıra indirildi), 10,2 sn, yıldız",
+  "zernio_id": "6b0f954dd9e6720127fb576c",
+  "status": "scheduled"
  },
  {
   "id": "v406",
@@ -3350,6 +3354,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber kartı — En'âm 75 ('Hz. İbrahim'e gösterilen:'), 13,8 sn, yıldız"
+  "not": "19:00 peygamber kartı — En'âm 75 ('Hz. İbrahim'e gösterilen:'), 13,8 sn, yıldız",
+  "zernio_id": "6b0f954d1864e623db0e909d",
+  "status": "scheduled"
  }
 ]
