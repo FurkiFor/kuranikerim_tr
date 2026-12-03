@@ -3374,7 +3374,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı — Kâf 31 ('Cennet uzak görünüyorsa:'), 8,4 sn, yıldız"
+  "not": "11:00 tilavet kartı — Kâf 31 ('Cennet uzak görünüyorsa:'), 8,4 sn, yıldız",
+  "zernio_id": "6b10e239a5ba4bfc594c606e",
+  "status": "scheduled"
  },
  {
   "id": "v422",
@@ -3382,7 +3384,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — En'âm 127 ('İbret alanlar için:' — selamet yurdu, dost), 11,5 sn, yıldız"
+  "not": "13:00 tilavet kartı — En'âm 127 ('İbret alanlar için:' — selamet yurdu, dost), 11,5 sn, yıldız",
+  "zernio_id": "6b10e23aa5ba4bfc594c6075",
+  "status": "scheduled"
  },
  {
   "id": "v408",
@@ -3390,6 +3394,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 deney 13 kartı — Şuarâ 119 ('Hz. Nuh 'beni kurtar' dedi. Cevap:'), 8,3 sn, yıldız"
+  "not": "19:00 deney 13 kartı — Şuarâ 119 ('Hz. Nuh 'beni kurtar' dedi. Cevap:'), 8,3 sn, yıldız",
+  "zernio_id": "6b10e23aa45cb5bbc25b1768",
+  "status": "scheduled"
  }
 ]
