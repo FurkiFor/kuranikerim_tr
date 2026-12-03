@@ -3367,5 +3367,29 @@
   "not": "20:30 tilavet kartı — Âl-i İmrân 115 ('Geceleri secde eden iyiler için:'), 13,6 sn, yıldız",
   "zernio_id": "6b100a33410f59d0b191988e",
   "status": "scheduled"
+ },
+ {
+  "id": "v421",
+  "at": "2026-12-03T11:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "11:00 tilavet kartı — Kâf 31 ('Cennet uzak görünüyorsa:'), 8,4 sn, yıldız"
+ },
+ {
+  "id": "v422",
+  "at": "2026-12-03T13:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "13:00 tilavet kartı — En'âm 127 ('İbret alanlar için:' — selamet yurdu, dost), 11,5 sn, yıldız"
+ },
+ {
+  "id": "v408",
+  "at": "2026-12-03T19:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "19:00 deney 13 kartı — Şuarâ 119 ('Hz. Nuh 'beni kurtar' dedi. Cevap:'), 8,3 sn, yıldız"
  }
 ]
