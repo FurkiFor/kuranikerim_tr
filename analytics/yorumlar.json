@@ -10,7 +10,7 @@
   "tarih": "2026-12-02T08:20:02+0000",
   "begeni": 0,
   "yanitlanabilir": true,
-  "yanitlandi": false
+  "yanitlandi": true
  },
  {
   "platform": "instagram",
@@ -23,7 +23,7 @@
   "tarih": "2026-12-02T08:07:16+0000",
   "begeni": 0,
   "yanitlanabilir": true,
-  "yanitlandi": false
+  "yanitlandi": true
  },
  {
   "platform": "instagram",
@@ -115,18 +115,5 @@
   "begeni": 0,
   "yanitlanabilir": true,
   "yanitlandi": false
- },
- {
-  "platform": "instagram",
-  "accountId": "6ad42eb0a87940951247b3ea",
-  "postId": "18115316048273080",
-  "gonderi": "Benim dostum Allah'tır | A'râf 196: Çünkü benim dostum, Kitap'ı indiren Allah'tı",
-  "commentId": "17965015917000846",
-  "yazan": "farukyldrm18",
-  "metin": "Amin",
-  "tarih": "2026-11-25T17:45:09+0000",
-  "begeni": 0,
-  "yanitlanabilir": true,
-  "yanitlandi": true
  }
 ]
