@@ -17520,7 +17520,7 @@
   ],
   "kart_metin": "Ey milletim! Onları kovarsam, Allah'a karşı beni kim savunur? Düşünmez misiniz",
   "sahne": "yildiz",
-  "hook": "Hz. Nuh, müminler için dedi ki:",
+  "hook": "Hz. Nuh müminler için dedi ki:",
   "tema": "Hz. Nuh",
   "etiketler": [
    "hz. nuh",
@@ -17548,7 +17548,7 @@
     "metin": "Ey milletim! Onları kovarsam, Allah'a karşı beni kim savunur? Düşünmez misiniz"
    }
   ],
-  "ust": "Hz. Nuh, müminler için dedi ki:",
+  "ust": "Hz. Nuh müminler için dedi ki:",
   "not": "SABAH 2 Aralık stok kartı (83 harf, meal 78 karakter); yıldız. deney 12 (Hûd 29: 'inananları da kovacak değilim'); 19:00 adayı"
  },
  {
@@ -18073,5 +18073,46 @@
   ],
   "ust": "İbret alanlar için:",
   "not": "SABAH 2 Aralık stok kartı (89 harf, meal 86 karakter); yıldız. En'âm 126: 'İbret alan kimselere ayetleri…'"
+ },
+ {
+  "id": "v423",
+  "tur": "kart",
+  "sure": 62,
+  "ayet": [
+   4,
+   4
+  ],
+  "kart_metin": "Bu, Allah'ın dilediğine verdiği lütfüdür. Allah, büyük lütuf sahibidir",
+  "sahne": "yildiz",
+  "hook": "Cuma günü, Cuma Suresi'nden:",
+  "tema": "Cuma",
+  "etiketler": [
+   "cuma",
+   "hayırlı cumalar",
+   "cuma suresi",
+   "lütuf",
+   "tilavet"
+  ],
+  "aciklama": "Cuma Suresi 4. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Bu, Allah'ın dilediğine verdiği lütfüdür. Allah, büyük lütuf sahibidir",
+  "seo": {
+   "yt_baslik": "Cuma Suresi'nden: Allah'ın lütfu | Cuma 4",
+   "ilk_satir": "Cuma günü, Cuma Suresi'nden | Cuma 4: Bu, Allah'ın dilediğine verdiği lütfüdür. Allah, büyük lütuf sahibidir",
+   "aciklama": "Cuma Suresi 4. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "cuma suresi",
+    "cuma",
+    "cuma 4"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 4,
+    "metin": "Bu, Allah'ın dilediğine verdiği lütfüdür. Allah, büyük lütuf sahibidir"
+   }
+  ],
+  "ust": "Cuma günü, Cuma Suresi'nden:",
+  "not": "SABAH 4 Aralık deney 14 ilk kart (Cuma günü bağlamı; 82 harf, meal 70 karakter); yıldız. Cuma 9-10 kart bandını aşıyor (184/140 harf ≈ 24+ sn) → Cuma Suresi'nin bant içindeki ayeti seçildi. Cuma 2-3: 'Bu' = Peygamber gönderilmesi; Kur'an dışı söz/ilahi yok."
  }
 ]
