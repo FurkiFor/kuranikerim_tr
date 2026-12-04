@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-04T07:25+04:00",
+ "olusturma": "2026-12-04T07:45+04:00",
  "hesaplar": {
   "instagram": {
    "kullanici": "kuranikerim_tr",
@@ -12,7 +12,7 @@
    },
    "hesap_metrikleri": {
     "reach": 110443,
-    "views": 221975,
+    "views": 221977,
     "accounts_engaged": 10490,
     "total_interactions": 18111
    },
@@ -4294,14 +4294,14 @@
        "post_count": 6
       },
       {
-       "day_of_week": 1,
-       "hour": 14,
+       "day_of_week": 5,
+       "hour": 15,
        "avg_engagement": 109,
        "post_count": 3
       },
       {
-       "day_of_week": 5,
-       "hour": 15,
+       "day_of_week": 1,
+       "hour": 14,
        "avg_engagement": 109,
        "post_count": 3
       },
@@ -4348,16 +4348,16 @@
        "post_count": 1
       },
       {
-       "day_of_week": 4,
-       "hour": 19,
-       "avg_engagement": 90,
-       "post_count": 1
-      },
-      {
        "day_of_week": 0,
        "hour": 9,
        "avg_engagement": 90,
        "post_count": 7
+      },
+      {
+       "day_of_week": 4,
+       "hour": 19,
+       "avg_engagement": 90,
+       "post_count": 1
       },
       {
        "day_of_week": 4,
@@ -4546,21 +4546,21 @@
       {
        "platform": "instagram",
        "posts_per_week": 7,
-       "avg_engagement_rate": 8.95341217921863,
+       "avg_engagement_rate": 8.953412179218631,
        "avg_engagement": 5.285714285714286,
        "weeks_count": 1
       },
       {
        "platform": "instagram",
        "posts_per_week": 16,
-       "avg_engagement_rate": 7.235853970306799,
+       "avg_engagement_rate": 7.2358539703068,
        "avg_engagement": 109.875,
        "weeks_count": 1
       },
       {
        "platform": "instagram",
        "posts_per_week": 28,
-       "avg_engagement_rate": 8.419622317572173,
+       "avg_engagement_rate": 8.419622317572172,
        "avg_engagement": 130.57142857142858,
        "weeks_count": 1
       },
@@ -4574,21 +4574,21 @@
       {
        "platform": "instagram",
        "posts_per_week": 31,
-       "avg_engagement_rate": 7.256333531311121,
+       "avg_engagement_rate": 7.25633353131112,
        "avg_engagement": 98.54838709677419,
        "weeks_count": 1
       },
       {
        "platform": "instagram",
        "posts_per_week": 33,
-       "avg_engagement_rate": 7.144148114041475,
+       "avg_engagement_rate": 7.1441481140414735,
        "avg_engagement": 315,
        "weeks_count": 1
       },
       {
        "platform": "instagram",
        "posts_per_week": 35,
-       "avg_engagement_rate": 7.031254403065635,
+       "avg_engagement_rate": 7.031254403065633,
        "avg_engagement": 91.75714285714287,
        "weeks_count": 2
       }
@@ -4599,13 +4599,13 @@
       {
        "bucket_order": 0,
        "bucket_label": "0-6h",
-       "avg_pct_of_final": 64.72447263202143,
+       "avg_pct_of_final": 64.72447263202142,
        "post_count": 209
       },
       {
        "bucket_order": 1,
        "bucket_label": "6-12h",
-       "avg_pct_of_final": 75.10726681391682,
+       "avg_pct_of_final": 75.10726681391685,
        "post_count": 210
       },
       {
@@ -4617,13 +4617,13 @@
       {
        "bucket_order": 3,
        "bucket_label": "1-2d",
-       "avg_pct_of_final": 87.04986249441933,
+       "avg_pct_of_final": 87.04986249441936,
        "post_count": 207
       },
       {
        "bucket_order": 4,
        "bucket_label": "2-7d",
-       "avg_pct_of_final": 93.83415412639347,
+       "avg_pct_of_final": 93.8341541263935,
        "post_count": 205
       },
       {
@@ -8064,16 +8064,16 @@
        "post_count": 1
       },
       {
-       "day_of_week": 4,
-       "hour": 1,
-       "avg_engagement": 21,
-       "post_count": 1
-      },
-      {
        "day_of_week": 0,
        "hour": 9,
        "avg_engagement": 21,
        "post_count": 5
+      },
+      {
+       "day_of_week": 4,
+       "hour": 1,
+       "avg_engagement": 21,
+       "post_count": 1
       },
       {
        "day_of_week": 2,
@@ -8204,7 +8204,7 @@
       {
        "platform": "tiktok",
        "posts_per_week": 9,
-       "avg_engagement_rate": 12.871536912013514,
+       "avg_engagement_rate": 12.871536912013513,
        "avg_engagement": 23.77777777777778,
        "weeks_count": 1
       },
@@ -8225,7 +8225,7 @@
       {
        "platform": "tiktok",
        "posts_per_week": 32,
-       "avg_engagement_rate": 12.140004719987195,
+       "avg_engagement_rate": 12.140004719987191,
        "avg_engagement": 28.09375,
        "weeks_count": 1
       },
@@ -8239,7 +8239,7 @@
       {
        "platform": "tiktok",
        "posts_per_week": 40,
-       "avg_engagement_rate": 14.369528973601982,
+       "avg_engagement_rate": 14.369528973601984,
        "avg_engagement": 169.1,
        "weeks_count": 1
       }
@@ -8250,13 +8250,13 @@
       {
        "bucket_order": 0,
        "bucket_label": "0-6h",
-       "avg_pct_of_final": 59.69319101064367,
+       "avg_pct_of_final": 59.69319101064369,
        "post_count": 143
       },
       {
        "bucket_order": 1,
        "bucket_label": "6-12h",
-       "avg_pct_of_final": 80.67118775521779,
+       "avg_pct_of_final": 80.67118775521777,
        "post_count": 143
       },
       {
@@ -8268,13 +8268,13 @@
       {
        "bucket_order": 3,
        "bucket_label": "1-2d",
-       "avg_pct_of_final": 93.98193718824271,
+       "avg_pct_of_final": 93.9819371882427,
        "post_count": 149
       },
       {
        "bucket_order": 4,
        "bucket_label": "2-7d",
-       "avg_pct_of_final": 96.20991862263433,
+       "avg_pct_of_final": 96.20991862263432,
        "post_count": 157
       },
       {

@@ -1,4 +1,4 @@
-# Zernio özeti — 2026-12-04T07:25+04:00
+# Zernio özeti — 2026-12-04T07:45+04:00
 
 ## instagram @kuranikerim_tr — 1009 takipçi, 214 gönderi (son 90 gün)
 - Takipçi değişimi (kayıtlı ilk gün → bugün): 9 → 1009 (+1000, 48 gün)
