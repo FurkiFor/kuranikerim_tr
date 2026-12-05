@@ -3454,7 +3454,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı — Hac 50 ('Bağışlanma ve rızık kimin için?'), 11,3 sn, yıldız"
+  "not": "11:00 tilavet kartı — Hac 50 ('Bağışlanma ve rızık kimin için?'), 11,3 sn, yıldız",
+  "zernio_id": "6b1385137ba9d05d24da0f02",
+  "status": "scheduled"
  },
  {
   "id": "v416",
@@ -3462,7 +3464,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — Zuhruf 70 ('Müminlere ve eşlerine denilecek:'), 9,8 sn, yıldız"
+  "not": "13:00 tilavet kartı — Zuhruf 70 ('Müminlere ve eşlerine denilecek:'), 9,8 sn, yıldız",
+  "zernio_id": "6b1385137ba9d05d24da0f07",
+  "status": "scheduled"
  },
  {
   "id": "v411",
@@ -3470,6 +3474,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber sözü kartı — Kehf 81 ('Hz. Musa'ya yol arkadaşı dedi:'), 12,9 sn, yıldız"
+  "not": "19:00 peygamber sözü kartı — Kehf 81 ('Hz. Musa'ya yol arkadaşı dedi:'), 12,9 sn, yıldız",
+  "zernio_id": "6b1385137ba9d05d24da0f0d",
+  "status": "scheduled"
  }
 ]
