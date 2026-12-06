@@ -3524,7 +3524,9 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "20:30 açık adlı nüzul anlatımlısı — Şuarâ 52 (Hz. Musa, 'Peşini bırakmayan bir korku mu var?'), 33 sn, telifsiz (meal seslendirmeli)"
+  "not": "20:30 açık adlı nüzul anlatımlısı — Şuarâ 52 (Hz. Musa, 'Peşini bırakmayan bir korku mu var?'), 33 sn, telifsiz (meal seslendirmeli)",
+  "zernio_id": "6b15525720182af486e1a805",
+  "status": "scheduled"
  },
  {
   "id": "v438",
@@ -3532,7 +3534,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "20:30 tilavet kartı — Hicr 54 ('Hz. İbrahim meleklere dedi ki:'), 11,5 sn, yıldız"
+  "not": "20:30 tilavet kartı — Hicr 54 ('Hz. İbrahim meleklere dedi ki:'), 11,5 sn, yıldız",
+  "zernio_id": "6b15525730e95f9d14403103",
+  "status": "scheduled"
  },
  {
   "id": "v314",
@@ -3540,6 +3544,8 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "23:30 nüzul anlatımlısı — A'râf 55 ('Duanı kimse duymasın mı istiyorsun?', kapanışta 'Bu gece'), 30 sn, telifsiz"
+  "not": "23:30 nüzul anlatımlısı — A'râf 55 ('Duanı kimse duymasın mı istiyorsun?', kapanışta 'Bu gece'), 30 sn, telifsiz",
+  "zernio_id": "6b15525875a4db5909a956d8",
+  "status": "scheduled"
  }
 ]
