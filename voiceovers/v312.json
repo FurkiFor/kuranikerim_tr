@@ -1,0 +1,37 @@
+{
+ "id": "v312",
+ "voice_id": "nA7C14u2DhGhE4ZLOyGF",
+ "voice_name": "Seçkin Yiğit",
+ "model": "eleven_v4",
+ "flow_id": "h892peLUTGk7RQxnsFYp",
+ "segments": [
+  {
+   "kind": "hook",
+   "text": "Peşini bırakmayan bir korku mu var?",
+   "prompt": "[deep voice] [slowly] Peşini bırakmayan bir korku mu var?",
+   "generation_id": "6qtJQk8Q5KCX0wBt9aTM",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/xvDy0B2BsquKiTOFkcUC/6qtJQk8Q5KCX0wBt9aTM/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-06T11%3A51%3A18.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-06T11%253A51%253A18.mp3&Expires=1796565600&KeyName=assets-cdn-key-1&Signature=jag9BkOjOhs2Nz7-Njr2GCNrUPw="
+  },
+  {
+   "kind": "giris",
+   "text": "Firavun'un sihirbazları Hazreti Musa'nın Rabbine iman etti. Onlar, biz şüphesiz Rabbimize döneceğiz, dediler. Ardından Hazreti Musa'ya şöyle vahyedildi.",
+   "prompt": "[deep voice] [slowly] Firavun'un sihirbazları Hazreti Musa'nın Rabbine iman etti. Onlar, biz şüphesiz Rabbimize döneceğiz, dediler. Ardından Hazreti Musa'ya şöyle vahyedildi.",
+   "generation_id": "5cBAYPpvKDZurJnbVR0E",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/bFEUqSIa2SAVD2hpV4xI/5cBAYPpvKDZurJnbVR0E/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-06T11%3A51%3A47.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-06T11%253A51%253A47.mp3&Expires=1796565600&KeyName=assets-cdn-key-1&Signature=GG5YoKPFAlM_XhjKDv9TboQtXeA="
+  },
+  {
+   "kind": "meal",
+   "text": "Biz Musa'ya: \"Kullarımı geceleyin yola çıkar; şüphesiz takip edileceksiniz\" diye vahyettik.",
+   "prompt": "[softly] [slowly] Biz Musa'ya: Kullarımı geceleyin yola çıkar; şüphesiz takip edileceksiniz diye vahyettik.",
+   "generation_id": "Ke9WoRx3XWeAgzR3skUQ",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/VkwZyEqQj8vU0Wem80Xj/Ke9WoRx3XWeAgzR3skUQ/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bsoftly%5D%20%5Bslowl_2026-12-06T11%3A51%3A47.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bsoftly%255D%2520%255Bslowl_2026-12-06T11%253A51%253A47.mp3&Expires=1796565600&KeyName=assets-cdn-key-1&Signature=2AMm75uTXNidSiVhnGU7MOCgGm8="
+  },
+  {
+   "kind": "cta",
+   "text": "Takip edildiler; işte yakalandık diyenlere Hazreti Musa, hayır, Rabbim benimle beraberdir, dedi. Korku peşini bırakmıyorsa kendine bir daha sor:",
+   "prompt": "[deep voice] Takip edildiler; işte yakalandık diyenlere Hazreti Musa, hayır, Rabbim benimle beraberdir, dedi. Korku peşini bırakmıyorsa kendine bir daha sor:",
+   "generation_id": "c2uh8b8exjYdt14XDqlJ",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/dqGe5Bq9z0VOWxt9vXOT/c2uh8b8exjYdt14XDqlJ/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20Ta_2026-12-06T11%3A51%3A49.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520Ta_2026-12-06T11%253A51%253A49.mp3&Expires=1796565600&KeyName=assets-cdn-key-1&Signature=kQcmS7yJlld5KYbp6XtktP7XtOg="
+  }
+ ]
+}

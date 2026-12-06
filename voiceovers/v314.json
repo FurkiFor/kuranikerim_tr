@@ -1,0 +1,37 @@
+{
+ "id": "v314",
+ "voice_id": "nA7C14u2DhGhE4ZLOyGF",
+ "voice_name": "Seçkin Yiğit",
+ "model": "eleven_v4",
+ "flow_id": "CkHxs7fTPYkVLWJbov9L",
+ "segments": [
+  {
+   "kind": "hook",
+   "text": "Duanı kimse duymasın mı istiyorsun?",
+   "prompt": "[deep voice] [slowly] Duanı kimse duymasın mı istiyorsun?",
+   "generation_id": "EnDf9V2bZMpA4yTqcViU",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/z7doafJ7I5xbvRMlBxcR/EnDf9V2bZMpA4yTqcViU/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-06T11%3A51%3A56.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-06T11%253A51%253A56.mp3&Expires=1796565600&KeyName=assets-cdn-key-1&Signature=udRJ5g7ZoV2G7PZjU-0lwQo4PEs="
+  },
+  {
+   "kind": "giris",
+   "text": "A'râf Suresi'nde önce gökleri ve yeri yaratan, gündüzü gece ile bürüyen Rabbimiz anlatılır. Yaratma da emir de O'nundur. Ardından şu ayet gelir.",
+   "prompt": "[deep voice] [slowly] A'râf Suresi'nde önce gökleri ve yeri yaratan, gündüzü gece ile bürüyen Rabbimiz anlatılır. Yaratma da emir de O'nundur. Ardından şu ayet gelir.",
+   "generation_id": "HYGPzJMWWvstzq4NiEbS",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/Ydl8bXdJWB8juCET9bPj/HYGPzJMWWvstzq4NiEbS/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-06T11%3A51%3A59.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-06T11%253A51%253A59.mp3&Expires=1796565600&KeyName=assets-cdn-key-1&Signature=rcZXJ6nvfudtUGiRtjuBIox-Gp4="
+  },
+  {
+   "kind": "meal",
+   "text": "Rabbinize gönülden ve gizlice yalvarın. Doğrusu O aşırı gidenleri sevmez.",
+   "prompt": "[softly] [slowly] Rabbinize gönülden ve gizlice yalvarın. Doğrusu O aşırı gidenleri sevmez.",
+   "generation_id": "VWuYgAc1sndM3Oa363YB",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/Pvo6VVOv5zbd0eNS6WAZ/VWuYgAc1sndM3Oa363YB/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bsoftly%5D%20%5Bslowl_2026-12-06T11%3A51%3A58.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bsoftly%255D%2520%255Bslowl_2026-12-06T11%253A51%253A58.mp3&Expires=1796565600&KeyName=assets-cdn-key-1&Signature=EM3HHBEE5eADP_Qcc_71iFivYFE="
+  },
+  {
+   "kind": "cta",
+   "text": "Ayet, Rabbine gönülden ve gizlice yalvarmayı söylüyor. Bu gece duanı içinden geçiriyorsan kendine bir daha sor:",
+   "prompt": "[deep voice] Ayet, Rabbine gönülden ve gizlice yalvarmayı söylüyor. Bu gece duanı içinden geçiriyorsan kendine bir daha sor:",
+   "generation_id": "gJ4VmkqpUYSKp0BcFavC",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/28Ti4JBHQNgdOCkco0SV/gJ4VmkqpUYSKp0BcFavC/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20Ay_2026-12-06T11%3A52%3A00.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520Ay_2026-12-06T11%253A52%253A00.mp3&Expires=1796565600&KeyName=assets-cdn-key-1&Signature=k43ExlE9IxWU5L8cKiLz4A6VE24="
+  }
+ ]
+}
