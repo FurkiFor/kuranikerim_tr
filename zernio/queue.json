@@ -3494,7 +3494,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı — Zâriyât 56 ('Allah buyuruyor:'), 9,3 sn, yıldız (5 Aralık render'ı)"
+  "not": "11:00 tilavet kartı — Zâriyât 56 ('Allah buyuruyor:'), 9,3 sn, yıldız (5 Aralık render'ı)",
+  "zernio_id": "6b14d85ecdb0e28e75afb575",
+  "status": "scheduled"
  },
  {
   "id": "v425",
@@ -3502,7 +3504,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — Fussilet 8 ('Yararlı iş yapanlara:' — kesintisiz ecir), 10,2 sn, yıldız"
+  "not": "13:00 tilavet kartı — Fussilet 8 ('Yararlı iş yapanlara:' — kesintisiz ecir), 10,2 sn, yıldız",
+  "zernio_id": "6b14d85ffc4d17a097e4d7c4",
+  "status": "scheduled"
  },
  {
   "id": "v434",
@@ -3510,6 +3514,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber sözü kartı — Yûsuf 91 ('Kardeşleri Hz. Yusuf'a dedi:'), 11,1 sn, yıldız"
+  "not": "19:00 peygamber sözü kartı — Yûsuf 91 ('Kardeşleri Hz. Yusuf'a dedi:'), 11,1 sn, yıldız",
+  "zernio_id": "6b14d85f766255143bca49f5",
+  "status": "scheduled"
  }
 ]
