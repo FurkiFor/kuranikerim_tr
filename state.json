@@ -2794,12 +2794,38 @@
    "youtube": {
     "tarih": "2026-12-07T10:00:00+04:00",
     "kervly_id": "p_EDtxoMnkA0qy"
+   },
+   "tiktok": {
+    "tarih": "2026-12-07T10:00:00+04:00",
+    "zernio_id": "6b162d5f499874fe94bd8094"
    }
   },
   "v310": {
    "youtube": {
     "tarih": "2026-12-07T18:00:00+04:00",
     "kervly_id": "p_6KcQ_8Ru_QEL"
+   },
+   "tiktok": {
+    "tarih": "2026-12-07T18:00:00+04:00",
+    "zernio_id": "6b162d60f0702f98aba9c9ff"
+   }
+  },
+  "v424": {
+   "instagram": {
+    "tarih": "2026-12-07T11:00:00+04:00",
+    "zernio_id": "6b162d5fc829bfa8f8d005be"
+   }
+  },
+  "v427": {
+   "instagram": {
+    "tarih": "2026-12-07T13:00:00+04:00",
+    "zernio_id": "6b162d5f07264354d14c0390"
+   }
+  },
+  "v433": {
+   "instagram": {
+    "tarih": "2026-12-07T19:00:00+04:00",
+    "zernio_id": "6b162d60113de326b6db9c3c"
    }
   }
  }
