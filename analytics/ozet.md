@@ -1,9 +1,9 @@
-# Zernio özeti — 2026-12-06T15:01+04:00
+# Zernio özeti — 2026-12-07T07:22+04:00
 
-## instagram @kuranikerim_tr — 1027 takipçi, 223 gönderi (son 90 gün)
-- Takipçi değişimi (kayıtlı ilk gün → bugün): 9 → 1027 (+1018, 50 gün)
-- Ortalama: 1734.717 izlenme, 94.175 beğeni, 21.511 kaydetme, 8.534 paylaşım, 0.0 takip/video, ort. izleme 8.097 sn
-- Saat (Dubai) → ort. izlenme [gönderi]: 05:00 → 117 [1], 10:00 → 1660 [40], 11:00 → 1692 [7], 12:00 → 50 [2], 13:00 → 1558 [46], 15:00 → 66 [1], 16:00 → 1200 [18], 18:00 → 1825 [26], 19:00 → 1493 [21], 20:00 → 2744 [44], 21:00 → 61 [3], 22:00 → 297 [2], 23:00 → 1227 [12]
+## instagram @kuranikerim_tr — 1027 takipçi, 226 gönderi (son 90 gün)
+- Takipçi değişimi (kayıtlı ilk gün → bugün): 9 → 1027 (+1018, 51 gün)
+- Ortalama: 1743.119 izlenme, 94.332 beğeni, 21.398 kaydetme, 8.5 paylaşım, 0.0 takip/video, ort. izleme 8.089 sn
+- Saat (Dubai) → ort. izlenme [gönderi]: 05:00 → 117 [1], 10:00 → 1660 [40], 11:00 → 1891 [7], 12:00 → 50 [2], 13:00 → 1564 [47], 15:00 → 66 [1], 16:00 → 1200 [18], 18:00 → 1825 [26], 19:00 → 1511 [22], 20:00 → 2727 [45], 21:00 → 61 [3], 22:00 → 297 [2], 23:00 → 1227 [12]
 
 | id | tarih | izl. | beğ. | kay. | paylş | 2sn | ilk satır |
 |---|---|---|---|---|---|---|---|
@@ -20,11 +20,11 @@
 | v054 | 2026-10-23 | 2734 | 144 | 31 | 14 |  | Rabbişrahli duası | Taha 25-28: Hz. Musa'nın duası |
 | v047 | 2026-10-26 | 2555 | 216 | 22 | 5 |  | Herkes seni bıraktı sanıyorsan — Rabbin seni ne bı |
 
-## tiktok @kuranikerim_tr — 1884 takipçi, 164 gönderi (son 90 gün)
-- Takipçi değişimi (kayıtlı ilk gün → bugün): 1660 → 1884 (+224, 50 gün)
-- Ortalama: 401.622 izlenme, 45.323 beğeni, 12.646 kaydetme, 2.591 paylaşım, 1.762 takip/video, ort. izleme 5.221 sn
-- 2. saniyede kalan izleyici: %43 · 6. saniyede: %19 · aramadan gelen pay: %12
-- Saat (Dubai) → ort. izlenme [gönderi]: 03:00 → 192 [3], 04:00 → 167 [1], 05:00 → 181 [1], 10:00 → 221 [34], 12:00 → 287 [5], 13:00 → 173 [25], 15:00 → 170 [3], 18:00 → 225 [31], 19:00 → 186 [1], 20:00 → 223 [26], 21:00 → 4782 [6], 22:00 → 199 [1], 23:00 → 345 [27]
+## tiktok @kuranikerim_tr — 1884 takipçi, 165 gönderi (son 90 gün)
+- Takipçi değişimi (kayıtlı ilk gün → bugün): 1660 → 1884 (+224, 51 gün)
+- Ortalama: 399.515 izlenme, 45.194 beğeni, 12.582 kaydetme, 2.576 paylaşım, 1.764 takip/video, ort. izleme 5.239 sn
+- 2. saniyede kalan izleyici: %44 · 6. saniyede: %19 · aramadan gelen pay: %12
+- Saat (Dubai) → ort. izlenme [gönderi]: 03:00 → 192 [3], 05:00 → 181 [1], 10:00 → 221 [34], 12:00 → 287 [5], 13:00 → 173 [25], 15:00 → 170 [3], 18:00 → 225 [31], 19:00 → 186 [1], 20:00 → 218 [27], 21:00 → 4782 [6], 22:00 → 199 [1], 23:00 → 337 [28]
 
 | id | tarih | izl. | beğ. | kay. | paylş | 2sn | ilk satır |
 |---|---|---|---|---|---|---|---|
