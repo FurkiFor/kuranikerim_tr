@@ -1,0 +1,37 @@
+{
+ "id": "v311",
+ "voice_id": "nA7C14u2DhGhE4ZLOyGF",
+ "voice_name": "Seçkin Yiğit",
+ "model": "eleven_v4",
+ "flow_id": "E7hcsVePayjtqniHs1nL",
+ "segments": [
+  {
+   "kind": "hook",
+   "text": "Bugün çok zor bir gün mü geçiriyorsun?",
+   "prompt": "[deep voice] [slowly] Bugün çok zor bir gün mü geçiriyorsun?",
+   "generation_id": "mVaSezbcYv2LPF7ivU1V",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/MLk2RtpPtAKBQ3reZO75/mVaSezbcYv2LPF7ivU1V/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-07T11%3A45%3A44.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-07T11%253A45%253A44.mp3&Expires=1796652000&KeyName=assets-cdn-key-1&Signature=Akn5E-P4qAhPtvd-FEv9mtWs8Vw="
+  },
+  {
+   "kind": "giris",
+   "text": "Elçiler önce Hazreti İbrahim'e müjde getirdi. Sonra Lut milletine geri çevrilemeyecek bir azabın geldiğini bildirdiler. Ardından Hazreti Lut'un yanına vardılar.",
+   "prompt": "[deep voice] [slowly] Elçiler önce Hazreti İbrahim'e müjde getirdi. Sonra Lut milletine geri çevrilemeyecek bir azabın geldiğini bildirdiler. Ardından Hazreti Lut'un yanına vardılar.",
+   "generation_id": "R9RGb6MZ4oRJjAbn1u64",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/AL2fXj9r1K0E6ziHJkua/R9RGb6MZ4oRJjAbn1u64/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-07T11%3A46%3A04.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-07T11%253A46%253A04.mp3&Expires=1796652000&KeyName=assets-cdn-key-1&Signature=dqePJQZDiZf5Vqu6lB1Rh0WgOzQ="
+  },
+  {
+   "kind": "meal",
+   "text": "Elçilerimiz Lut'a gelince, onun fenasına gitti; çok sıkıldı, \"Bu çetin bir gündür\" dedi.",
+   "prompt": "[softly] [slowly] Elçilerimiz Lut'a gelince, onun fenasına gitti; çok sıkıldı, Bu çetin bir gündür dedi.",
+   "generation_id": "Jhocqiv5QtE2La5Q7KS8",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/nn1MH7EDVR9C1wJS93HQ/Jhocqiv5QtE2La5Q7KS8/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bsoftly%5D%20%5Bslowl_2026-12-07T11%3A46%3A05.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bsoftly%255D%2520%255Bslowl_2026-12-07T11%253A46%253A05.mp3&Expires=1796652000&KeyName=assets-cdn-key-1&Signature=meR8i6SqOoJMsSa7JMld5MKfSaY="
+  },
+  {
+   "kind": "cta",
+   "text": "Sonra elçiler Hazreti Lut'a, onlar sana ilişemeyecekler, dedi. Bugün sana çok ağırsa kendine bir daha sor:",
+   "prompt": "[deep voice] Sonra elçiler Hazreti Lut'a, onlar sana ilişemeyecekler, dedi. Bugün sana çok ağırsa kendine bir daha sor:",
+   "generation_id": "TULw7mzG5MTahcMLfHEy",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/uPJdoszHygnlmqcvlrmj/TULw7mzG5MTahcMLfHEy/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20So_2026-12-07T11%3A46%3A07.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520So_2026-12-07T11%253A46%253A07.mp3&Expires=1796652000&KeyName=assets-cdn-key-1&Signature=DG0Wr7I5-svJoGj6-gq67pP879U="
+  }
+ ]
+}

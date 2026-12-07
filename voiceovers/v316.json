@@ -1,0 +1,37 @@
+{
+ "id": "v316",
+ "voice_id": "nA7C14u2DhGhE4ZLOyGF",
+ "voice_name": "Seçkin Yiğit",
+ "model": "eleven_v4",
+ "flow_id": "MtIRfRvOeBR00yslLsr6",
+ "segments": [
+  {
+   "kind": "hook",
+   "text": "Sana kötülük edene iyilikle karşılık vermek zor mu?",
+   "prompt": "[deep voice] [slowly] Sana kötülük edene iyilikle karşılık vermek zor mu?",
+   "generation_id": "3oZc7QvIX90MDo90ysDY",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/ReCzsbp9UWN0BnbbC3rP/3oZc7QvIX90MDo90ysDY/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-07T11%3A46%3A08.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-07T11%253A46%253A08.mp3&Expires=1796652000&KeyName=assets-cdn-key-1&Signature=CZPCcml6BVZYZXm3-ph_LcqjZ20="
+  },
+  {
+   "kind": "giris",
+   "text": "Fussilet Suresi'nde iyilik ile kötülüğün bir olmadığı söylenir. Kötülüğü en güzel şekilde savan, düşmanının yakın bir dost gibi olduğunu görür. Ardından şu ayet gelir.",
+   "prompt": "[deep voice] [slowly] Fussilet Suresi'nde iyilik ile kötülüğün bir olmadığı söylenir. Kötülüğü en güzel şekilde savan, düşmanının yakın bir dost gibi olduğunu görür. Ardından şu ayet gelir.",
+   "generation_id": "RYIXiiqUTXefoBPlWdbl",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/8yukb19BkMelRzadefJO/RYIXiiqUTXefoBPlWdbl/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-07T11%3A46%3A11.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-07T11%253A46%253A11.mp3&Expires=1796652000&KeyName=assets-cdn-key-1&Signature=xIk6E65FM4I8yZW0GVR0ciRvUts="
+  },
+  {
+   "kind": "meal",
+   "text": "Bu, ancak sabredenlere vergidir; bu ancak o büyük hazzı tadanlara vergidir.",
+   "prompt": "[softly] [slowly] Bu, ancak sabredenlere vergidir; bu ancak o büyük hazzı tadanlara vergidir.",
+   "generation_id": "h6WoWR5yeUKw2W11MYNs",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/ASrBFJleJ5oznZfAU9Dr/h6WoWR5yeUKw2W11MYNs/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bsoftly%5D%20%5Bslowl_2026-12-07T11%3A46%3A10.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bsoftly%255D%2520%255Bslowl_2026-12-07T11%253A46%253A10.mp3&Expires=1796652000&KeyName=assets-cdn-key-1&Signature=ZXV29uXpXqehzQC1FewFMynl6Ho="
+  },
+  {
+   "kind": "cta",
+   "text": "Kötülüğü en güzel şekilde savmak ancak sabredenlere verilir. Bu gece sana ağır geliyorsa kendine bir daha sor:",
+   "prompt": "[deep voice] Kötülüğü en güzel şekilde savmak ancak sabredenlere verilir. Bu gece sana ağır geliyorsa kendine bir daha sor:",
+   "generation_id": "UTFRDu90qoOqUFtcQCQu",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/9ckbVzrkxySfFuVLTuPF/UTFRDu90qoOqUFtcQCQu/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20Ko_2026-12-07T11%3A46%3A12.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520K%25C3%25B6_2026-12-07T11%253A46%253A12.mp3&Expires=1796652000&KeyName=assets-cdn-key-1&Signature=XglVz74jnDMQ4rvKWGc_3kbwsXc="
+  }
+ ]
+}
