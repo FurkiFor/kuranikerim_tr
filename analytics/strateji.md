@@ -697,3 +697,31 @@ Bulgular → kararlar:
 4. vidIQ (format): yeni 3+ kalıp yok; IG'de kazanan şablon yine sabit sahne + tek cümle + ayet künyesi (kart iskeletimiz).
 
 Planlanan (SABAH 30 Kasım): IG **11:00 v400** Sâd 66 "Bağışlanmayı umuyorsan:" · **13:00 v386** Tâhâ 42 "Allah, Hz. Musa'ya dedi ki:" · **19:00 v390** Meryem 36 "Hz. İsa dedi ki:" (deney 12) — normal Reel, yıldız. YouTube ve TikTok boş.
+
+### Haftalık güncelleme — 7 Aralık 2026 (Pazartesi, SABAH)
+Kaynak: Zernio stats 07:22 (IG 223, TikTok gönderi verisi) · Kervly `get_youtube_insights` (7 gün) + `get_youtube_stats` (07:15). Kervly sağlıklı (son 3 günde error yok). **ElevenLabs 6 Aralık AKŞAM'dan beri yeniden çalışıyor** (bu parti 8 parça, ≈ 974 kredi, hata yok).
+Hesaplar: YouTube **1.110** abone / 317.321 toplam izlenme (30 Kasım 1.110 / 316.685 → +636 izlenme/hafta); IG **1.027** (30 Kasım 972 → +55/hafta; 2 Aralık'ta 1.000 eşiği geçildi); TikTok **1.884** (30 Kasım 1.881 → +3/hafta).
+
+**YouTube (30 Kasım–4 Aralık, YouTube Analytics):** 511 izlenme, 102 izlenme dakikası, +0/−2 abone, ort. izleme 12 sn; kaynak arama 238 (%47), Shorts akışı 156 (%31). 6 Aralık'ta 19 gün aradan sonra iki telifsiz nüzul Short'u yayınlandı: **v312 Şuarâ 52 1.173 · v314 A'râf 55 1.322** (ilk ~11–14 saat) → kanal Shorts akışına yeni videoyla hemen geri dönebiliyor. Beğeni oranı düşük (%1,8–2,6; Kasım videoları %9–25) — 1 gün dolunca tekrar bakılır.
+**TikTok:** 6 Aralık v312 100 (ort. izleme 4,7 sn, 2. sn %49), v314 119 (6,0 sn, %47) — 20 günlük boşluktan sonra TikTok dağıtımı zayıf başladı; günlük düzenle toparlanması beklenir.
+
+**Instagram (30 Kasım–6 Aralık, 28 kart, hepsi yıldız):** <300 kalan **4/28** (önceki hafta 4/28); medyan 1.812 (önceki 1.830).
+| Slot | Kart | <300 | Çökenler | Ayakta kalanların aralığı |
+|---|---|---|---|---|
+| **11:00** | 7 | **0** | — | 1.543–2.028 |
+| 13:00 | 7 | 2 | v395 196 (2 Ara), v415 65 (4 Ara) | 1.806–2.026 |
+| 19:00 | 7 | 2 | v390 202 (30 Kas), v408 274 (3 Ara, deney 13) | 1.665–1.866 |
+| 20:30 | 7 | 0 | — | 1.433–1.945 |
+10:00 → 11:00 deneyi: 10:00'da 7'de 3 çöküş (23–29 Kas) → 11:00'de 7'de 0. Çöküşler bu hafta 13:00 ve 19:00'a kaydı (ikişer); son iki haftanın toplamı 13:00 2/14, 19:00 3/14, 20:30 0/14 → tek slot eşiği (7'de 3+) aşılmadı.
+Deney 13 ("dua + gelen cevap", 5 kart): 2.334 · 2.204 · 133 · 1.966 · 274 → medyan 1.966 ama **5'te 2 çöküş** (%40; diğer kartlar ~%12).
+Deney 14 (Cuma kartı, 1 kart): v423 2.028 (11:00, haftanın en iyisi; ort. izleme 10,7 sn).
+
+Bulgular → kararlar:
+1. **IG 11:00 kalıcı** (≥5 kart: 7'de 0 çöküş, 10:00'da 7'de 3). Günde 4 kart: 11:00, 13:00, 19:00, 20:30 aynen.
+2. **Deney 13 kapandı — ayrı öncelik yok** (5 kart: medyan diğerleriyle aynı, çöküş oranı daha yüksek). "dua + cevap" kartları normal peygamber kartı gibi stoktan sırayla kullanılabilir; 19:00'a özel ayrılmaz.
+3. **Deney 14 (Cuma kartı) sürer:** Cuma günleri 11:00'de; 5 karta ulaşınca karar (sıradaki Cuma 11 Aralık; aday Cuma 1 sınırda, yoksa Cuma'ya bağlanan başka ayet seçilmez — slot normal kart alır).
+4. **Trial Reels kapalı kalır** (IG 1.027 ile artık açılabilir, ama normal Reel kartlar medyan 1.812 ile istikrarlı; trial gönderileri takipçilere gösterilmediği için takipçi büyümesini yavaşlatır; görev metnindeki 23 Ekim kararı da "normal Reel" diyor). Yeniden değerlendirme ancak normal Reel çöküş oranı 7'de 3'ü geçerse.
+5. **YouTube/TikTok normal düzene döndü** (ElevenLabs çalışıyor): günde 4 telifsiz nüzul videosu (10:00, 18:00, 20:30, 23:30). Nüzul stoku 9'a indi (v277, v281, v282, v289, v293, v311, v313, v316, v317) → 6'nın altına inince 8 yeni konu.
+6. vidIQ (format, IG/TikTok TR): sabit sahne + metin + okuma/dua kartları yine en büyük outlier'lar (Kasas 24 duası 3,2 M — vaatli "7 defa okuyan zengin olur" ilk karesi, kullanılmaz; "Duânız kabul olundu (Yunus 89)" 328 B; İnşirah sabit gül + tilavet 154 B) → kart iskeletimiz doğru, yeni deney yok.
+
+Planlanan (SABAH 7 Aralık): YouTube + TikTok **10:00 v315** En'âm 64 "Sıkıntıdan kurtulunca Rabbini unutur musun?" (30,1 sn) · **18:00 v310** Yûsuf 52 "Hakkında söylenen bir yalan mı seni yıkıyor?" (Hz. Yusuf, 33,8 sn) — telifsiz nüzul. IG **11:00 v424** İnşikâk 6 · **13:00 v427** Ra'd 29 · **19:00 v433** Yûsuf 22 — normal Reel, yıldız. 13:00 TikTok boş (≥2 gün kuralına uyan telifsiz tekrar adayı yok).

@@ -3547,5 +3547,40 @@
   "not": "23:30 nüzul anlatımlısı — A'râf 55 ('Duanı kimse duymasın mı istiyorsun?', kapanışta 'Bu gece'), 30 sn, telifsiz",
   "zernio_id": "6b15525875a4db5909a956d8",
   "status": "scheduled"
+ },
+ {
+  "id": "v315",
+  "at": "2026-12-07T10:00:00+04:00",
+  "platforms": [
+   "tiktok"
+  ]
+ },
+ {
+  "id": "v424",
+  "at": "2026-12-07T11:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ]
+ },
+ {
+  "id": "v427",
+  "at": "2026-12-07T13:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ]
+ },
+ {
+  "id": "v310",
+  "at": "2026-12-07T18:00:00+04:00",
+  "platforms": [
+   "tiktok"
+  ]
+ },
+ {
+  "id": "v433",
+  "at": "2026-12-07T19:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ]
  }
 ]
