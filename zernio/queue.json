@@ -3592,5 +3592,29 @@
   ],
   "zernio_id": "6b162d60113de326b6db9c3c",
   "status": "scheduled"
+ },
+ {
+  "id": "v311",
+  "at": "2026-12-07T20:30:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "20:30 açık adlı nüzul anlatımlısı — Hûd 77 (Hz. Lut, 'Bugün çok zor bir gün mü geçiriyorsun?'), 30,1 sn, telifsiz (meal seslendirmeli)"
+ },
+ {
+  "id": "v430",
+  "at": "2026-12-07T20:30:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "20:30 tilavet kartı — Ahzâb 47 ('Allah, Peygamberine buyurdu:' — müjdele), 10,1 sn, yıldız"
+ },
+ {
+  "id": "v316",
+  "at": "2026-12-07T23:30:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "23:30 nüzul anlatımlısı — Fussilet 35 ('Sana kötülük edene iyilikle karşılık vermek zor mu?', kapanışta 'Bu gece'), 31,0 sn, telifsiz"
  }
 ]
