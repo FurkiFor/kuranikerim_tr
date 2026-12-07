@@ -1,0 +1,37 @@
+{
+ "id": "v315",
+ "voice_id": "nA7C14u2DhGhE4ZLOyGF",
+ "voice_name": "Seçkin Yiğit",
+ "model": "eleven_v4",
+ "flow_id": "xbVDlyBVZcadkfaGud5Q",
+ "segments": [
+  {
+   "kind": "hook",
+   "text": "Sıkıntıdan kurtulunca Rabbini unutur musun?",
+   "prompt": "[deep voice] [slowly] Sıkıntıdan kurtulunca Rabbini unutur musun?",
+   "generation_id": "k8Rnga1niev0mFVbDZ8g",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/iIFgR4G8hZPAunbUtdNs/k8Rnga1niev0mFVbDZ8g/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-07T03%3A15%3A26.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-07T03%253A15%253A26.mp3&Expires=1796623200&KeyName=assets-cdn-key-1&Signature=L4D8QaFCSoBgvXc3F0m1EV4iGtM="
+  },
+  {
+   "kind": "giris",
+   "text": "Kara ve denizin karanlıklarında kalanlar, bizi kurtarırsan şükredeceğiz diye Allah'a gizli gizli yalvarır. Ardından şu ayet gelir.",
+   "prompt": "[deep voice] [slowly] Kara ve denizin karanlıklarında kalanlar, bizi kurtarırsan şükredeceğiz diye Allah'a gizli gizli yalvarır. Ardından şu ayet gelir.",
+   "generation_id": "SUFRhAHFYIGN8uFDdX8a",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/h4qL6CuR0uYlntipyADx/SUFRhAHFYIGN8uFDdX8a/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-07T03%3A15%3A45.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-07T03%253A15%253A45.mp3&Expires=1796623200&KeyName=assets-cdn-key-1&Signature=57hqdlFqDABWVsxUxat3QWR6hus="
+  },
+  {
+   "kind": "meal",
+   "text": "De ki: \"Allah sizi ondan ve her sıkıntıdan kurtarır, sonra da O'na ortak koşarsınız.",
+   "prompt": "[softly] [slowly] De ki: Allah sizi ondan ve her sıkıntıdan kurtarır, sonra da O'na ortak koşarsınız.",
+   "generation_id": "xSnmELe4rhh8z4TnGdoq",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/Js3HOBYTxem1JFvtoQ3P/xSnmELe4rhh8z4TnGdoq/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bsoftly%5D%20%5Bslowl_2026-12-07T03%3A15%3A46.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bsoftly%255D%2520%255Bslowl_2026-12-07T03%253A15%253A46.mp3&Expires=1796623200&KeyName=assets-cdn-key-1&Signature=yXRQImKE8D7FavpUT_GdY9hKFfM="
+  },
+  {
+   "kind": "cta",
+   "text": "Allah her sıkıntıdan kurtarır; ayet, kurtulunca O'na ortak koşanları anlatıyor. Bugün rahatladıysan kendine bir daha sor:",
+   "prompt": "[deep voice] Allah her sıkıntıdan kurtarır; ayet, kurtulunca O'na ortak koşanları anlatıyor. Bugün rahatladıysan kendine bir daha sor:",
+   "generation_id": "JdRZgayJeBeuCHEGnm2y",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/7W9L0lSp15gPNmjjMYsP/JdRZgayJeBeuCHEGnm2y/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20Al_2026-12-07T03%3A15%3A47.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520Al_2026-12-07T03%253A15%253A47.mp3&Expires=1796623200&KeyName=assets-cdn-key-1&Signature=-iQQluovCfvwl7vxh-NWKspdTkc="
+  }
+ ]
+}

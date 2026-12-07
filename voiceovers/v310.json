@@ -1,0 +1,37 @@
+{
+ "id": "v310",
+ "voice_id": "nA7C14u2DhGhE4ZLOyGF",
+ "voice_name": "Seçkin Yiğit",
+ "model": "eleven_v4",
+ "flow_id": "XNMqFiZXqfWpShj3eFD3",
+ "segments": [
+  {
+   "kind": "hook",
+   "text": "Hakkında söylenen bir yalan mı seni yıkıyor?",
+   "prompt": "[deep voice] [slowly] Hakkında söylenen bir yalan mı seni yıkıyor?",
+   "generation_id": "yyUSoi2sMssoAiUARReg",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/NsvIypHzbr6jUp44ppt6/yyUSoi2sMssoAiUARReg/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-07T03%3A15%3A47.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-07T03%253A15%253A47.mp3&Expires=1796623200&KeyName=assets-cdn-key-1&Signature=-CduHFF-mMsJ9mNWzouZB763kNs="
+  },
+  {
+   "kind": "giris",
+   "text": "Hükümdar Hazreti Yusuf'u çağırınca o, önce kadınlara sorulmasını istedi. Vezirin karısı, şimdi gerçek ortaya çıktı, dedi. Hazreti Yusuf şöyle konuştu.",
+   "prompt": "[deep voice] [slowly] Hükümdar Hazreti Yusuf'u çağırınca o, önce kadınlara sorulmasını istedi. Vezirin karısı, şimdi gerçek ortaya çıktı, dedi. Hazreti Yusuf şöyle konuştu.",
+   "generation_id": "LAZv65G7gjsIYNYAT9Sl",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/AvPhAQK2Pmat9CFeeVNr/LAZv65G7gjsIYNYAT9Sl/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-07T03%3A15%3A49.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-07T03%253A15%253A49.mp3&Expires=1796623200&KeyName=assets-cdn-key-1&Signature=b00YmaqLENh4mmtO6Iae-ZbhcYI="
+  },
+  {
+   "kind": "meal",
+   "text": "Yusuf, \"Maksadım, vezire, gıyabında ihanet etmediğimi, hainlerin tuzaklarını Allah'ın başarıya erdirmediğini bilmesini sağlamaktı\" dedi.",
+   "prompt": "[softly] [slowly] Yusuf, Maksadım, vezire, gıyabında ihanet etmediğimi, hainlerin tuzaklarını Allah'ın başarıya erdirmediğini bilmesini sağlamaktı dedi.",
+   "generation_id": "ecsRtDaa2VDWLT0DDfrD",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/Vce8xOcLmUff4h81XMCA/ecsRtDaa2VDWLT0DDfrD/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bsoftly%5D%20%5Bslowl_2026-12-07T03%3A15%3A49.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bsoftly%255D%2520%255Bslowl_2026-12-07T03%253A15%253A49.mp3&Expires=1796623200&KeyName=assets-cdn-key-1&Signature=z_YfjHy-0KhL4Ga6RkaA0KWKXaM="
+  },
+  {
+   "kind": "cta",
+   "text": "Gerçek ortaya çıktı; hainlerin tuzağını Allah başarıya erdirmedi. Hakkındaki yalan ağır geliyorsa kendine bir daha sor:",
+   "prompt": "[deep voice] Gerçek ortaya çıktı; hainlerin tuzağını Allah başarıya erdirmedi. Hakkındaki yalan ağır geliyorsa kendine bir daha sor:",
+   "generation_id": "VjRCePMYWmiRLQslNVDP",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/dIyslsMwvYtsOKdLERoS/VjRCePMYWmiRLQslNVDP/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20Ge_2026-12-07T03%3A15%3A50.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520Ge_2026-12-07T03%253A15%253A50.mp3&Expires=1796623200&KeyName=assets-cdn-key-1&Signature=sgjAzow2iXuYaeOzHeV2IcUlQZk="
+  }
+ ]
+}
