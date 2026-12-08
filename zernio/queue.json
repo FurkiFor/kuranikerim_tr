@@ -3622,5 +3622,53 @@
   "not": "23:30 nüzul anlatımlısı — Fussilet 35 ('Sana kötülük edene iyilikle karşılık vermek zor mu?', kapanışta 'Bu gece'), 31,0 sn, telifsiz",
   "zernio_id": "6b16a88edd6ee2dbc7144e2a",
   "status": "scheduled"
+ },
+ {
+  "id": "v293",
+  "at": "2026-12-08T10:00:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "10:00 nüzul anlatımlısı — Kasas 14 ('Yaptığın iyiliklerin boşa gittiğini mi düşünüyorsun?', Hz. Musa'ya hikmet), 35,5 sn, telifsiz"
+ },
+ {
+  "id": "v429",
+  "at": "2026-12-08T11:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "11:00 tilavet kartı — Rûm 6 ('Allah buyuruyor:' — Allah verdiği sözden caymaz), 11,8 sn, yıldız"
+ },
+ {
+  "id": "v312",
+  "at": "2026-12-08T13:00:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "13:00 TikTok tekrar paylaşım — Şuarâ 52 (ilk TT 6 Aralık 20:30), telifsiz nüzul"
+ },
+ {
+  "id": "v432",
+  "at": "2026-12-08T13:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "13:00 tilavet kartı — İnsân 11 ('Yoksulu doyuranlar için:'), 9,7 sn, yıldız"
+ },
+ {
+  "id": "v313",
+  "at": "2026-12-08T18:00:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "18:00 açık adlı nüzul anlatımlısı — Yûsuf 58 ('Seni yarı yolda bırakanlar hâlâ aklında mı?', Hz. Yusuf), 31,7 sn, telifsiz"
+ },
+ {
+  "id": "v435",
+  "at": "2026-12-08T19:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "19:00 peygamber kartı — Sâd 47 ('Seçilmiş peygamberler için:'), 9,3 sn, yıldız"
  }
 ]
