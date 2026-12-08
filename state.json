@@ -1,2902 +1,2912 @@
 {
-  "planlanan": {
-    "v001": {
-      "tarih": "2026-10-09T03:45:00+04:00",
-      "metricool_id": 391620429,
-      "not": "herkese açık yeniden yükleme; 03:10 test kopyası SELF_ONLY"
-    },
-    "v002": {
-      "tarih": "2026-10-09T03:15:00+04:00",
-      "metricool_id": 391616805
-    },
-    "v003": {
-      "tarih": "2026-10-09T10:00:00+04:00",
-      "metricool_id": 391622997,
-      "youtube": {
-        "tarih": "2026-10-09T20:15:00+04:00",
-        "metricool_id": 392186317
-      }
-    },
-    "v004": {
-      "tarih": "2026-10-09T15:00:00+04:00",
-      "metricool_id": 391623019,
-      "youtube": {
-        "tarih": "2026-10-09T20:17:00+04:00",
-        "metricool_id": 392186354
-      }
-    },
-    "v005": {
-      "tarih": "2026-10-09T18:00:00+04:00",
-      "metricool_id": 391623038,
-      "youtube": {
-        "tarih": "2026-10-09T20:19:00+04:00",
-        "metricool_id": 392186491
-      }
-    },
-    "v006": {
-      "tarih": "2026-10-11T10:00:00+04:00",
-      "metricool_id": 393092047,
-      "youtube": {
-        "tarih": "2026-10-11T10:00:00+04:00",
-        "metricool_id": 393092074
-      }
-    },
-    "v007": {
-      "tarih": "2026-10-11T15:00:00+04:00",
-      "metricool_id": 393092106,
-      "youtube": {
-        "tarih": "2026-10-11T15:00:00+04:00",
-        "metricool_id": 393092133
-      }
-    },
-    "v008": {
-      "tarih": "2026-10-11T18:00:00+04:00",
-      "metricool_id": 393092153,
-      "youtube": {
-        "tarih": "2026-10-11T18:00:00+04:00",
-        "metricool_id": 393092171
-      }
-    },
-    "v009": {
-      "tarih": "2026-10-13T10:00:00+04:00",
-      "metricool_id": 394593502,
-      "youtube": {
-        "tarih": "2026-10-13T10:00:00+04:00",
-        "metricool_id": 394593516
-      }
-    },
-    "v010": {
-      "tarih": "2026-10-13T15:00:00+04:00",
-      "metricool_id": 394784404,
-      "youtube": {
-        "tarih": "2026-10-13T15:00:00+04:00",
-        "metricool_id": 394784498
-      },
-      "not": "13 Ekim 14:06 v3 (vektör animasyon, dfki, fon müziği) videoyla güncellendi"
-    },
-    "v011": {
-      "tarih": "2026-10-13T18:00:00+04:00",
-      "metricool_id": 394784535,
-      "youtube": {
-        "tarih": "2026-10-13T18:00:00+04:00",
-        "metricool_id": 394784577
-      },
-      "not": "13 Ekim 14:06 v3 (vektör animasyon, dfki, fon müziği) videoyla güncellendi"
-    },
-    "v012": {
-      "tarih": "2026-10-14T10:00:00+04:00",
-      "metricool_id": 395544164,
-      "youtube": {
-        "tarih": "2026-10-15T01:39:00+04:00",
-        "kervly_id": "p_XEWimBh5SNy3",
-        "url": "https://www.youtube.com/shorts/ZHDcirmnREk",
-        "not": "Metricool limiti nedeniyle 14 Ekim gönderisi düştü; Kervly ile yayınlandı"
-      },
-      "tiktok": {
-        "tarih": "2026-10-18T23:00:00+04:00",
-        "zernio_id": "6ad4e53031dcaf44a1c30bc1"
-      },
-      "instagram": {
-        "tarih": "2026-10-18T23:00:00+04:00",
-        "zernio_id": "6ad4e53031dcaf44a1c30bc1"
-      }
-    },
-    "v013": {
-      "tarih": "2026-10-14T15:00:00+04:00",
-      "metricool_id": 395544210,
-      "youtube": {
-        "tarih": "2026-10-15T15:00:00+04:00",
-        "kervly_id": "p_MeQJ5ehoFtBH"
-      },
-      "tiktok": {
-        "tarih": "2026-10-19T21:00:00+04:00",
-        "zernio_id": "6ad4e533656c8046ffd908f5"
-      },
-      "instagram": {
-        "tarih": "2026-10-19T21:00:00+04:00",
-        "zernio_id": "6ad4e533656c8046ffd908f5"
-      }
-    },
-    "v014": {
-      "tarih": "2026-10-14T18:00:00+04:00",
-      "metricool_id": 395544246,
-      "youtube": {
-        "tarih": "2026-10-15T18:00:00+04:00",
-        "kervly_id": "p_1I26e92eTX1z"
-      },
-      "tiktok_iptal": {
-        "tarih": "2026-10-21T21:00:00+04:00",
-        "zernio_id": "6ad4e53555f71120991c3258"
-      },
-      "instagram_iptal": {
-        "tarih": "2026-10-21T21:00:00+04:00",
-        "zernio_id": "6ad4e53555f71120991c3258"
-      },
-      "tiktok": {
-        "tarih": "2026-10-21T21:00:00+04:00",
-        "zernio_id": "6ad8400075743c53b95ad52b"
-      },
-      "instagram": {
-        "tarih": "2026-10-21T21:00:00+04:00",
-        "zernio_id": "6ad8400075743c53b95ad52b"
-      }
-    },
-    "v015": {
-      "tiktok": {
-        "tarih": "2026-10-19T12:00:00+04:00",
-        "zernio_id": "6ad4e53246b2f868fecfa7be"
-      },
-      "youtube": {
-        "tarih": "2026-10-15T10:00:00+04:00",
-        "kervly_id": "p_gE239rDShOex"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-15T10:00:00+04:00",
-        "kervly_id": "p_EiAxK0_QF7W4",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "instagram": {
-        "tarih": "2026-10-19T12:00:00+04:00",
-        "zernio_id": "6ad4e53246b2f868fecfa7be"
-      }
-    },
-    "v016": {
-      "tiktok": {
-        "tarih": "2026-10-20T21:00:00+04:00",
-        "zernio_id": "6ad4e5348da0840ae24afcbe"
-      },
-      "youtube": {
-        "tarih": "2026-10-16T10:00:00+04:00",
-        "kervly_id": "p_w0rsru_U6L-g"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-16T10:00:00+04:00",
-        "kervly_id": "p_N9IXgdL_Ptel",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "instagram": {
-        "tarih": "2026-10-20T21:00:00+04:00",
-        "zernio_id": "6ad4e5348da0840ae24afcbe"
-      }
-    },
-    "v017": {
-      "tiktok": {
-        "tarih": "2026-10-20T12:00:00+04:00",
-        "zernio_id": "6ad4e533b15ebd20ede7a8fc"
-      },
-      "youtube": {
-        "tarih": "2026-10-16T15:00:00+04:00",
-        "kervly_id": "p_B39YPJAIWZ8w"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-16T15:00:00+04:00",
-        "kervly_id": "p_o9Fm9kGHw_1y",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "instagram": {
-        "tarih": "2026-10-20T12:00:00+04:00",
-        "zernio_id": "6ad4e533b15ebd20ede7a8fc"
-      }
-    },
-    "v018": {
-      "tiktok": {
-        "tarih": "2026-10-21T13:00:00+04:00",
-        "zernio_id": "6ad8333b4d987ef9ef514d10"
-      },
-      "youtube": {
-        "tarih": "2026-10-16T18:00:00+04:00",
-        "kervly_id": "p_GZfJKQXFaOP7"
-      }
-    },
-    "v019": {
-      "tiktok": {
-        "tarih": "2026-10-18T21:00:00+04:00",
-        "zernio_id": "6ad4e5349f9f9f8fb7d2bc3f"
-      },
-      "youtube": {
-        "tarih": "2026-10-17T10:00:00+04:00",
-        "kervly_id": "p_5b91PBu8JSVw"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-17T10:00:00+04:00",
-        "kervly_id": "p_OwO5bHiQ8mD-",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "instagram": {
-        "tarih": "2026-10-18T21:00:00+04:00",
-        "zernio_id": "6ad4e5349f9f9f8fb7d2bc3f"
-      }
-    },
-    "v020": {
-      "youtube": {
-        "tarih": "2026-10-17T15:00:00+04:00",
-        "kervly_id": "p_ccS1XW8drZZW"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-17T15:00:00+04:00",
-        "kervly_id": "p_96JUaVGOQ09O",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "tiktok_iptal": {
-        "tarih": "2026-10-24T12:00:00+04:00",
-        "zernio_id": "6ad4e537aac78fc19eee0804"
-      },
-      "instagram_iptal": {
-        "tarih": "2026-10-24T12:00:00+04:00",
-        "zernio_id": "6ad4e537aac78fc19eee0804"
-      },
-      "tiktok": {
-        "tarih": "2026-10-24T12:00:00+04:00",
-        "zernio_id": "6ad8400275743c53b95ad53c"
-      }
-    },
-    "v021": {
-      "youtube": {
-        "tarih": "2026-10-17T18:00:00+04:00",
-        "kervly_id": "p_2YaoUZhbbUMD"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-17T18:00:00+04:00",
-        "kervly_id": "p_szk9KwrE6D9K",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "tiktok_iptal": {
-        "tarih": "2026-10-23T21:00:00+04:00",
-        "zernio_id": "6ad4e5378bf2697e5f7988d0"
-      },
-      "instagram_iptal": {
-        "tarih": "2026-10-23T21:00:00+04:00",
-        "zernio_id": "6ad4e5378bf2697e5f7988d0"
-      },
-      "tiktok": {
-        "tarih": "2026-10-23T21:00:00+04:00",
-        "zernio_id": "6ad84002114d4a0dec3cf817"
-      }
-    },
-    "v022": {
-      "youtube": {
-        "tarih": "2026-10-18T10:00:00+04:00",
-        "kervly_id": "p_rDXcZpPgb66b"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-18T10:00:00+04:00",
-        "kervly_id": "p_oJIbB-x7VGWw",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "tiktok_iptal": {
-        "tarih": "2026-10-22T21:00:00+04:00",
-        "zernio_id": "6ad4e536d3a6de139adeefd8"
-      },
-      "instagram_iptal": {
-        "tarih": "2026-10-22T21:00:00+04:00",
-        "zernio_id": "6ad4e536d3a6de139adeefd8"
-      },
-      "tiktok": {
-        "tarih": "2026-10-22T21:00:00+04:00",
-        "zernio_id": "6ad8400106d80db284acdc07"
-      }
-    },
-    "v043": {
-      "youtube": {
-        "tarih": "2026-10-18T15:00:00+04:00",
-        "kervly_id": "p_hzNEE9hxO6k8"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-18T15:00:00+04:00",
-        "kervly_id": "p_aqrVBS2-LvIv",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "tiktok_iptal": {
-        "tarih": "2026-10-22T12:00:00+04:00",
-        "zernio_id": "6ad4e535b302b725a3b07abc"
-      },
-      "instagram_iptal": {
-        "tarih": "2026-10-22T12:00:00+04:00",
-        "zernio_id": "6ad4e535b302b725a3b07abc"
-      },
-      "tiktok": {
-        "tarih": "2026-10-22T12:00:00+04:00",
-        "zernio_id": "6ad8400075743c53b95ad534"
-      }
-    },
-    "v023": {
-      "youtube": {
-        "tarih": "2026-10-18T18:00:00+04:00",
-        "kervly_id": "p_Mfe7_8eWIT0x"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-18T18:00:00+04:00",
-        "kervly_id": "p_5PDXSvsT3div",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "tiktok_iptal": {
-        "tarih": "2026-10-23T12:00:00+04:00",
-        "zernio_id": "6ad4e536bbf50a789d5288f0"
-      },
-      "instagram_iptal": {
-        "tarih": "2026-10-23T12:00:00+04:00",
-        "zernio_id": "6ad4e536bbf50a789d5288f0"
-      },
-      "tiktok": {
-        "tarih": "2026-10-23T12:00:00+04:00",
-        "zernio_id": "6ad8400106d80db284acdc0b"
-      }
-    },
-    "v024": {
-      "tiktok": {
-        "tarih": "2026-10-19T10:00:00+04:00",
-        "zernio_id": "6ad4e531b32d41ed7cd36542"
-      },
-      "youtube": {
-        "tarih": "2026-10-19T10:00:00+04:00",
-        "kervly_id": "p_fZhmjS5uS0Z_"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-19T10:00:00+04:00",
-        "kervly_id": "p_fe9NSaxVdg4V",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "instagram": {
-        "tarih": "2026-10-19T10:00:00+04:00",
-        "zernio_id": "6ad4e531b32d41ed7cd36542"
-      }
-    },
-    "v025": {
-      "tiktok": {
-        "tarih": "2026-10-19T20:00:00+04:00",
-        "zernio_id": "6ad4e5326ddc0248f07d1331"
-      },
-      "youtube": {
-        "tarih": "2026-10-19T20:00:00+04:00",
-        "kervly_id": "p_E6E8dQpDmZNu"
-      },
-      "tiktok_kervly_hata": {
-        "tarih": "2026-10-19T15:00:00+04:00",
-        "kervly_id": "p_UWRcDzITe4ht",
-        "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
-      },
-      "instagram": {
-        "tarih": "2026-10-19T20:00:00+04:00",
-        "zernio_id": "6ad4e5326ddc0248f07d1331"
-      }
-    },
-    "v045": {
-      "tiktok": {
-        "tarih": "2026-10-18T20:33:00+04:00",
-        "zernio_id": "6ad4e510ec364a70f347e488"
-      },
-      "instagram": {
-        "tarih": "2026-10-18T20:33:00+04:00",
-        "zernio_id": "6ad4e510ec364a70f347e488"
-      },
-      "youtube": {
-        "tarih": "2026-10-18T20:33:00+04:00",
-        "kervly_id": "p_wMQEQtKbIx7K"
-      }
-    },
-    "v046": {
-      "youtube": {
-        "tarih": "2026-10-19T13:00:00+04:00",
-        "kervly_id": "p_qSs_FUpRvbQ-"
-      },
-      "tiktok": {
-        "tarih": "2026-10-19T13:00:00+04:00",
-        "zernio_id": "6ad539993e416f103ec078fe"
-      },
-      "instagram": {
-        "tarih": "2026-10-19T13:00:00+04:00",
-        "zernio_id": "6ad539993e416f103ec078fe"
-      }
-    },
-    "v048": {
-      "youtube": {
-        "tarih": "2026-10-19T23:30:00+04:00",
-        "kervly_id": "p_suiabrux1JLM"
-      },
-      "tiktok": {
-        "tarih": "2026-10-19T23:30:00+04:00",
-        "zernio_id": "6ad539993e416f103ec07909"
-      },
-      "instagram": {
-        "tarih": "2026-10-19T23:30:00+04:00",
-        "zernio_id": "6ad539993e416f103ec07909"
-      }
-    },
-    "v053": {
-      "youtube": {
-        "tarih": "2026-10-19T18:00:00+04:00",
-        "kervly_id": "p_ZLzRvApHL667"
-      },
-      "tiktok": {
-        "tarih": "2026-10-19T18:00:00+04:00",
-        "zernio_id": "6ad59301879c86d73ea5915c"
-      },
-      "instagram": {
-        "tarih": "2026-10-19T18:00:00+04:00",
-        "zernio_id": "6ad59301879c86d73ea5915c"
-      }
-    },
-    "v062": {
-      "youtube": {
-        "tarih": "2026-10-20T10:00:00+04:00",
-        "kervly_id": "p_2wWC0FqHHi5n"
-      },
-      "tiktok": {
-        "tarih": "2026-10-28T13:00:00+04:00",
-        "zernio_id": "6ae16c47fdf9d6c5624829ce"
-      },
-      "instagram": {
-        "tarih": "2026-10-20T10:00:00+04:00",
-        "zernio_id": "6ad6e129b3d3065037928309"
-      }
-    },
-    "v049": {
-      "youtube": {
-        "tarih": "2026-10-20T13:00:00+04:00",
-        "kervly_id": "p_nwxgq-CursVm"
-      },
-      "tiktok": {
-        "tarih": "2026-10-20T13:00:00+04:00",
-        "zernio_id": "6ad6e1296f0e5fa2b2728a5e"
-      },
-      "instagram": {
-        "tarih": "2026-10-23T20:30:00+04:00",
-        "zernio_id": "6adb4a31816a5e215c6152ab"
-      }
-    },
-    "v055": {
-      "youtube": {
-        "tarih": "2026-10-20T18:00:00+04:00",
-        "kervly_id": "p_x7bOC0nY3eC4"
-      },
-      "tiktok": {
-        "tarih": "2026-10-20T18:00:00+04:00",
-        "zernio_id": "6ad6e12a6f0e5fa2b2728a64"
-      },
-      "instagram": {
-        "tarih": "2026-10-24T13:00:00+04:00",
-        "zernio_id": "6adc27a522e55297ad86cb7a"
-      }
-    },
-    "v065": {
-      "youtube": {
-        "tarih": "2026-10-20T20:30:00+04:00",
-        "kervly_id": "p_ksSf391JIyzo"
-      },
-      "tiktok": {
-        "tarih": "2026-10-25T13:00:00+04:00",
-        "zernio_id": "6add795a31e71d0c7a5cc4e2"
-      },
-      "instagram": {
-        "tarih": "2026-10-20T20:30:00+04:00",
-        "zernio_id": "6ad757b4700b7183ef334513"
-      }
-    },
-    "v058": {
-      "youtube": {
-        "tarih": "2026-10-20T23:30:00+04:00",
-        "kervly_id": "p_jC_3IlkTbX3f"
-      },
-      "tiktok": {
-        "tarih": "2026-10-20T23:30:00+04:00",
-        "zernio_id": "6ad757b4700b7183ef334519"
-      },
-      "instagram": {
-        "tarih": "2026-10-23T10:00:00+04:00",
-        "zernio_id": "6adad33676559621cd301470"
-      }
-    },
-    "v061": {
-      "youtube": {
-        "tarih": "2026-10-21T10:00:00+04:00",
-        "kervly_id": "p_B0aA95e-Sp7D"
-      },
-      "tiktok": {
-        "tarih": "2026-10-21T10:00:00+04:00",
-        "zernio_id": "6ad831101917040bc3af0243"
-      },
-      "instagram": {
-        "tarih": "2026-10-21T10:00:00+04:00",
-        "zernio_id": "6ad831101917040bc3af0243"
-      }
-    },
-    "v051": {
-      "youtube": {
-        "tarih": "2026-10-21T13:00:00+04:00",
-        "kervly_id": "p_Ia_PRCZMhsBA"
-      },
-      "instagram": {
-        "tarih": "2026-10-23T13:00:00+04:00",
-        "zernio_id": "6adad33600bc86429b5dbdb9"
-      }
-    },
-    "v054": {
-      "youtube": {
-        "tarih": "2026-10-21T18:00:00+04:00",
-        "kervly_id": "p_pU89j_qw8Aqc"
-      },
-      "instagram": {
-        "tarih": "2026-10-23T18:00:00+04:00",
-        "zernio_id": "6adad33600bc86429b5dbdbd"
-      }
-    },
-    "v097": {
-      "youtube": {
-        "tarih": "2026-10-21T20:30:00+04:00",
-        "kervly_id": "p_EegfJoVu2wm8"
-      },
-      "tiktok": {
-        "tarih": "2026-10-21T20:30:00+04:00",
-        "zernio_id": "6ad8ab1b4f28fa9bdfc83e6a"
-      },
-      "instagram": {
-        "tarih": "2026-10-21T20:30:00+04:00",
-        "zernio_id": "6ad8ab1b4f28fa9bdfc83e6a"
-      }
-    },
-    "v083": {
-      "youtube": {
-        "tarih": "2026-10-21T23:30:00+04:00",
-        "kervly_id": "p_fGSIOC5akwRy"
-      },
-      "instagram": {
-        "tarih": "2026-10-23T23:30:00+04:00",
-        "zernio_id": "6adb4a32816a5e215c6152bb"
-      }
-    },
-    "v067": {
-      "youtube": {
-        "tarih": "2026-10-22T10:00:00+04:00",
-        "kervly_id": "p_NCkYR_678hFW"
-      },
-      "tiktok": {
-        "tarih": "2026-10-27T13:00:00+04:00",
-        "zernio_id": "6ae01e57a067591e4dc6db81"
-      },
-      "instagram": {
-        "tarih": "2026-10-22T15:00:00+04:00",
-        "zernio_id": "6ad9d651e11ecfaa1f301221"
-      }
-    },
-    "v076": {
-      "youtube": {
-        "tarih": "2026-10-22T18:00:00+04:00",
-        "kervly_id": "p_G3QsNGWBtGoA"
-      },
-      "tiktok": {
-        "tarih": "2026-10-22T18:00:00+04:00",
-        "zernio_id": "6ad985469ef3b9b670bbc31e"
-      }
-    },
-    "v098": {
-      "youtube": {
-        "tarih": "2026-10-22T23:30:00+04:00",
-        "kervly_id": "p_Vu_EDQ_nT8W-"
-      },
-      "tiktok": {
-        "tarih": "2026-10-22T23:30:00+04:00",
-        "zernio_id": "6ad987dddd59c78a5782f976"
-      }
-    },
-    "v052": {
-      "instagram": {
-        "tarih": "2026-10-22T16:00:00+04:00",
-        "zernio_id": "6ad9d651e11ecfaa1f301228"
-      }
-    },
-    "v090": {
-      "instagram_iptal": {
-        "tarih": "2026-10-22T18:00:00+04:00",
-        "zernio_id": "6ad988efed658e60f596a90c"
-      },
-      "instagram": {
-        "tarih": "2026-10-22T18:00:00+04:00",
-        "zernio_id": "6ad9d651ab124936c560a002"
-      }
-    },
-    "v038": {
-      "youtube": {
-        "tarih": "2026-10-22T20:30:00+04:00",
-        "kervly_id": "p_3rS6lGigipTr"
-      },
-      "tiktok": {
-        "tarih": "2026-10-22T20:30:00+04:00",
-        "zernio_id": "6ad9fe57b3cecdd2c995e8e0"
-      },
-      "instagram": {
-        "tarih": "2026-10-22T20:30:00+04:00",
-        "zernio_id": "6ad9fe57b3cecdd2c995e8e0"
-      }
-    },
-    "v087": {
-      "instagram": {
-        "tarih": "2026-10-22T23:30:00+04:00",
-        "zernio_id": "6ad9fe59b466d4f7bf505547"
-      }
-    },
-    "v064": {
-      "youtube": {
-        "tarih": "2026-10-23T10:00:00+04:00",
-        "kervly_id": "p_wn-zX1NEr8kq"
-      },
-      "tiktok": {
-        "tarih": "2026-10-23T10:00:00+04:00",
-        "zernio_id": "6adad6053ba9cbd8295b3848"
-      }
-    },
-    "v070": {
-      "youtube": {
-        "tarih": "2026-10-23T18:00:00+04:00",
-        "kervly_id": "p_bIBxyg0PJE3k"
-      },
-      "tiktok": {
-        "tarih": "2026-10-23T18:00:00+04:00",
-        "zernio_id": "6adad6053ba9cbd8295b384c"
-      }
-    },
-    "v099": {
-      "youtube": {
-        "tarih": "2026-10-23T20:30:00+04:00",
-        "kervly_id": "p_6jFTVApXEdsY"
-      },
-      "tiktok": {
-        "tarih": "2026-10-23T20:30:00+04:00",
-        "zernio_id": "6adb5894b361b67a8f763a4f"
-      }
-    },
-    "v100": {
-      "youtube": {
-        "tarih": "2026-10-23T23:30:00+04:00",
-        "kervly_id": "p_en-XMNkand-k"
-      },
-      "tiktok": {
-        "tarih": "2026-10-23T23:30:00+04:00",
-        "zernio_id": "6adb5895b361b67a8f763a55"
-      }
-    },
-    "v068": {
-      "youtube": {
-        "tarih": "2026-10-24T10:00:00+04:00",
-        "kervly_id": "p_nynvP4yMpXvJ"
-      },
-      "tiktok": {
-        "tarih": "2026-10-26T13:00:00+04:00",
-        "zernio_id": "6adeca16f5009a82c917b2ce"
-      }
-    },
-    "v080": {
-      "youtube": {
-        "tarih": "2026-10-24T18:00:00+04:00",
-        "kervly_id": "p_10XpdaGAHtNI"
-      },
-      "tiktok": {
-        "tarih": "2026-10-29T13:00:00+04:00",
-        "zernio_id": "6ae2c0b9400caf25bdac162d"
-      }
-    },
-    "v084": {
-      "instagram": {
-        "tarih": "2026-10-24T10:00:00+04:00",
-        "zernio_id": "6adc27a522e55297ad86cb73"
-      }
-    },
-    "v091": {
-      "instagram": {
-        "tarih": "2026-10-24T18:00:00+04:00",
-        "zernio_id": "6adc27a622e55297ad86cb8c"
-      }
-    },
-    "v101": {
-      "youtube": {
-        "tarih": "2026-10-25T00:30:00+04:00",
-        "kervly_id": "p_vzCZHqxa9lEy",
-        "not": "20:30 yerine — Kervly günlük sınır (24 Ekim 5/5)"
-      },
-      "tiktok": {
-        "tarih": "2026-10-24T20:30:00+04:00",
-        "zernio_id": "6adca13140b11727d2946701"
-      }
-    },
-    "v102": {
-      "youtube": {
-        "tarih": "2026-10-26T00:30:00+04:00",
-        "kervly_id": "p_5x1IaUCr87cZ",
-        "not": "23:30 yerine — Kervly günlük sınır"
-      },
-      "tiktok": {
-        "tarih": "2026-10-24T23:30:00+04:00",
-        "zernio_id": "6adca13102cc85e9c4df88d3"
-      }
-    },
-    "v085": {
-      "instagram": {
-        "tarih": "2026-10-24T20:30:00+04:00",
-        "zernio_id": "6adca13102cc85e9c4df88cf"
-      }
-    },
-    "v082": {
-      "instagram": {
-        "tarih": "2026-10-24T23:30:00+04:00",
-        "zernio_id": "6adca13202cc85e9c4df88d7"
-      }
-    },
-    "v069": {
-      "youtube": {
-        "tarih": "2026-10-25T10:00:00+04:00",
-        "kervly_id": "p_cdeu9e4oesWB"
-      },
-      "tiktok": {
-        "tarih": "2026-10-25T10:00:00+04:00",
-        "zernio_id": "6add795931e71d0c7a5cc4d6"
-      }
-    },
-    "v066": {
-      "youtube": {
-        "tarih": "2026-10-25T18:00:00+04:00",
-        "kervly_id": "p_Qu7W1PvIaCBx"
-      },
-      "tiktok": {
-        "tarih": "2026-10-25T18:00:00+04:00",
-        "zernio_id": "6add795a31e71d0c7a5cc4e6"
-      }
-    },
-    "v086": {
-      "instagram": {
-        "tarih": "2026-10-25T10:00:00+04:00",
-        "zernio_id": "6add795931e71d0c7a5cc4da"
-      }
-    },
-    "v050": {
-      "instagram": {
-        "tarih": "2026-10-25T13:00:00+04:00",
-        "zernio_id": "6add795a31e71d0c7a5cc4de"
-      }
-    },
-    "v056": {
-      "instagram": {
-        "tarih": "2026-10-25T18:00:00+04:00",
-        "zernio_id": "6add795b31e71d0c7a5cc4ea"
-      }
-    },
-    "v103": {
-      "youtube": {
-        "tarih": "2026-10-25T20:30:00+04:00",
-        "kervly_id": "p_lHygG5jNIyA4"
-      },
-      "tiktok": {
-        "tarih": "2026-10-25T20:30:00+04:00",
-        "zernio_id": "6addf28ac577cd7016a7f255"
-      }
-    },
-    "v063": {
-      "youtube": {
-        "tarih": "2026-10-25T23:30:00+04:00",
-        "kervly_id": "p_bE8Tp8JuWha2"
-      },
-      "tiktok": {
-        "tarih": "2026-10-25T23:30:00+04:00",
-        "zernio_id": "6addf28b62d6fa3164709f9d"
-      }
-    },
-    "v094": {
-      "instagram": {
-        "tarih": "2026-10-25T20:30:00+04:00",
-        "zernio_id": "6addf28b62d6fa3164709f99"
-      }
-    },
-    "v088": {
-      "instagram": {
-        "tarih": "2026-10-25T23:30:00+04:00",
-        "zernio_id": "6addf28c62d6fa3164709fa1"
-      }
-    },
-    "v081": {
-      "youtube": {
-        "tarih": "2026-10-26T10:00:00+04:00",
-        "kervly_id": "p_urtDnCS0eQk2"
-      },
-      "tiktok": {
-        "tarih": "2026-10-26T10:00:00+04:00",
-        "zernio_id": "6adeca15f5009a82c917b2c2"
-      }
-    },
-    "v074": {
-      "youtube": {
-        "tarih": "2026-10-26T18:00:00+04:00",
-        "kervly_id": "p_7cxCFtObMBCL"
-      },
-      "tiktok": {
-        "tarih": "2026-10-26T18:00:00+04:00",
-        "zernio_id": "6adeca17f5009a82c917b2d2"
-      }
-    },
-    "v047": {
-      "instagram": {
-        "tarih": "2026-10-26T10:00:00+04:00",
-        "zernio_id": "6adeca16f5009a82c917b2c6"
-      }
-    },
-    "v112": {
-      "instagram": {
-        "tarih": "2026-10-26T13:00:00+04:00",
-        "zernio_id": "6adeca16f5009a82c917b2ca"
-      }
-    },
-    "v092": {
-      "instagram": {
-        "tarih": "2026-10-26T18:00:00+04:00",
-        "zernio_id": "6adeca17b548746026842614"
-      }
-    },
-    "v119": {
-      "youtube": {
-        "tarih": "2026-10-26T20:30:00+04:00",
-        "kervly_id": "p_1A83Yr7CkOp0"
-      },
-      "tiktok": {
-        "tarih": "2026-10-26T20:30:00+04:00",
-        "zernio_id": "6adf421e2be9ca30193916a3"
-      }
-    },
-    "v075": {
-      "youtube": {
-        "tarih": "2026-10-26T23:30:00+04:00",
-        "kervly_id": "p_u0-rG3UxDkiw"
-      },
-      "tiktok": {
-        "tarih": "2026-10-26T23:30:00+04:00",
-        "zernio_id": "6adf421f32a6aabd1deb7726"
-      }
-    },
-    "v105": {
-      "instagram": {
-        "tarih": "2026-10-26T20:30:00+04:00",
-        "zernio_id": "6adf421f2be9ca30193916af"
-      }
-    },
-    "v109": {
-      "instagram": {
-        "tarih": "2026-10-26T23:30:00+04:00",
-        "zernio_id": "6adf42202be9ca30193916b3"
-      }
-    },
-    "v073": {
-      "youtube": {
-        "tarih": "2026-10-27T10:00:00+04:00",
-        "kervly_id": "p_ML6ww3ljw9DG"
-      },
-      "tiktok": {
-        "tarih": "2026-10-30T13:00:00+04:00",
-        "zernio_id": "6ae4140cf0eb256ee652b175"
-      }
-    },
-    "v071": {
-      "youtube": {
-        "tarih": "2026-10-27T18:00:00+04:00",
-        "kervly_id": "p_RFEo7WJqWDJ4"
-      },
-      "tiktok": {
-        "tarih": "2026-10-31T13:00:00+04:00",
-        "zernio_id": "6ae56468c46276ae38273d14"
-      }
-    },
-    "v106": {
-      "instagram": {
-        "tarih": "2026-10-27T10:00:00+04:00",
-        "zernio_id": "6ae01e56a067591e4dc6db75"
-      }
-    },
-    "v110": {
-      "instagram": {
-        "tarih": "2026-10-27T13:00:00+04:00",
-        "zernio_id": "6ae01e57a067591e4dc6db79"
-      }
-    },
-    "v113": {
-      "instagram": {
-        "tarih": "2026-10-27T18:00:00+04:00",
-        "zernio_id": "6ae01e58a067591e4dc6db89"
-      }
-    },
-    "v120": {
-      "youtube": {
-        "tarih": "2026-10-27T20:30:00+04:00",
-        "kervly_id": "p_hrcZ4NKiKSMi"
-      },
-      "tiktok": {
-        "tarih": "2026-10-27T20:30:00+04:00",
-        "zernio_id": "6ae09db1da2148972b8ec309"
-      }
-    },
-    "v072": {
-      "youtube": {
-        "tarih": "2026-10-27T23:30:00+04:00",
-        "kervly_id": "p_oWQHWROncHYb"
-      },
-      "tiktok": {
-        "tarih": "2026-10-27T23:30:00+04:00",
-        "zernio_id": "6ae09db2c71fe67438c906e9"
-      }
-    },
-    "v114": {
-      "instagram": {
-        "tarih": "2026-10-27T20:30:00+04:00",
-        "zernio_id": "6ae09db179ac442445f3de4a"
-      }
-    },
-    "v108": {
-      "instagram": {
-        "tarih": "2026-10-27T23:30:00+04:00",
-        "zernio_id": "6ae09db2da2148972b8ec313"
-      }
-    },
-    "v059": {
-      "instagram": {
-        "tarih": "2026-10-28T10:00:00+04:00",
-        "zernio_id": "6ae16c45854be490daa415be"
-      }
-    },
-    "v057": {
-      "instagram": {
-        "tarih": "2026-10-28T13:00:00+04:00",
-        "zernio_id": "6ae16c46198b280b3bf196cf"
-      }
-    },
-    "v089": {
-      "instagram": {
-        "tarih": "2026-10-28T18:00:00+04:00",
-        "zernio_id": "6ae16c494e0ce730c5b437a4"
-      }
-    },
-    "v121": {
-      "youtube": {
-        "tarih": "2026-10-28T10:00:00+04:00",
-        "kervly_id": "p_jusE7mUYFwgJ"
-      },
-      "tiktok": {
-        "tarih": "2026-11-09T13:00:00+04:00",
-        "zernio_id": "6af144e573c8850cf9e069fe"
-      }
-    },
-    "v079": {
-      "youtube": {
-        "tarih": "2026-10-28T18:00:00+04:00",
-        "kervly_id": "p_7qwFLVKqIirQ"
-      },
-      "tiktok": {
-        "tarih": "2026-11-08T13:00:00+04:00",
-        "zernio_id": "6aefefd10edf5e6fc868454c"
-      }
-    },
-    "v107": {
-      "instagram": {
-        "tarih": "2026-10-28T20:30:00+04:00",
-        "zernio_id": "6ae1e358d4ad7bcdeac4b64c"
-      }
-    },
-    "v116": {
-      "instagram": {
-        "tarih": "2026-10-28T23:30:00+04:00",
-        "zernio_id": "6ae1e359d6de81a046924650"
-      }
-    },
-    "v122": {
-      "youtube": {
-        "tarih": "2026-10-28T20:30:00+04:00",
-        "kervly_id": "p_zIhqKiJXCo5p"
-      },
-      "tiktok": {
-        "tarih": "2026-10-28T20:30:00+04:00",
-        "zernio_id": "6ae1e5d9c2b6604c4cabe169"
-      }
-    },
-    "v077": {
-      "youtube": {
-        "tarih": "2026-10-28T23:30:00+04:00",
-        "kervly_id": "p_XvdbePe-kvhg"
-      },
-      "tiktok": {
-        "tarih": "2026-10-28T23:30:00+04:00",
-        "zernio_id": "6ae1e5dec2b6604c4cabe18d"
-      }
-    },
-    "v138": {
-      "youtube": {
-        "tarih": "2026-10-29T10:00:00+04:00",
-        "kervly_id": "p_GHoLO_u-_p97"
-      },
-      "tiktok": {
-        "tarih": "2026-10-29T10:00:00+04:00",
-        "zernio_id": "6ae2c0b83e50fbe25a54c13e"
-      }
-    },
-    "v139": {
-      "youtube": {
-        "tarih": "2026-10-29T18:00:00+04:00",
-        "kervly_id": "p_MKTJVJVVq4Fu"
-      },
-      "tiktok": {
-        "tarih": "2026-10-29T18:00:00+04:00",
-        "zernio_id": "6ae2c0bb3e50fbe25a54c165"
-      }
-    },
-    "v135": {
-      "instagram": {
-        "tarih": "2026-10-29T10:00:00+04:00",
-        "zernio_id": "6ae2c0b8400caf25bdac1629"
-      }
-    },
-    "v130": {
-      "instagram": {
-        "tarih": "2026-10-29T13:00:00+04:00",
-        "zernio_id": "6ae2c0b93e50fbe25a54c146"
-      }
-    },
-    "v137": {
-      "instagram": {
-        "tarih": "2026-10-29T18:00:00+04:00",
-        "zernio_id": "6ae2c0bb3e50fbe25a54c152"
-      }
-    },
-    "v144": {
-      "youtube": {
-        "tarih": "2026-10-29T20:30:00+04:00",
-        "kervly_id": "p_AM7VJ-xqhZzx"
-      },
-      "tiktok": {
-        "tarih": "2026-10-29T20:30:00+04:00",
-        "zernio_id": "6ae337d9f459ee0c89791f22"
-      }
-    },
-    "v140": {
-      "youtube": {
-        "tarih": "2026-10-29T23:30:00+04:00",
-        "kervly_id": "p_N05ulTh419mD"
-      },
-      "tiktok": {
-        "tarih": "2026-10-29T23:30:00+04:00",
-        "zernio_id": "6ae337da4756fb184b69bca6"
-      }
-    },
-    "v124": {
-      "instagram": {
-        "tarih": "2026-10-29T20:30:00+04:00",
-        "zernio_id": "6ae337da08cb9c487db76fe5"
-      }
-    },
-    "v127": {
-      "instagram": {
-        "tarih": "2026-10-29T23:30:00+04:00",
-        "zernio_id": "6ae337db08cb9c487db76ff1"
-      }
-    },
-    "v141": {
-      "youtube": {
-        "tarih": "2026-10-30T10:00:00+04:00",
-        "kervly_id": "p_txXQ_PK6fEu-"
-      },
-      "tiktok": {
-        "tarih": "2026-10-30T10:00:00+04:00",
-        "zernio_id": "6ae4140be3466f7fd00dbdab"
-      }
-    },
-    "v078": {
-      "youtube": {
-        "tarih": "2026-10-30T18:00:00+04:00",
-        "kervly_id": "p_fUtcnwwNSjt4"
-      },
-      "tiktok": {
-        "tarih": "2026-10-30T18:00:00+04:00",
-        "zernio_id": "6ae4140df50892676d1a6dc4"
-      }
-    },
-    "v125": {
-      "instagram": {
-        "tarih": "2026-10-30T10:00:00+04:00",
-        "zernio_id": "6ae4140bf0eb256ee652b16f"
-      }
-    },
-    "v128": {
-      "instagram": {
-        "tarih": "2026-10-30T13:00:00+04:00",
-        "zernio_id": "6ae4140df0eb256ee652b182"
-      }
-    },
-    "v111": {
-      "instagram": {
-        "tarih": "2026-10-30T18:00:00+04:00",
-        "zernio_id": "6ae4140ef50892676d1a6dca"
-      }
-    },
-    "v155": {
-      "youtube": {
-        "tarih": "2026-10-31T10:00:00+04:00",
-        "kervly_id": "p_bNsWQewV0xgp"
-      },
-      "tiktok": {
-        "tarih": "2026-10-31T10:00:00+04:00",
-        "zernio_id": "6ae56467893051088a4c03d8"
-      }
-    },
-    "v145": {
-      "youtube": {
-        "tarih": "2026-10-31T18:00:00+04:00",
-        "kervly_id": "p_-yWRqqNXiBh5"
-      },
-      "tiktok": {
-        "tarih": "2026-10-31T18:00:00+04:00",
-        "zernio_id": "6ae56469893051088a4c03e4"
-      }
-    },
-    "v131": {
-      "instagram": {
-        "tarih": "2026-10-31T10:00:00+04:00",
-        "zernio_id": "6ae56468c46276ae38273d10"
-      }
-    },
-    "v134": {
-      "instagram": {
-        "tarih": "2026-10-31T13:00:00+04:00",
-        "zernio_id": "6ae56468c46276ae38273d18"
-      }
-    },
-    "v165": {
-      "instagram": {
-        "tarih": "2026-10-31T18:00:00+04:00",
-        "zernio_id": "6ae56469893051088a4c03e8"
-      }
-    },
-    "v166": {
-      "youtube": {
-        "tarih": "2026-10-31T20:30:00+04:00",
-        "kervly_id": "p_zK9grqiksJ0j"
-      },
-      "tiktok": {
-        "tarih": "2026-10-31T20:30:00+04:00",
-        "zernio_id": "6ae5da3dedcafcd180656ec5"
-      }
-    },
-    "v151": {
-      "youtube": {
-        "tarih": "2026-10-31T23:30:00+04:00",
-        "kervly_id": "p_vETg0C9uk0Xx"
-      },
-      "tiktok": {
-        "tarih": "2026-10-31T23:30:00+04:00",
-        "zernio_id": "6ae5da3eedcafcd180656ecd"
-      }
-    },
-    "v123": {
-      "instagram": {
-        "tarih": "2026-10-31T20:30:00+04:00",
-        "zernio_id": "6ae5da3eedcafcd180656ec9"
-      }
-    },
-    "v133": {
-      "instagram": {
-        "tarih": "2026-10-31T23:30:00+04:00",
-        "zernio_id": "6ae5da3fedcafcd180656ed1"
-      }
-    },
-    "v152": {
-      "tiktok": {
-        "tarih": "2026-11-11T13:00:00+04:00",
-        "zernio_id": "6af3e5cab17fbfc37204d0e2"
-      },
-      "youtube": {
-        "tarih": "2026-11-01T10:00:00+04:00",
-        "kervly_id": "p_78auo1jX-kQl"
-      }
-    },
-    "v168": {
-      "instagram": {
-        "tarih": "2026-11-01T10:00:00+04:00",
-        "zernio_id": "6ae6b6b59e91be29c2d4a44c"
-      }
-    },
-    "v146": {
-      "tiktok": {
-        "tarih": "2026-11-01T13:00:00+04:00",
-        "zernio_id": "6ae6b6b69c4578564d637eac"
-      }
-    },
-    "v173": {
-      "instagram": {
-        "tarih": "2026-11-01T13:00:00+04:00",
-        "zernio_id": "6ae6b6b69e91be29c2d4a454"
-      }
-    },
-    "v167": {
-      "tiktok": {
-        "tarih": "2026-11-01T18:00:00+04:00",
-        "zernio_id": "6ae6b6b69e91be29c2d4a45c"
-      },
-      "youtube": {
-        "tarih": "2026-11-01T18:00:00+04:00",
-        "kervly_id": "p_qWe6mF33d2LO"
-      }
-    },
-    "v178": {
-      "instagram": {
-        "tarih": "2026-11-01T18:00:00+04:00",
-        "zernio_id": "6ae6b6b79c4578564d637eb4"
-      }
-    },
-    "v180": {
-      "tiktok": {
-        "tarih": "2026-11-01T20:30:00+04:00",
-        "zernio_id": "6ae72c3d7dc0f80794d8f728"
-      },
-      "youtube": {
-        "tarih": "2026-11-01T20:30:00+04:00",
-        "kervly_id": "p_kT8YGMhcmLH-"
-      }
-    },
-    "v169": {
-      "instagram": {
-        "tarih": "2026-11-01T20:30:00+04:00",
-        "zernio_id": "6ae72c3d11c81b9361604f80"
-      }
-    },
-    "v163": {
-      "tiktok": {
-        "tarih": "2026-11-01T23:30:00+04:00",
-        "zernio_id": "6ae72c3e11c81b9361604f89"
-      },
-      "youtube": {
-        "tarih": "2026-11-01T23:30:00+04:00",
-        "kervly_id": "p_oWHFnywn7xcT"
-      }
-    },
-    "v172": {
-      "instagram": {
-        "tarih": "2026-11-01T23:30:00+04:00",
-        "zernio_id": "6ae72c3e11c81b9361604f8f"
-      }
-    },
-    "v162": {
-      "youtube": {
-        "tarih": "2026-11-02T10:00:00+04:00",
-        "kervly_id": "p_EULFopPCejsg"
-      },
-      "tiktok": {
-        "tarih": "2026-11-13T13:00:00+04:00",
-        "zernio_id": "6af6884e6920aa2d03bede9f"
-      }
-    },
-    "v164": {
-      "youtube": {
-        "tarih": "2026-11-02T18:00:00+04:00",
-        "kervly_id": "p_hgSKtjvIBXu7"
-      },
-      "tiktok": {
-        "tarih": "2026-11-12T13:00:00+04:00",
-        "zernio_id": "6af537389c29ee1a07a963f6"
-      }
-    },
-    "v171": {
-      "instagram": {
-        "tarih": "2026-11-02T10:00:00+04:00",
-        "zernio_id": "6ae8079bb4dba486da461e5c"
-      }
-    },
-    "v150": {
-      "tiktok": {
-        "tarih": "2026-11-02T13:00:00+04:00",
-        "zernio_id": "6ae8079bb4dba486da461e60"
-      }
-    },
-    "v176": {
-      "instagram": {
-        "tarih": "2026-11-02T13:00:00+04:00",
-        "zernio_id": "6ae8079cb4dba486da461e64"
-      }
-    },
-    "v179": {
-      "instagram": {
-        "tarih": "2026-11-02T18:00:00+04:00",
-        "zernio_id": "6ae8079cb4dba486da461e6c"
-      }
-    },
-    "v149": {
-      "tiktok": {
-        "tarih": "2026-11-02T20:30:00+04:00",
-        "zernio_id": "6ae87de9529adb23a02e75b1"
-      },
-      "youtube": {
-        "tarih": "2026-11-02T20:30:00+04:00",
-        "kervly_id": "p_SEg7f1vWyvA3"
-      }
-    },
-    "v153": {
-      "tiktok": {
-        "tarih": "2026-11-02T23:30:00+04:00",
-        "zernio_id": "6ae87de905885f375b643fb3"
-      },
-      "youtube": {
-        "tarih": "2026-11-02T23:30:00+04:00",
-        "kervly_id": "p_iqubHiDNtKjk"
-      }
-    },
-    "v170": {
-      "instagram": {
-        "tarih": "2026-11-02T20:30:00+04:00",
-        "zernio_id": "6ae87dea05885f375b643fbb"
-      }
-    },
-    "v117": {
-      "instagram": {
-        "tarih": "2026-11-02T22:00:00+04:00",
-        "zernio_id": "6ae87dea05885f375b643fc7"
-      }
-    },
-    "v192": {
-      "youtube": {
-        "tarih": "2026-11-03T10:00:00+04:00",
-        "kervly_id": "p_mAVjU8-Img0b"
-      },
-      "tiktok": {
-        "tarih": "2026-11-03T10:00:00+04:00",
-        "zernio_id": "6ae958d97f40abfb769c47ae"
-      }
-    },
-    "v181": {
-      "youtube": {
-        "tarih": "2026-11-03T18:00:00+04:00",
-        "kervly_id": "p_gwPuieodbE3q"
-      },
-      "tiktok": {
-        "tarih": "2026-11-03T18:00:00+04:00",
-        "zernio_id": "6ae958db3a3842025a6ea1a7"
-      }
-    },
-    "v174": {
-      "instagram": {
-        "tarih": "2026-11-03T10:00:00+04:00",
-        "zernio_id": "6ae958d97f40abfb769c47b2"
-      }
-    },
-    "v190": {
-      "tiktok": {
-        "tarih": "2026-11-03T13:00:00+04:00",
-        "zernio_id": "6ae958da7f40abfb769c47b6"
-      }
-    },
-    "v132": {
-      "instagram": {
-        "tarih": "2026-11-03T13:00:00+04:00",
-        "zernio_id": "6ae958da7f40abfb769c47c4"
-      }
-    },
-    "v202": {
-      "instagram": {
-        "tarih": "2026-11-03T18:00:00+04:00",
-        "zernio_id": "6ae958db7f40abfb769c47c9"
-      }
-    },
-    "v182": {
-      "youtube": {
-        "tarih": "2026-11-03T20:30:00+04:00",
-        "kervly_id": "p_-5ZTI-APb-MY"
-      },
-      "tiktok": {
-        "tarih": "2026-11-03T20:30:00+04:00",
-        "zernio_id": "6ae9cf6ab292c0c8134e41a4"
-      }
-    },
-    "v189": {
-      "youtube": {
-        "tarih": "2026-11-03T23:30:00+04:00",
-        "kervly_id": "p_d836d4AkxCxW"
-      },
-      "tiktok": {
-        "tarih": "2026-11-03T23:30:00+04:00",
-        "zernio_id": "6ae9cf6bb292c0c8134e41b3"
-      }
-    },
-    "v207": {
-      "instagram": {
-        "tarih": "2026-11-03T20:30:00+04:00",
-        "zernio_id": "6ae9cf6a10cd558e5a43bea7"
-      }
-    },
-    "v205": {
-      "instagram": {
-        "tarih": "2026-11-03T22:00:00+04:00",
-        "zernio_id": "6ae9cf6ab292c0c8134e41ac"
-      }
-    },
-    "v191": {
-      "youtube": {
-        "tarih": "2026-11-04T10:00:00+04:00",
-        "kervly_id": "p_Swy3MR1L8ZZe"
-      },
-      "tiktok": {
-        "tarih": "2026-11-04T10:00:00+04:00",
-        "zernio_id": "6aeaab262c8f0f7f858d5c82"
-      }
-    },
-    "v187": {
-      "youtube": {
-        "tarih": "2026-11-04T18:00:00+04:00",
-        "kervly_id": "p_vyrlEEEhpXXk"
-      },
-      "tiktok": {
-        "tarih": "2026-11-10T13:00:00+04:00",
-        "zernio_id": "6af2933c66eba159433dc788"
-      }
-    },
-    "v209": {
-      "instagram": {
-        "tarih": "2026-11-04T10:00:00+04:00",
-        "zernio_id": "6aeaab272c8f0f7f858d5c86"
-      }
-    },
-    "v193": {
-      "tiktok": {
-        "tarih": "2026-11-04T13:00:00+04:00",
-        "zernio_id": "6aeaab272c8f0f7f858d5c8a"
-      }
-    },
-    "v204": {
-      "instagram": {
-        "tarih": "2026-11-04T13:00:00+04:00",
-        "zernio_id": "6aeaab272c8f0f7f858d5c8e"
-      }
-    },
-    "v214": {
-      "instagram": {
-        "tarih": "2026-11-04T18:00:00+04:00",
-        "zernio_id": "6aeaab282c8f0f7f858d5c9e"
-      }
-    },
-    "v198": {
-      "youtube": {
-        "tarih": "2026-11-05T10:00:00+04:00",
-        "kervly_id": "p_R6xOO_y9IMlr"
-      },
-      "tiktok": {
-        "tarih": "2026-11-05T10:00:00+04:00",
-        "zernio_id": "6aebfd1efae96bace096fec8"
-      }
-    },
-    "v200": {
-      "youtube": {
-        "tarih": "2026-11-05T18:00:00+04:00",
-        "kervly_id": "p_LrN1XIFHXUdm"
-      },
-      "tiktok": {
-        "tarih": "2026-11-05T18:00:00+04:00",
-        "zernio_id": "6aebfd20fae96bace096fed4"
-      }
-    },
-    "v188": {
-      "youtube": {
-        "tarih": "2026-11-04T20:30:00+04:00",
-        "kervly_id": "p_1fQF8jKAqew4"
-      },
-      "tiktok": {
-        "tarih": "2026-11-06T13:00:00+04:00",
-        "zernio_id": "6aed51309a56d04209c46ba4"
-      }
-    },
-    "v195": {
-      "youtube": {
-        "tarih": "2026-11-04T23:30:00+04:00",
-        "kervly_id": "p_nLrpfoMF61FB"
-      },
-      "tiktok": {
-        "tarih": "2026-11-05T13:00:00+04:00",
-        "zernio_id": "6aebfd1ffae96bace096fecc"
-      }
-    },
-    "v211": {
-      "instagram": {
-        "tarih": "2026-11-05T10:00:00+04:00",
-        "zernio_id": "6aebfd1ee0b9b41880dd4d59"
-      }
-    },
-    "v203": {
-      "instagram": {
-        "tarih": "2026-11-05T13:00:00+04:00",
-        "zernio_id": "6aebfd1ffae96bace096fed0"
-      }
-    },
-    "v217": {
-      "instagram": {
-        "tarih": "2026-11-05T18:00:00+04:00",
-        "zernio_id": "6aebfd20fae96bace096fed8"
-      }
-    },
-    "v213": {
-      "instagram": {
-        "tarih": "2026-11-05T16:45:00+04:00",
-        "zernio_id": "6aec739d4b238a1d2b3e543e"
-      }
-    },
-    "v183": {
-      "youtube": {
-        "tarih": "2026-11-05T20:30:00+04:00",
-        "kervly_id": "p_w1xaA-XVSdlc"
-      },
-      "tiktok": {
-        "tarih": "2026-11-05T20:30:00+04:00",
-        "zernio_id": "6aec75e46e0c828ba618a9fa"
-      }
-    },
-    "v201": {
-      "youtube": {
-        "tarih": "2026-11-05T23:30:00+04:00",
-        "kervly_id": "p_Va63sfCo75-q"
-      },
-      "tiktok": {
-        "tarih": "2026-11-05T23:30:00+04:00",
-        "zernio_id": "6aec75e56e0c828ba618aa07"
-      }
-    },
-    "v206": {
-      "instagram": {
-        "tarih": "2026-11-05T20:30:00+04:00",
-        "zernio_id": "6aec75e46e0c828ba618a9ff"
-      }
-    },
-    "v194": {
-      "youtube": {
-        "tarih": "2026-11-06T10:00:00+04:00",
-        "kervly_id": "p_ngbVaf2A4op3"
-      },
-      "tiktok": {
-        "tarih": "2026-11-06T10:00:00+04:00",
-        "zernio_id": "6aed51319a56d04209c46bb2"
-      }
-    },
-    "v184": {
-      "youtube": {
-        "tarih": "2026-11-06T18:00:00+04:00",
-        "kervly_id": "p_DnQxwq884pWO"
-      },
-      "tiktok": {
-        "tarih": "2026-11-06T18:00:00+04:00",
-        "zernio_id": "6aed51329a56d04209c46bc2"
-      }
-    },
-    "v208": {
-      "instagram": {
-        "tarih": "2026-11-06T10:00:00+04:00",
-        "zernio_id": "6aed51309a56d04209c46ba0"
-      }
-    },
-    "v129": {
-      "instagram": {
-        "tarih": "2026-11-06T13:00:00+04:00",
-        "zernio_id": "6aed51319a56d04209c46ba8"
-      }
-    },
-    "v215": {
-      "instagram": {
-        "tarih": "2026-11-06T18:00:00+04:00",
-        "zernio_id": "6aed52f8325b657c58a6a526"
-      }
-    },
-    "v218": {
-      "instagram": {
-        "tarih": "2026-11-06T16:45:00+04:00",
-        "zernio_id": "6aedc169027f5e0487bcd489"
-      }
-    },
-    "v161": {
-      "youtube": {
-        "tarih": "2026-11-06T20:30:00+04:00",
-        "kervly_id": "p_5mWIfusuyk0w"
-      },
-      "tiktok": {
-        "tarih": "2026-11-06T20:30:00+04:00",
-        "zernio_id": "6aedc7a48b16944614792f26"
-      }
-    },
-    "v199": {
-      "youtube": {
-        "tarih": "2026-11-06T23:30:00+04:00",
-        "kervly_id": "p_qFWS29Nj0U6i"
-      },
-      "tiktok": {
-        "tarih": "2026-11-06T23:30:00+04:00",
-        "zernio_id": "6aedc7a58b16944614792f2e"
-      }
-    },
-    "v220": {
-      "instagram": {
-        "tarih": "2026-11-06T20:30:00+04:00",
-        "zernio_id": "6aedc985bb0964625b397806"
-      }
-    },
-    "v142": {
-      "youtube": {
-        "tarih": "2026-11-07T10:00:00+04:00",
-        "kervly_id": "p_gfnuL3_viV_b"
-      },
-      "tiktok": {
-        "tarih": "2026-11-07T10:00:00+04:00",
-        "zernio_id": "6aee9e70a06bee9a4e66c970"
-      }
-    },
-    "v186": {
-      "youtube": {
-        "tarih": "2026-11-07T18:00:00+04:00",
-        "kervly_id": "p_HNMG0TZZD7yM"
-      },
-      "tiktok": {
-        "tarih": "2026-11-07T18:00:00+04:00",
-        "zernio_id": "6aee9e72ce3d80dbef005f0e"
-      }
-    },
-    "v221": {
-      "instagram": {
-        "tarih": "2026-11-07T10:00:00+04:00",
-        "zernio_id": "6aee9e71ce3d80dbef005f02"
-      }
-    },
-    "v157": {
-      "tiktok": {
-        "tarih": "2026-11-07T13:00:00+04:00",
-        "zernio_id": "6aee9e71ce3d80dbef005f06"
-      }
-    },
-    "v223": {
-      "instagram": {
-        "tarih": "2026-11-07T13:00:00+04:00",
-        "zernio_id": "6aee9e72ce3d80dbef005f0a"
-      }
-    },
-    "v224": {
-      "instagram": {
-        "tarih": "2026-11-07T18:00:00+04:00",
-        "zernio_id": "6aee9e72a06bee9a4e66c986"
-      }
-    },
-    "v230": {
-      "instagram": {
-        "tarih": "2026-11-07T16:45:00+04:00",
-        "zernio_id": "6aef11ebe925dee8b3ace49e"
-      }
-    },
-    "v185": {
-      "youtube": {
-        "tarih": "2026-11-07T20:30:00+04:00",
-        "kervly_id": "p_5Kdzkz1_IT8g"
-      },
-      "tiktok": {
-        "tarih": "2026-11-07T20:30:00+04:00",
-        "zernio_id": "6aef148302b3c7761b7de5b6"
-      }
-    },
-    "v245": {
-      "youtube": {
-        "tarih": "2026-11-07T23:30:00+04:00",
-        "kervly_id": "p_q0qgyhDPKqUp"
-      },
-      "tiktok": {
-        "tarih": "2026-11-07T23:30:00+04:00",
-        "zernio_id": "6aef14841f7edebfc3ba802c"
-      }
-    },
-    "v232": {
-      "instagram": {
-        "tarih": "2026-11-07T20:30:00+04:00",
-        "zernio_id": "6aef148302b3c7761b7de5ba"
-      }
-    },
-    "v235": {
-      "youtube": {
-        "tarih": "2026-11-08T10:00:00+04:00",
-        "kervly_id": "p_aBSIWfHDICw2"
-      },
-      "tiktok": {
-        "tarih": "2026-11-08T10:00:00+04:00",
-        "zernio_id": "6aefefd0a21a0f867c64af96"
-      }
-    },
-    "v247": {
-      "youtube": {
-        "tarih": "2026-11-08T18:00:00+04:00",
-        "kervly_id": "p_V2Ac6lBPdAp6"
-      },
-      "tiktok": {
-        "tarih": "2026-11-08T18:00:00+04:00",
-        "zernio_id": "6aefefd28936ce27219446da"
-      }
-    },
-    "v219": {
-      "instagram": {
-        "tarih": "2026-11-08T10:00:00+04:00",
-        "zernio_id": "6aefefd18936ce27219446d1"
-      }
-    },
-    "v227": {
-      "instagram": {
-        "tarih": "2026-11-08T13:00:00+04:00",
-        "zernio_id": "6aefefd2a21a0f867c64afa3"
-      }
-    },
-    "v225": {
-      "instagram": {
-        "tarih": "2026-11-08T18:00:00+04:00",
-        "zernio_id": "6aefefd3a21a0f867c64afa7"
-      }
-    },
-    "v234": {
-      "youtube": {
-        "tarih": "2026-11-08T23:30:00+04:00",
-        "kervly_id": "p_-0LkTjV_6lw-"
-      },
-      "tiktok": {
-        "tarih": "2026-11-08T23:30:00+04:00",
-        "zernio_id": "6af0bf99da058fbe307f989f"
-      }
-    },
-    "v246": {
-      "youtube": {
-        "tarih": "2026-11-09T20:30:00+04:00",
-        "kervly_id": "p_-9cdpz6dFtzp"
-      },
-      "tiktok": {
-        "tarih": "2026-11-09T20:30:00+04:00",
-        "zernio_id": "6af0bf9ada058fbe307f98b1"
-      }
-    },
-    "v136": {
-      "instagram": {
-        "tarih": "2026-11-09T16:45:00+04:00",
-        "zernio_id": "6af0c0e40f8113ef5994214d"
-      }
-    },
-    "v226": {
-      "instagram": {
-        "tarih": "2026-11-09T20:30:00+04:00",
-        "zernio_id": "6af0c0e46be05fe8708391eb"
-      }
-    },
-    "v233": {
-      "youtube": {
-        "tarih": "2026-11-09T10:00:00+04:00",
-        "kervly_id": "p_UIVCGbX0ktIb"
-      },
-      "tiktok": {
-        "tarih": "2026-11-09T10:00:00+04:00",
-        "zernio_id": "6af144e573c8850cf9e069f5"
-      }
-    },
-    "v237": {
-      "youtube": {
-        "tarih": "2026-11-09T18:00:00+04:00",
-        "kervly_id": "p_JJRM36Y17Ehx"
-      },
-      "tiktok": {
-        "tarih": "2026-11-09T18:00:00+04:00",
-        "zernio_id": "6af144e673c8850cf9e06a06"
-      }
-    },
-    "v118": {
-      "instagram": {
-        "tarih": "2026-11-09T13:00:00+04:00",
-        "zernio_id": "6af144e673c8850cf9e06a02"
-      }
-    },
-    "v253": {
-      "instagram": {
-        "tarih": "2026-11-09T18:00:00+04:00",
-        "zernio_id": "6af144e673c8850cf9e06a0e"
-      }
-    },
-    "v228": {
-      "instagram": {
-        "tarih": "2026-11-09T10:00:00+04:00",
-        "zernio_id": "6af1461a2a44b9bfb856dafe"
-      }
-    },
-    "v250": {
-      "youtube": {
-        "tarih": "2026-11-09T23:30:00+04:00",
-        "kervly_id": "p_E-VTt1EVNDAQ"
-      },
-      "tiktok": {
-        "tarih": "2026-11-09T23:30:00+04:00",
-        "zernio_id": "6af1b7979b5a4ec788d20130"
-      }
-    },
-    "v238": {
-      "youtube": {
-        "tarih": "2026-11-10T10:00:00+04:00",
-        "kervly_id": "p_4IPxnmVFs3OW"
-      },
-      "tiktok": {
-        "tarih": "2026-11-10T10:00:00+04:00",
-        "zernio_id": "6af2933b66eba159433dc77f"
-      }
-    },
-    "v239": {
-      "youtube": {
-        "tarih": "2026-11-10T18:00:00+04:00",
-        "kervly_id": "p_GHxS9fqg072S"
-      },
-      "tiktok": {
-        "tarih": "2026-11-10T18:00:00+04:00",
-        "zernio_id": "6af2933d3c3f58c081a94a06"
-      }
-    },
-    "v216": {
-      "instagram": {
-        "tarih": "2026-11-10T10:00:00+04:00",
-        "zernio_id": "6af2933c3c3f58c081a94a01"
-      }
-    },
-    "v254": {
-      "instagram": {
-        "tarih": "2026-11-10T18:00:00+04:00",
-        "zernio_id": "6af2933d4a9c06770677a0f7"
-      }
-    },
-    "v177": {
-      "instagram": {
-        "tarih": "2026-11-10T13:00:00+04:00",
-        "zernio_id": "6af295623cc09667b84d17ef"
-      }
-    },
-    "v095": {
-      "instagram": {
-        "tarih": "2026-11-10T16:45:00+04:00",
-        "zernio_id": "6af30b4c6f5f91e90d8f80d6"
-      }
-    },
-    "v270": {
-      "youtube": {
-        "tarih": "2026-11-10T20:30:00+04:00",
-        "kervly_id": "p_CROQbBsacoj6"
-      },
-      "tiktok": {
-        "tarih": "2026-11-10T20:30:00+04:00",
-        "zernio_id": "6af31030127e73d09c6be05e"
-      }
-    },
-    "v244": {
-      "youtube": {
-        "tarih": "2026-11-10T23:30:00+04:00",
-        "kervly_id": "p_NHwGJbfAgtKy"
-      },
-      "tiktok": {
-        "tarih": "2026-11-10T23:30:00+04:00",
-        "zernio_id": "6af310316ee091558171c767"
-      }
-    },
-    "v257": {
-      "instagram": {
-        "tarih": "2026-11-10T20:30:00+04:00",
-        "zernio_id": "6af31030cf5c88300202f55c"
-      }
-    },
-    "v154": {
-      "youtube": {
-        "tarih": "2026-11-11T10:00:00+04:00",
-        "kervly_id": "p_oucxYM_z0yXV"
-      },
-      "tiktok": {
-        "tarih": "2026-11-11T10:00:00+04:00",
-        "zernio_id": "6af3e5c9b17fbfc37204d0d8"
-      }
-    },
-    "v160": {
-      "youtube": {
-        "tarih": "2026-11-11T18:00:00+04:00",
-        "kervly_id": "p_c-87oIxpjirF"
-      },
-      "tiktok": {
-        "tarih": "2026-11-11T18:00:00+04:00",
-        "zernio_id": "6af3e5cb1b16fc7466bf83c9"
-      }
-    },
-    "v264": {
-      "instagram": {
-        "tarih": "2026-11-11T10:00:00+04:00",
-        "zernio_id": "6af3e5cab17fbfc37204d0de"
-      }
-    },
-    "v259": {
-      "instagram": {
-        "tarih": "2026-11-11T13:00:00+04:00",
-        "zernio_id": "6af3e5ca1b16fc7466bf83be"
-      }
-    },
-    "v255": {
-      "instagram": {
-        "tarih": "2026-11-11T18:00:00+04:00",
-        "zernio_id": "6af3e5cb1b16fc7466bf83cf"
-      }
-    },
-    "v271": {
-      "youtube": {
-        "tarih": "2026-11-11T20:30:00+04:00",
-        "kervly_id": "p_o-poV7UtIJv1"
-      },
-      "tiktok": {
-        "tarih": "2026-11-11T20:30:00+04:00",
-        "zernio_id": "6af45d58921dc9beb6040aa6"
-      }
-    },
-    "v273": {
-      "youtube": {
-        "tarih": "2026-11-11T23:30:00+04:00",
-        "kervly_id": "p_N_iRZ-udjy3i"
-      },
-      "tiktok": {
-        "tarih": "2026-11-11T23:30:00+04:00",
-        "zernio_id": "6af45d591ca67720c7cd8275"
-      }
-    },
-    "v265": {
-      "instagram": {
-        "tarih": "2026-11-11T16:45:00+04:00",
-        "zernio_id": "6af45d5864a5571df99a6cdc"
-      }
-    },
-    "v256": {
-      "instagram": {
-        "tarih": "2026-11-11T20:30:00+04:00",
-        "zernio_id": "6af45d591ca67720c7cd826e"
-      }
-    },
-    "v274": {
-      "youtube": {
-        "tarih": "2026-11-12T10:00:00+04:00",
-        "kervly_id": "p_EDqiyX5EZGQ_"
-      },
-      "tiktok": {
-        "tarih": "2026-11-12T10:00:00+04:00",
-        "zernio_id": "6af537379c29ee1a07a963ec"
-      }
-    },
-    "v272": {
-      "youtube": {
-        "tarih": "2026-11-12T18:00:00+04:00",
-        "kervly_id": "p_VCFHSsvAxcC0"
-      },
-      "tiktok": {
-        "tarih": "2026-11-12T18:00:00+04:00",
-        "zernio_id": "6af53739490f2cfdef96ee9b"
-      }
-    },
-    "v258": {
-      "instagram": {
-        "tarih": "2026-11-12T10:00:00+04:00",
-        "zernio_id": "6af537379c29ee1a07a963f2"
-      }
-    },
-    "v262": {
-      "instagram": {
-        "tarih": "2026-11-12T13:00:00+04:00",
-        "zernio_id": "6af537399c29ee1a07a963fe"
-      }
-    },
-    "v276": {
-      "instagram": {
-        "tarih": "2026-11-12T18:00:00+04:00",
-        "zernio_id": "6af537399c29ee1a07a96407"
-      }
-    },
-    "v260": {
-      "instagram": {
-        "tarih": "2026-11-12T16:45:00+04:00",
-        "zernio_id": "6af5aaad3c55c6ced0dede13"
-      }
-    },
-    "v279": {
-      "youtube": {
-        "tarih": "2026-11-12T20:30:00+04:00",
-        "kervly_id": "p_ZHQXwAV5UO9Q"
-      },
-      "tiktok": {
-        "tarih": "2026-11-12T20:30:00+04:00",
-        "zernio_id": "6af5af6b6f09779f8220094c"
-      }
-    },
-    "v283": {
-      "youtube": {
-        "tarih": "2026-11-12T23:30:00+04:00",
-        "kervly_id": "p_4905IirdRZ-m"
-      },
-      "tiktok": {
-        "tarih": "2026-11-12T23:30:00+04:00",
-        "zernio_id": "6af5af6c1bbc984754a8a89a"
-      }
-    },
-    "v231": {
-      "instagram": {
-        "tarih": "2026-11-12T20:30:00+04:00",
-        "zernio_id": "6af5af6a1dd2f2b58b539e69"
-      }
-    },
-    "v275": {
-      "tiktok": {
-        "tarih": "2026-11-13T10:00:00+04:00",
-        "zernio_id": "6af6884d6920aa2d03bede9a"
-      },
-      "youtube": {
-        "tarih": "2026-11-13T10:00:00+04:00",
-        "kervly_id": "p_O5FaI0pFNvE2"
-      }
-    },
-    "v266": {
-      "instagram": {
-        "tarih": "2026-11-13T10:00:00+04:00",
-        "zernio_id": "6af6884e9c3230e807469c81"
-      }
-    },
-    "v284": {
-      "youtube": {
-        "tarih": "2026-11-13T18:00:00+04:00",
-        "kervly_id": "p_5OA4vLK6I0_E"
-      },
-      "tiktok_iptal": {
-        "tarih": "2026-11-13T18:00:00+04:00",
-        "zernio_id": "6af6884e6920aa2d03bedea3"
-      }
-    },
-    "v267": {
-      "instagram": {
-        "tarih": "2026-11-13T13:00:00+04:00",
-        "zernio_id": "6af689ec4c1d59ec370d0bb3"
-      }
-    },
-    "v285": {
-      "instagram": {
-        "tarih": "2026-11-13T18:00:00+04:00",
-        "zernio_id": "6af689ec4c1d59ec370d0bb7"
-      }
-    },
-    "v261": {
-      "instagram": {
-        "tarih": "2026-11-13T16:45:00+04:00",
-        "zernio_id": "6af6fa45677f09ee877d32f5"
-      }
-    },
-    "v269": {
-      "instagram": {
-        "tarih": "2026-11-13T20:30:00+04:00",
-        "zernio_id": "6af6fda112641cca54b37e57"
-      }
-    },
-    "v280": {
-      "youtube": {
-        "tarih": "2026-11-13T20:30:00+04:00",
-        "kervly_id": "p_Rhc2n4rbVaii"
-      },
-      "tiktok": {
-        "tarih": "2026-11-16T10:00:00+04:00",
-        "zernio_id": "6afa7d15484e544a861a562c"
-      }
-    },
-    "v278": {
-      "youtube": {
-        "tarih": "2026-11-13T23:30:00+04:00",
-        "kervly_id": "p_fcDpZqUNXxhs"
-      },
-      "tiktok": {
-        "tarih": "2026-11-17T23:30:00+04:00",
-        "zernio_id": "6afc42f2afda27a80814835e"
-      }
-    },
-    "v287": {
-      "tiktok": {
-        "tarih": "2026-11-16T13:00:00+04:00",
-        "zernio_id": "6afa7d16484e544a861a563c"
-      },
-      "youtube": {
-        "tarih": "2026-11-17T10:00:00+04:00",
-        "kervly_id": "p_EcS4Npp-GuZg"
-      }
-    },
-    "v268": {
-      "instagram": {
-        "tarih": "2026-11-14T10:00:00+04:00",
-        "zernio_id": "6af7d9eb3bac29bc999e91dd"
-      }
-    },
-    "v263": {
-      "instagram": {
-        "tarih": "2026-11-14T13:00:00+04:00",
-        "zernio_id": "6af7d9ec3bac29bc999e91e1"
-      }
-    },
-    "v286": {
-      "tiktok": {
-        "tarih": "2026-11-16T20:30:00+04:00",
-        "zernio_id": "6afaf18b3176a1fd2da95d63"
-      },
-      "youtube": {
-        "tarih": "2026-11-17T20:30:00+04:00",
-        "kervly_id": "p_OPxPiIYsbt3w"
-      }
-    },
-    "v294": {
-      "instagram": {
-        "tarih": "2026-11-14T18:00:00+04:00",
-        "zernio_id": "6af7d9eddbec290a6f211412"
-      }
-    },
-    "v307": {
-      "instagram": {
-        "tarih": "2026-11-14T16:45:00+04:00",
-        "zernio_id": "6af84e27f97f33eef3d5b35b"
-      }
-    },
-    "v296": {
-      "instagram": {
-        "tarih": "2026-11-14T20:30:00+04:00",
-        "zernio_id": "6af84e28f97f33eef3d5b362"
-      }
-    },
-    "v290": {
-      "tiktok": {
-        "tarih": "2026-11-16T18:00:00+04:00",
-        "zernio_id": "6afa7d183c36be420494df69"
-      },
-      "youtube": {
-        "tarih": "2026-11-17T18:00:00+04:00",
-        "kervly_id": "p_ZdP07Sp9wqKr"
-      }
-    },
-    "v291": {
-      "tiktok": {
-        "tarih": "2026-11-16T23:30:00+04:00",
-        "zernio_id": "6afaf19008a3d5040c9421df"
-      },
-      "youtube": {
-        "tarih": "2026-11-17T23:30:00+04:00",
-        "kervly_id": "p_QDzmyjzcCD-D"
-      }
-    },
-    "v292": {
-      "tiktok": {
-        "tarih": "2026-11-17T10:00:00+04:00",
-        "zernio_id": "6afbce9e013d51bdb1c3bc41"
-      },
-      "youtube": {
-        "tarih": "2026-11-18T10:00:00+04:00",
-        "kervly_id": "p_X-1oQ-0PIQhy"
-      }
-    },
-    "v297": {
-      "instagram": {
-        "tarih": "2026-11-15T10:00:00+04:00",
-        "zernio_id": "6af92c069ee88ba2b50006ba"
-      }
-    },
-    "v298": {
-      "instagram": {
-        "tarih": "2026-11-15T13:00:00+04:00",
-        "zernio_id": "6af92c0667cbfc6409acded8"
-      }
-    },
-    "v300": {
-      "instagram": {
-        "tarih": "2026-11-15T18:00:00+04:00",
-        "zernio_id": "6af92c0767cbfc6409acdee3"
-      }
-    },
-    "v288": {
-      "tiktok": {
-        "tarih": "2026-11-17T18:00:00+04:00",
-        "zernio_id": "6afbce9f013d51bdb1c3bc4c"
-      },
-      "youtube": {
-        "tarih": "2026-11-18T18:00:00+04:00",
-        "kervly_id": "p_cLMvmq1Hx2z9"
-      }
-    },
-    "v295": {
-      "instagram": {
-        "tarih": "2026-11-15T16:45:00+04:00",
-        "zernio_id": "6af9a16cc047961ce5ec8adb"
-      }
-    },
-    "v301": {
-      "instagram": {
-        "tarih": "2026-11-15T20:30:00+04:00",
-        "zernio_id": "6af9a16cc047961ce5ec8ae0"
-      }
-    },
-    "v299": {
-      "instagram": {
-        "tarih": "2026-11-16T10:00:00+04:00",
-        "zernio_id": "6afa7d16484e544a861a5633"
-      }
-    },
-    "v302": {
-      "instagram": {
-        "tarih": "2026-11-16T13:00:00+04:00",
-        "zernio_id": "6afa7d17484e544a861a5641"
-      }
-    },
-    "v318": {
-      "instagram": {
-        "tarih": "2026-11-16T19:00:00+04:00",
-        "zernio_id": "6afa7d18484e544a861a565b"
-      }
-    },
-    "v305": {
-      "instagram": {
-        "tarih": "2026-11-16T16:45:00+04:00",
-        "zernio_id": "6afaefbd249bff98d8d15416"
-      }
-    },
-    "v304": {
-      "instagram": {
-        "tarih": "2026-11-16T20:30:00+04:00",
-        "zernio_id": "6afaf1904c63d1034693d92d"
-      }
-    },
-    "v323": {
-      "instagram": {
-        "tarih": "2026-11-17T10:00:00+04:00",
-        "zernio_id": "6afbce9f013d51bdb1c3bc46"
-      }
-    },
-    "v319": {
-      "instagram": {
-        "tarih": "2026-11-17T19:00:00+04:00",
-        "zernio_id": "6afbcea0ce106e6182543441"
-      }
-    },
-    "v331": {
-      "instagram": {
-        "tarih": "2026-11-17T13:00:00+04:00",
-        "zernio_id": "6afbd0b70faa3043c28c372a"
-      }
-    },
-    "v303": {
-      "instagram": {
-        "tarih": "2026-11-17T16:45:00+04:00",
-        "zernio_id": "6afc42f124f39a689f191ef8"
-      }
-    },
-    "v322": {
-      "instagram": {
-        "tarih": "2026-11-17T20:30:00+04:00",
-        "zernio_id": "6afc42f17bb582131dea7582"
-      }
-    },
-    "v306": {
-      "instagram": {
-        "tarih": "2026-11-18T10:00:00+04:00",
-        "zernio_id": "6afd1fe3d64dfe4eedef8a33"
-      }
-    },
-    "v308": {
-      "instagram": {
-        "tarih": "2026-11-18T13:00:00+04:00",
-        "zernio_id": "6afd1fe4d64dfe4eedef8a38"
-      }
-    },
-    "v320": {
-      "instagram": {
-        "tarih": "2026-11-18T19:00:00+04:00",
-        "zernio_id": "6afd1fe4d64dfe4eedef8a3d"
-      }
-    },
-    "v341": {
-      "instagram": {
-        "tarih": "2026-11-18T16:45:00+04:00",
-        "zernio_id": "6afd969a2e0aee658badb7bd"
-      }
-    },
-    "v337": {
-      "instagram": {
-        "tarih": "2026-11-18T20:30:00+04:00",
-        "zernio_id": "6afd969a2e0aee658badb7c2"
-      }
-    },
-    "v335": {
-      "instagram": {
-        "tarih": "2026-11-19T10:00:00+04:00",
-        "zernio_id": "6afe72d063a57dd72e32e674"
-      }
-    },
-    "v340": {
-      "instagram": {
-        "tarih": "2026-11-19T13:00:00+04:00",
-        "zernio_id": "6afe72d1adbb55b32dfe0c50"
-      }
-    },
-    "v342": {
-      "instagram": {
-        "tarih": "2026-11-19T19:00:00+04:00",
-        "zernio_id": "6afe72d1adbb55b32dfe0c54"
-      }
-    },
-    "v334": {
-      "instagram": {
-        "tarih": "2026-11-19T16:45:00+04:00",
-        "zernio_id": "6afee57638bac75da8f84457"
-      }
-    },
-    "v336": {
-      "instagram": {
-        "tarih": "2026-11-19T20:30:00+04:00",
-        "zernio_id": "6afee6ffd561659f0fa407f2"
-      }
-    },
-    "v338": {
-      "instagram": {
-        "tarih": "2026-11-20T10:00:00+04:00",
-        "zernio_id": "6affbdef1cd76b4581aef3f6"
-      }
-    },
-    "v343": {
-      "instagram": {
-        "tarih": "2026-11-20T13:00:00+04:00",
-        "zernio_id": "6affbdf03f4427fa0a777989"
-      }
-    },
-    "v333": {
-      "instagram": {
-        "tarih": "2026-11-20T19:00:00+04:00",
-        "zernio_id": "6affbdf0a4c60d9b913a5de7"
-      }
-    },
-    "v349": {
-      "instagram": {
-        "tarih": "2026-11-20T16:45:00+04:00",
-        "zernio_id": "6b0034e1b41455d37377a372"
-      }
-    },
-    "v348": {
-      "instagram": {
-        "tarih": "2026-11-20T20:30:00+04:00",
-        "zernio_id": "6b0034e250a15177c0862418"
-      }
-    },
-    "v350": {
-      "instagram": {
-        "tarih": "2026-11-21T10:00:00+04:00",
-        "zernio_id": "6b01101d5d461b96d6c9b481"
-      }
-    },
-    "v352": {
-      "instagram": {
-        "tarih": "2026-11-21T13:00:00+04:00",
-        "zernio_id": "6b01101d5d461b96d6c9b487"
-      }
-    },
-    "v351": {
-      "instagram": {
-        "tarih": "2026-11-21T19:00:00+04:00",
-        "zernio_id": "6b01101eccb96af41cc2fad8"
-      }
-    },
-    "v353": {
-      "instagram": {
-        "tarih": "2026-11-21T16:45:00+04:00",
-        "zernio_id": "6b01866ac1d5af1d3a53e488"
-      }
-    },
-    "v356": {
-      "instagram": {
-        "tarih": "2026-11-21T20:30:00+04:00",
-        "zernio_id": "6b01866a174a6828963da291"
-      }
-    },
-    "v360": {
-      "instagram": {
-        "tarih": "2026-11-22T10:00:00+04:00",
-        "zernio_id": "6b0261dad0c12e17564a8e69"
-      }
-    },
-    "v357": {
-      "instagram": {
-        "tarih": "2026-11-22T13:00:00+04:00",
-        "zernio_id": "6b0261da975722cfdc91a789"
-      }
-    },
-    "v355": {
-      "instagram": {
-        "tarih": "2026-11-22T19:00:00+04:00",
-        "zernio_id": "6b0261db975722cfdc91a78d"
-      }
-    },
-    "v354": {
-      "instagram": {
-        "tarih": "2026-11-22T16:45:00+04:00",
-        "zernio_id": "6b02d7c6a6534642f047987f"
-      }
-    },
-    "v362": {
-      "instagram": {
-        "tarih": "2026-11-22T20:30:00+04:00",
-        "zernio_id": "6b02d7c6a6534642f0479883"
-      }
-    },
-    "v359": {
-      "instagram": {
-        "tarih": "2026-11-23T10:00:00+04:00",
-        "zernio_id": "6b03b37661fe310f30df520b"
-      }
-    },
-    "v344": {
-      "instagram": {
-        "tarih": "2026-11-23T13:00:00+04:00",
-        "zernio_id": "6b03b37661fe310f30df520f"
-      }
-    },
-    "v358": {
-      "instagram": {
-        "tarih": "2026-11-23T19:00:00+04:00",
-        "zernio_id": "6b03b37661fe310f30df5213"
-      }
-    },
-    "v370": {
-      "instagram": {
-        "tarih": "2026-11-23T20:30:00+04:00",
-        "zernio_id": "6b0429511bd7347437eadbf1"
-      }
-    },
-    "v369": {
-      "instagram": {
-        "tarih": "2026-11-24T10:00:00+04:00",
-        "zernio_id": "6b050b5fa88d0c465df72ca2"
-      }
-    },
-    "v375": {
-      "instagram": {
-        "tarih": "2026-11-24T13:00:00+04:00",
-        "zernio_id": "6b050b5f533b60fb2444d52e"
-      }
-    },
-    "v363": {
-      "instagram": {
-        "tarih": "2026-11-24T19:00:00+04:00",
-        "zernio_id": "6b050b605c1e8c633084209c"
-      }
-    },
-    "v371": {
-      "instagram": {
-        "tarih": "2026-11-24T20:30:00+04:00",
-        "zernio_id": "6b057b2eec604ddce5c2810d"
-      }
-    },
-    "v368": {
-      "instagram": {
-        "tarih": "2026-11-25T10:00:00+04:00",
-        "zernio_id": "6b065663d24e6d7fe034d9ed"
-      }
-    },
-    "v374": {
-      "instagram": {
-        "tarih": "2026-11-25T13:00:00+04:00",
-        "zernio_id": "6b0656645774bfac6ffb0697"
-      }
-    },
-    "v367": {
-      "instagram": {
-        "tarih": "2026-11-25T19:00:00+04:00",
-        "zernio_id": "6b0656647280dae9a7642d51"
-      }
-    },
-    "v380": {
-      "instagram": {
-        "tarih": "2026-11-25T20:30:00+04:00",
-        "zernio_id": "6b06ce10c7a38a2587088830"
-      }
-    },
-    "v378": {
-      "instagram": {
-        "tarih": "2026-11-26T10:00:00+04:00",
-        "zernio_id": "6b07a771549a558ef939e56e"
-      }
-    },
-    "v381": {
-      "instagram": {
-        "tarih": "2026-11-26T13:00:00+04:00",
-        "zernio_id": "6b07a772f9bfe975afbed2db"
-      }
-    },
-    "v365": {
-      "instagram": {
-        "tarih": "2026-11-26T19:00:00+04:00",
-        "zernio_id": "6b07a772e45c4b43e61d699f"
-      }
-    },
-    "v387": {
-      "instagram": {
-        "tarih": "2026-11-26T20:30:00+04:00",
-        "zernio_id": "6b081eedecc6a19000cdf9bf"
-      }
-    },
-    "v382": {
-      "instagram": {
-        "tarih": "2026-11-27T10:00:00+04:00",
-        "zernio_id": "6b08f8c9ae5a04a2e022fbf6"
-      }
-    },
-    "v373": {
-      "instagram": {
-        "tarih": "2026-11-27T13:00:00+04:00",
-        "zernio_id": "6b08f8c93227d211f1708fd5"
-      }
-    },
-    "v376": {
-      "instagram": {
-        "tarih": "2026-11-27T19:00:00+04:00",
-        "zernio_id": "6b08f8caae5a04a2e022fbfc"
-      }
-    },
-    "v366": {
-      "instagram": {
-        "tarih": "2026-11-27T20:30:00+04:00",
-        "zernio_id": "6b097051450ee6857aaf003a"
-      }
-    },
-    "v388": {
-      "instagram": {
-        "tarih": "2026-11-28T10:00:00+04:00",
-        "zernio_id": "6b0a4a473bc382582765d1f3"
-      }
-    },
-    "v383": {
-      "instagram": {
-        "tarih": "2026-11-28T13:00:00+04:00",
-        "zernio_id": "6b0a4a473bc382582765d1f8"
-      }
-    },
-    "v384": {
-      "instagram": {
-        "tarih": "2026-11-28T19:00:00+04:00",
-        "zernio_id": "6b0a4a47f7491173ee4bf7f1"
-      }
-    },
-    "v385": {
-      "instagram": {
-        "tarih": "2026-11-28T20:30:00+04:00",
-        "zernio_id": "6b0ac191221430013144a36e"
-      }
-    },
-    "v393": {
-      "instagram": {
-        "tarih": "2026-11-29T10:00:00+04:00",
-        "zernio_id": "6b0b9c7a3982a88923f27574"
-      }
-    },
-    "v392": {
-      "instagram": {
-        "tarih": "2026-11-29T13:00:00+04:00",
-        "zernio_id": "6b0b9c7a3982a88923f27578"
-      }
-    },
-    "v405": {
-      "instagram": {
-        "tarih": "2026-11-29T19:00:00+04:00",
-        "zernio_id": "6b0b9c7a5207003301e5c729"
-      }
-    },
-    "v379": {
-      "instagram": {
-        "tarih": "2026-11-29T20:30:00+04:00",
-        "zernio_id": "6b0c13212a30346ab59c39ad"
-      }
-    },
-    "v400": {
-      "instagram": {
-        "tarih": "2026-11-30T11:00:00+04:00",
-        "zernio_id": "6b0ced8a379ee3f659bdc293"
-      }
-    },
-    "v386": {
-      "instagram": {
-        "tarih": "2026-11-30T13:00:00+04:00",
-        "zernio_id": "6b0ced8a379ee3f659bdc298"
-      }
-    },
-    "v390": {
-      "instagram": {
-        "tarih": "2026-11-30T19:00:00+04:00",
-        "zernio_id": "6b0ced8b379ee3f659bdc29c"
-      }
-    },
-    "v394": {
-      "instagram": {
-        "tarih": "2026-11-30T20:30:00+04:00",
-        "zernio_id": "6b0d64cfa4e9eb957c7a3993"
-      }
-    },
-    "v398": {
-      "instagram": {
-        "tarih": "2026-12-01T11:00:00+04:00",
-        "zernio_id": "6b0e423872a6d1152c0cb091"
-      }
-    },
-    "v391": {
-      "instagram": {
-        "tarih": "2026-12-01T13:00:00+04:00",
-        "zernio_id": "6b0e4238bd32533e165cf3f9"
-      }
-    },
-    "v404": {
-      "instagram": {
-        "tarih": "2026-12-01T19:00:00+04:00",
-        "zernio_id": "6b0e4238bd32533e165cf3fd"
-      }
-    },
-    "v401": {
-      "instagram": {
-        "tarih": "2026-12-01T20:30:00+04:00",
-        "zernio_id": "6b0eb781fa19e839a4def8bd"
-      }
-    },
-    "v402": {
-      "instagram": {
-        "tarih": "2026-12-02T11:00:00+04:00",
-        "zernio_id": "6b0f954c1864e623db0e9097"
-      }
-    },
-    "v395": {
-      "instagram": {
-        "tarih": "2026-12-02T13:00:00+04:00",
-        "zernio_id": "6b0f954dd9e6720127fb576c"
-      }
-    },
-    "v406": {
-      "instagram": {
-        "tarih": "2026-12-02T19:00:00+04:00",
-        "zernio_id": "6b0f954d1864e623db0e909d"
-      }
-    },
-    "v418": {
-      "instagram": {
-        "tarih": "2026-12-02T20:30:00+04:00",
-        "zernio_id": "6b100a33410f59d0b191988e"
-      }
-    },
-    "v421": {
-      "instagram": {
-        "tarih": "2026-12-03T11:00:00+04:00",
-        "zernio_id": "6b10e239a5ba4bfc594c606e"
-      }
-    },
-    "v422": {
-      "instagram": {
-        "tarih": "2026-12-03T13:00:00+04:00",
-        "zernio_id": "6b10e23aa5ba4bfc594c6075"
-      }
-    },
-    "v408": {
-      "instagram": {
-        "tarih": "2026-12-03T19:00:00+04:00",
-        "zernio_id": "6b10e23aa45cb5bbc25b1768"
-      }
-    },
-    "v420": {
-      "instagram": {
-        "tarih": "2026-12-03T20:30:00+04:00",
-        "zernio_id": "6b115b763538a151acdbfd6c"
-      }
-    },
-    "v423": {
-      "instagram": {
-        "tarih": "2026-12-04T11:00:00+04:00",
-        "zernio_id": "6b1234e0369feb8a1ade7efd"
-      }
-    },
-    "v415": {
-      "instagram": {
-        "tarih": "2026-12-04T13:00:00+04:00",
-        "zernio_id": "6b1234e0c0012d42acaac200"
-      }
-    },
-    "v409": {
-      "instagram": {
-        "tarih": "2026-12-04T19:00:00+04:00",
-        "zernio_id": "6b1234e1e98af65add66a577"
-      }
-    },
-    "v413": {
-      "instagram": {
-        "tarih": "2026-12-04T20:30:00+04:00",
-        "zernio_id": "6b12ab4db17ae2dc4c48fea4"
-      }
-    },
-    "v419": {
-      "instagram": {
-        "tarih": "2026-12-05T11:00:00+04:00",
-        "zernio_id": "6b1385137ba9d05d24da0f02"
-      }
-    },
-    "v416": {
-      "instagram": {
-        "tarih": "2026-12-05T13:00:00+04:00",
-        "zernio_id": "6b1385137ba9d05d24da0f07"
-      }
-    },
-    "v411": {
-      "instagram": {
-        "tarih": "2026-12-05T19:00:00+04:00",
-        "zernio_id": "6b1385137ba9d05d24da0f0d"
-      }
-    },
-    "v417": {
-      "instagram": {
-        "tarih": "2026-12-05T20:30:00+04:00",
-        "zernio_id": "6b13fd0201e0a38892cedee7"
-      }
-    },
-    "v389": {
-      "instagram": {
-        "tarih": "2026-12-06T11:00:00+04:00",
-        "zernio_id": "6b14d85ecdb0e28e75afb575"
-      }
-    },
-    "v425": {
-      "instagram": {
-        "tarih": "2026-12-06T13:00:00+04:00",
-        "zernio_id": "6b14d85ffc4d17a097e4d7c4"
-      }
-    },
-    "v434": {
-      "instagram": {
-        "tarih": "2026-12-06T19:00:00+04:00",
-        "zernio_id": "6b14d85f766255143bca49f5"
-      }
-    },
-    "v312": {
-      "youtube": {
-        "tarih": "2026-12-06T20:30:00+04:00",
-        "kervly_id": "p_4dGgAXxO0Uiu"
-      },
-      "tiktok": {
-        "tarih": "2026-12-08T13:00:00+04:00",
-        "zernio_id": "6b1781eb084c4a209b9256d2"
-      }
-    },
-    "v314": {
-      "youtube": {
-        "tarih": "2026-12-06T23:30:00+04:00",
-        "kervly_id": "p_vhAlep1nc1Wt"
-      },
-      "tiktok": {
-        "tarih": "2026-12-06T23:30:00+04:00",
-        "zernio_id": "6b15525875a4db5909a956d8"
-      }
-    },
-    "v438": {
-      "instagram": {
-        "tarih": "2026-12-06T20:30:00+04:00",
-        "zernio_id": "6b15525730e95f9d14403103"
-      }
-    },
-    "v315": {
-      "youtube": {
-        "tarih": "2026-12-07T10:00:00+04:00",
-        "kervly_id": "p_EDtxoMnkA0qy"
-      },
-      "tiktok": {
-        "tarih": "2026-12-07T10:00:00+04:00",
-        "zernio_id": "6b162d5f499874fe94bd8094"
-      }
-    },
-    "v310": {
-      "youtube": {
-        "tarih": "2026-12-07T18:00:00+04:00",
-        "kervly_id": "p_6KcQ_8Ru_QEL"
-      },
-      "tiktok": {
-        "tarih": "2026-12-07T18:00:00+04:00",
-        "zernio_id": "6b162d60f0702f98aba9c9ff"
-      }
-    },
-    "v424": {
-      "instagram": {
-        "tarih": "2026-12-07T11:00:00+04:00",
-        "zernio_id": "6b162d5fc829bfa8f8d005be"
-      }
-    },
-    "v427": {
-      "instagram": {
-        "tarih": "2026-12-07T13:00:00+04:00",
-        "zernio_id": "6b162d5f07264354d14c0390"
-      }
-    },
-    "v433": {
-      "instagram": {
-        "tarih": "2026-12-07T19:00:00+04:00",
-        "zernio_id": "6b162d60113de326b6db9c3c"
-      }
-    },
-    "v311": {
-      "youtube": {
-        "tarih": "2026-12-07T20:30:00+04:00",
-        "kervly_id": "p_qq-BedWZMWqD"
-      },
-      "tiktok": {
-        "tarih": "2026-12-07T20:30:00+04:00",
-        "zernio_id": "6b16a88dd5f4f04364ad4f5c"
-      }
-    },
-    "v316": {
-      "youtube": {
-        "tarih": "2026-12-07T23:30:00+04:00",
-        "kervly_id": "p_3OyUR7EWGC9J"
-      },
-      "tiktok": {
-        "tarih": "2026-12-07T23:30:00+04:00",
-        "zernio_id": "6b16a88edd6ee2dbc7144e2a"
-      }
-    },
-    "v430": {
-      "instagram": {
-        "tarih": "2026-12-07T20:30:00+04:00",
-        "zernio_id": "6b16a88ddd6ee2dbc7144e26"
-      }
-    },
-    "v293": {
-      "youtube": {
-        "tarih": "2026-12-08T10:00:00+04:00",
-        "kervly_id": "p_OMJ9PFNL1gTm"
-      },
-      "tiktok": {
-        "tarih": "2026-12-08T10:00:00+04:00",
-        "zernio_id": "6b1781ea82d692e54785290f"
-      }
-    },
-    "v313": {
-      "youtube": {
-        "tarih": "2026-12-08T18:00:00+04:00",
-        "kervly_id": "p_5mod7W4FxIyV"
-      },
-      "tiktok": {
-        "tarih": "2026-12-08T18:00:00+04:00",
-        "zernio_id": "6b1781eb6c4e29641ffa3a6d"
-      }
-    },
-    "v429": {
-      "instagram": {
-        "tarih": "2026-12-08T11:00:00+04:00",
-        "zernio_id": "6b1781ea82d692e547852915"
-      }
-    },
-    "v432": {
-      "instagram": {
-        "tarih": "2026-12-08T13:00:00+04:00",
-        "zernio_id": "6b1781eb084c4a209b9256dd"
-      }
-    },
-    "v435": {
-      "instagram": {
-        "tarih": "2026-12-08T19:00:00+04:00",
-        "zernio_id": "6b1781ec6c4e29641ffa3a72"
-      }
-    },
-    "v317": {
-      "youtube": {
-        "tarih": "2026-12-08T20:30:00+04:00",
-        "kervly_id": "p_ei8kAQhL4tWz"
-      }
-    }
+ "planlanan": {
+  "v001": {
+   "tarih": "2026-10-09T03:45:00+04:00",
+   "metricool_id": 391620429,
+   "not": "herkese açık yeniden yükleme; 03:10 test kopyası SELF_ONLY"
+  },
+  "v002": {
+   "tarih": "2026-10-09T03:15:00+04:00",
+   "metricool_id": 391616805
+  },
+  "v003": {
+   "tarih": "2026-10-09T10:00:00+04:00",
+   "metricool_id": 391622997,
+   "youtube": {
+    "tarih": "2026-10-09T20:15:00+04:00",
+    "metricool_id": 392186317
+   }
+  },
+  "v004": {
+   "tarih": "2026-10-09T15:00:00+04:00",
+   "metricool_id": 391623019,
+   "youtube": {
+    "tarih": "2026-10-09T20:17:00+04:00",
+    "metricool_id": 392186354
+   }
+  },
+  "v005": {
+   "tarih": "2026-10-09T18:00:00+04:00",
+   "metricool_id": 391623038,
+   "youtube": {
+    "tarih": "2026-10-09T20:19:00+04:00",
+    "metricool_id": 392186491
+   }
+  },
+  "v006": {
+   "tarih": "2026-10-11T10:00:00+04:00",
+   "metricool_id": 393092047,
+   "youtube": {
+    "tarih": "2026-10-11T10:00:00+04:00",
+    "metricool_id": 393092074
+   }
+  },
+  "v007": {
+   "tarih": "2026-10-11T15:00:00+04:00",
+   "metricool_id": 393092106,
+   "youtube": {
+    "tarih": "2026-10-11T15:00:00+04:00",
+    "metricool_id": 393092133
+   }
+  },
+  "v008": {
+   "tarih": "2026-10-11T18:00:00+04:00",
+   "metricool_id": 393092153,
+   "youtube": {
+    "tarih": "2026-10-11T18:00:00+04:00",
+    "metricool_id": 393092171
+   }
+  },
+  "v009": {
+   "tarih": "2026-10-13T10:00:00+04:00",
+   "metricool_id": 394593502,
+   "youtube": {
+    "tarih": "2026-10-13T10:00:00+04:00",
+    "metricool_id": 394593516
+   }
+  },
+  "v010": {
+   "tarih": "2026-10-13T15:00:00+04:00",
+   "metricool_id": 394784404,
+   "youtube": {
+    "tarih": "2026-10-13T15:00:00+04:00",
+    "metricool_id": 394784498
+   },
+   "not": "13 Ekim 14:06 v3 (vektör animasyon, dfki, fon müziği) videoyla güncellendi"
+  },
+  "v011": {
+   "tarih": "2026-10-13T18:00:00+04:00",
+   "metricool_id": 394784535,
+   "youtube": {
+    "tarih": "2026-10-13T18:00:00+04:00",
+    "metricool_id": 394784577
+   },
+   "not": "13 Ekim 14:06 v3 (vektör animasyon, dfki, fon müziği) videoyla güncellendi"
+  },
+  "v012": {
+   "tarih": "2026-10-14T10:00:00+04:00",
+   "metricool_id": 395544164,
+   "youtube": {
+    "tarih": "2026-10-15T01:39:00+04:00",
+    "kervly_id": "p_XEWimBh5SNy3",
+    "url": "https://www.youtube.com/shorts/ZHDcirmnREk",
+    "not": "Metricool limiti nedeniyle 14 Ekim gönderisi düştü; Kervly ile yayınlandı"
+   },
+   "tiktok": {
+    "tarih": "2026-10-18T23:00:00+04:00",
+    "zernio_id": "6ad4e53031dcaf44a1c30bc1"
+   },
+   "instagram": {
+    "tarih": "2026-10-18T23:00:00+04:00",
+    "zernio_id": "6ad4e53031dcaf44a1c30bc1"
+   }
+  },
+  "v013": {
+   "tarih": "2026-10-14T15:00:00+04:00",
+   "metricool_id": 395544210,
+   "youtube": {
+    "tarih": "2026-10-15T15:00:00+04:00",
+    "kervly_id": "p_MeQJ5ehoFtBH"
+   },
+   "tiktok": {
+    "tarih": "2026-10-19T21:00:00+04:00",
+    "zernio_id": "6ad4e533656c8046ffd908f5"
+   },
+   "instagram": {
+    "tarih": "2026-10-19T21:00:00+04:00",
+    "zernio_id": "6ad4e533656c8046ffd908f5"
+   }
+  },
+  "v014": {
+   "tarih": "2026-10-14T18:00:00+04:00",
+   "metricool_id": 395544246,
+   "youtube": {
+    "tarih": "2026-10-15T18:00:00+04:00",
+    "kervly_id": "p_1I26e92eTX1z"
+   },
+   "tiktok_iptal": {
+    "tarih": "2026-10-21T21:00:00+04:00",
+    "zernio_id": "6ad4e53555f71120991c3258"
+   },
+   "instagram_iptal": {
+    "tarih": "2026-10-21T21:00:00+04:00",
+    "zernio_id": "6ad4e53555f71120991c3258"
+   },
+   "tiktok": {
+    "tarih": "2026-10-21T21:00:00+04:00",
+    "zernio_id": "6ad8400075743c53b95ad52b"
+   },
+   "instagram": {
+    "tarih": "2026-10-21T21:00:00+04:00",
+    "zernio_id": "6ad8400075743c53b95ad52b"
+   }
+  },
+  "v015": {
+   "tiktok": {
+    "tarih": "2026-10-19T12:00:00+04:00",
+    "zernio_id": "6ad4e53246b2f868fecfa7be"
+   },
+   "youtube": {
+    "tarih": "2026-10-15T10:00:00+04:00",
+    "kervly_id": "p_gE239rDShOex"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-15T10:00:00+04:00",
+    "kervly_id": "p_EiAxK0_QF7W4",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "instagram": {
+    "tarih": "2026-10-19T12:00:00+04:00",
+    "zernio_id": "6ad4e53246b2f868fecfa7be"
+   }
+  },
+  "v016": {
+   "tiktok": {
+    "tarih": "2026-10-20T21:00:00+04:00",
+    "zernio_id": "6ad4e5348da0840ae24afcbe"
+   },
+   "youtube": {
+    "tarih": "2026-10-16T10:00:00+04:00",
+    "kervly_id": "p_w0rsru_U6L-g"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-16T10:00:00+04:00",
+    "kervly_id": "p_N9IXgdL_Ptel",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "instagram": {
+    "tarih": "2026-10-20T21:00:00+04:00",
+    "zernio_id": "6ad4e5348da0840ae24afcbe"
+   }
+  },
+  "v017": {
+   "tiktok": {
+    "tarih": "2026-10-20T12:00:00+04:00",
+    "zernio_id": "6ad4e533b15ebd20ede7a8fc"
+   },
+   "youtube": {
+    "tarih": "2026-10-16T15:00:00+04:00",
+    "kervly_id": "p_B39YPJAIWZ8w"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-16T15:00:00+04:00",
+    "kervly_id": "p_o9Fm9kGHw_1y",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "instagram": {
+    "tarih": "2026-10-20T12:00:00+04:00",
+    "zernio_id": "6ad4e533b15ebd20ede7a8fc"
+   }
+  },
+  "v018": {
+   "tiktok": {
+    "tarih": "2026-10-21T13:00:00+04:00",
+    "zernio_id": "6ad8333b4d987ef9ef514d10"
+   },
+   "youtube": {
+    "tarih": "2026-10-16T18:00:00+04:00",
+    "kervly_id": "p_GZfJKQXFaOP7"
+   }
+  },
+  "v019": {
+   "tiktok": {
+    "tarih": "2026-10-18T21:00:00+04:00",
+    "zernio_id": "6ad4e5349f9f9f8fb7d2bc3f"
+   },
+   "youtube": {
+    "tarih": "2026-10-17T10:00:00+04:00",
+    "kervly_id": "p_5b91PBu8JSVw"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-17T10:00:00+04:00",
+    "kervly_id": "p_OwO5bHiQ8mD-",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "instagram": {
+    "tarih": "2026-10-18T21:00:00+04:00",
+    "zernio_id": "6ad4e5349f9f9f8fb7d2bc3f"
+   }
+  },
+  "v020": {
+   "youtube": {
+    "tarih": "2026-10-17T15:00:00+04:00",
+    "kervly_id": "p_ccS1XW8drZZW"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-17T15:00:00+04:00",
+    "kervly_id": "p_96JUaVGOQ09O",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "tiktok_iptal": {
+    "tarih": "2026-10-24T12:00:00+04:00",
+    "zernio_id": "6ad4e537aac78fc19eee0804"
+   },
+   "instagram_iptal": {
+    "tarih": "2026-10-24T12:00:00+04:00",
+    "zernio_id": "6ad4e537aac78fc19eee0804"
+   },
+   "tiktok": {
+    "tarih": "2026-10-24T12:00:00+04:00",
+    "zernio_id": "6ad8400275743c53b95ad53c"
+   }
+  },
+  "v021": {
+   "youtube": {
+    "tarih": "2026-10-17T18:00:00+04:00",
+    "kervly_id": "p_2YaoUZhbbUMD"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-17T18:00:00+04:00",
+    "kervly_id": "p_szk9KwrE6D9K",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "tiktok_iptal": {
+    "tarih": "2026-10-23T21:00:00+04:00",
+    "zernio_id": "6ad4e5378bf2697e5f7988d0"
+   },
+   "instagram_iptal": {
+    "tarih": "2026-10-23T21:00:00+04:00",
+    "zernio_id": "6ad4e5378bf2697e5f7988d0"
+   },
+   "tiktok": {
+    "tarih": "2026-10-23T21:00:00+04:00",
+    "zernio_id": "6ad84002114d4a0dec3cf817"
+   }
+  },
+  "v022": {
+   "youtube": {
+    "tarih": "2026-10-18T10:00:00+04:00",
+    "kervly_id": "p_rDXcZpPgb66b"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-18T10:00:00+04:00",
+    "kervly_id": "p_oJIbB-x7VGWw",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "tiktok_iptal": {
+    "tarih": "2026-10-22T21:00:00+04:00",
+    "zernio_id": "6ad4e536d3a6de139adeefd8"
+   },
+   "instagram_iptal": {
+    "tarih": "2026-10-22T21:00:00+04:00",
+    "zernio_id": "6ad4e536d3a6de139adeefd8"
+   },
+   "tiktok": {
+    "tarih": "2026-10-22T21:00:00+04:00",
+    "zernio_id": "6ad8400106d80db284acdc07"
+   }
+  },
+  "v043": {
+   "youtube": {
+    "tarih": "2026-10-18T15:00:00+04:00",
+    "kervly_id": "p_hzNEE9hxO6k8"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-18T15:00:00+04:00",
+    "kervly_id": "p_aqrVBS2-LvIv",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "tiktok_iptal": {
+    "tarih": "2026-10-22T12:00:00+04:00",
+    "zernio_id": "6ad4e535b302b725a3b07abc"
+   },
+   "instagram_iptal": {
+    "tarih": "2026-10-22T12:00:00+04:00",
+    "zernio_id": "6ad4e535b302b725a3b07abc"
+   },
+   "tiktok": {
+    "tarih": "2026-10-22T12:00:00+04:00",
+    "zernio_id": "6ad8400075743c53b95ad534"
+   }
+  },
+  "v023": {
+   "youtube": {
+    "tarih": "2026-10-18T18:00:00+04:00",
+    "kervly_id": "p_Mfe7_8eWIT0x"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-18T18:00:00+04:00",
+    "kervly_id": "p_5PDXSvsT3div",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "tiktok_iptal": {
+    "tarih": "2026-10-23T12:00:00+04:00",
+    "zernio_id": "6ad4e536bbf50a789d5288f0"
+   },
+   "instagram_iptal": {
+    "tarih": "2026-10-23T12:00:00+04:00",
+    "zernio_id": "6ad4e536bbf50a789d5288f0"
+   },
+   "tiktok": {
+    "tarih": "2026-10-23T12:00:00+04:00",
+    "zernio_id": "6ad8400106d80db284acdc0b"
+   }
+  },
+  "v024": {
+   "tiktok": {
+    "tarih": "2026-10-19T10:00:00+04:00",
+    "zernio_id": "6ad4e531b32d41ed7cd36542"
+   },
+   "youtube": {
+    "tarih": "2026-10-19T10:00:00+04:00",
+    "kervly_id": "p_fZhmjS5uS0Z_"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-19T10:00:00+04:00",
+    "kervly_id": "p_fe9NSaxVdg4V",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "instagram": {
+    "tarih": "2026-10-19T10:00:00+04:00",
+    "zernio_id": "6ad4e531b32d41ed7cd36542"
+   }
+  },
+  "v025": {
+   "tiktok": {
+    "tarih": "2026-10-19T20:00:00+04:00",
+    "zernio_id": "6ad4e5326ddc0248f07d1331"
+   },
+   "youtube": {
+    "tarih": "2026-10-19T20:00:00+04:00",
+    "kervly_id": "p_E6E8dQpDmZNu"
+   },
+   "tiktok_kervly_hata": {
+    "tarih": "2026-10-19T15:00:00+04:00",
+    "kervly_id": "p_UWRcDzITe4ht",
+    "not": "Kervly TikTok gönderisi düştü (403 / invalid_client)"
+   },
+   "instagram": {
+    "tarih": "2026-10-19T20:00:00+04:00",
+    "zernio_id": "6ad4e5326ddc0248f07d1331"
+   }
+  },
+  "v045": {
+   "tiktok": {
+    "tarih": "2026-10-18T20:33:00+04:00",
+    "zernio_id": "6ad4e510ec364a70f347e488"
+   },
+   "instagram": {
+    "tarih": "2026-10-18T20:33:00+04:00",
+    "zernio_id": "6ad4e510ec364a70f347e488"
+   },
+   "youtube": {
+    "tarih": "2026-10-18T20:33:00+04:00",
+    "kervly_id": "p_wMQEQtKbIx7K"
+   }
+  },
+  "v046": {
+   "youtube": {
+    "tarih": "2026-10-19T13:00:00+04:00",
+    "kervly_id": "p_qSs_FUpRvbQ-"
+   },
+   "tiktok": {
+    "tarih": "2026-10-19T13:00:00+04:00",
+    "zernio_id": "6ad539993e416f103ec078fe"
+   },
+   "instagram": {
+    "tarih": "2026-10-19T13:00:00+04:00",
+    "zernio_id": "6ad539993e416f103ec078fe"
+   }
+  },
+  "v048": {
+   "youtube": {
+    "tarih": "2026-10-19T23:30:00+04:00",
+    "kervly_id": "p_suiabrux1JLM"
+   },
+   "tiktok": {
+    "tarih": "2026-10-19T23:30:00+04:00",
+    "zernio_id": "6ad539993e416f103ec07909"
+   },
+   "instagram": {
+    "tarih": "2026-10-19T23:30:00+04:00",
+    "zernio_id": "6ad539993e416f103ec07909"
+   }
+  },
+  "v053": {
+   "youtube": {
+    "tarih": "2026-10-19T18:00:00+04:00",
+    "kervly_id": "p_ZLzRvApHL667"
+   },
+   "tiktok": {
+    "tarih": "2026-10-19T18:00:00+04:00",
+    "zernio_id": "6ad59301879c86d73ea5915c"
+   },
+   "instagram": {
+    "tarih": "2026-10-19T18:00:00+04:00",
+    "zernio_id": "6ad59301879c86d73ea5915c"
+   }
+  },
+  "v062": {
+   "youtube": {
+    "tarih": "2026-10-20T10:00:00+04:00",
+    "kervly_id": "p_2wWC0FqHHi5n"
+   },
+   "tiktok": {
+    "tarih": "2026-10-28T13:00:00+04:00",
+    "zernio_id": "6ae16c47fdf9d6c5624829ce"
+   },
+   "instagram": {
+    "tarih": "2026-10-20T10:00:00+04:00",
+    "zernio_id": "6ad6e129b3d3065037928309"
+   }
+  },
+  "v049": {
+   "youtube": {
+    "tarih": "2026-10-20T13:00:00+04:00",
+    "kervly_id": "p_nwxgq-CursVm"
+   },
+   "tiktok": {
+    "tarih": "2026-10-20T13:00:00+04:00",
+    "zernio_id": "6ad6e1296f0e5fa2b2728a5e"
+   },
+   "instagram": {
+    "tarih": "2026-10-23T20:30:00+04:00",
+    "zernio_id": "6adb4a31816a5e215c6152ab"
+   }
+  },
+  "v055": {
+   "youtube": {
+    "tarih": "2026-10-20T18:00:00+04:00",
+    "kervly_id": "p_x7bOC0nY3eC4"
+   },
+   "tiktok": {
+    "tarih": "2026-10-20T18:00:00+04:00",
+    "zernio_id": "6ad6e12a6f0e5fa2b2728a64"
+   },
+   "instagram": {
+    "tarih": "2026-10-24T13:00:00+04:00",
+    "zernio_id": "6adc27a522e55297ad86cb7a"
+   }
+  },
+  "v065": {
+   "youtube": {
+    "tarih": "2026-10-20T20:30:00+04:00",
+    "kervly_id": "p_ksSf391JIyzo"
+   },
+   "tiktok": {
+    "tarih": "2026-10-25T13:00:00+04:00",
+    "zernio_id": "6add795a31e71d0c7a5cc4e2"
+   },
+   "instagram": {
+    "tarih": "2026-10-20T20:30:00+04:00",
+    "zernio_id": "6ad757b4700b7183ef334513"
+   }
+  },
+  "v058": {
+   "youtube": {
+    "tarih": "2026-10-20T23:30:00+04:00",
+    "kervly_id": "p_jC_3IlkTbX3f"
+   },
+   "tiktok": {
+    "tarih": "2026-10-20T23:30:00+04:00",
+    "zernio_id": "6ad757b4700b7183ef334519"
+   },
+   "instagram": {
+    "tarih": "2026-10-23T10:00:00+04:00",
+    "zernio_id": "6adad33676559621cd301470"
+   }
+  },
+  "v061": {
+   "youtube": {
+    "tarih": "2026-10-21T10:00:00+04:00",
+    "kervly_id": "p_B0aA95e-Sp7D"
+   },
+   "tiktok": {
+    "tarih": "2026-10-21T10:00:00+04:00",
+    "zernio_id": "6ad831101917040bc3af0243"
+   },
+   "instagram": {
+    "tarih": "2026-10-21T10:00:00+04:00",
+    "zernio_id": "6ad831101917040bc3af0243"
+   }
+  },
+  "v051": {
+   "youtube": {
+    "tarih": "2026-10-21T13:00:00+04:00",
+    "kervly_id": "p_Ia_PRCZMhsBA"
+   },
+   "instagram": {
+    "tarih": "2026-10-23T13:00:00+04:00",
+    "zernio_id": "6adad33600bc86429b5dbdb9"
+   }
+  },
+  "v054": {
+   "youtube": {
+    "tarih": "2026-10-21T18:00:00+04:00",
+    "kervly_id": "p_pU89j_qw8Aqc"
+   },
+   "instagram": {
+    "tarih": "2026-10-23T18:00:00+04:00",
+    "zernio_id": "6adad33600bc86429b5dbdbd"
+   }
+  },
+  "v097": {
+   "youtube": {
+    "tarih": "2026-10-21T20:30:00+04:00",
+    "kervly_id": "p_EegfJoVu2wm8"
+   },
+   "tiktok": {
+    "tarih": "2026-10-21T20:30:00+04:00",
+    "zernio_id": "6ad8ab1b4f28fa9bdfc83e6a"
+   },
+   "instagram": {
+    "tarih": "2026-10-21T20:30:00+04:00",
+    "zernio_id": "6ad8ab1b4f28fa9bdfc83e6a"
+   }
+  },
+  "v083": {
+   "youtube": {
+    "tarih": "2026-10-21T23:30:00+04:00",
+    "kervly_id": "p_fGSIOC5akwRy"
+   },
+   "instagram": {
+    "tarih": "2026-10-23T23:30:00+04:00",
+    "zernio_id": "6adb4a32816a5e215c6152bb"
+   }
+  },
+  "v067": {
+   "youtube": {
+    "tarih": "2026-10-22T10:00:00+04:00",
+    "kervly_id": "p_NCkYR_678hFW"
+   },
+   "tiktok": {
+    "tarih": "2026-10-27T13:00:00+04:00",
+    "zernio_id": "6ae01e57a067591e4dc6db81"
+   },
+   "instagram": {
+    "tarih": "2026-10-22T15:00:00+04:00",
+    "zernio_id": "6ad9d651e11ecfaa1f301221"
+   }
+  },
+  "v076": {
+   "youtube": {
+    "tarih": "2026-10-22T18:00:00+04:00",
+    "kervly_id": "p_G3QsNGWBtGoA"
+   },
+   "tiktok": {
+    "tarih": "2026-10-22T18:00:00+04:00",
+    "zernio_id": "6ad985469ef3b9b670bbc31e"
+   }
+  },
+  "v098": {
+   "youtube": {
+    "tarih": "2026-10-22T23:30:00+04:00",
+    "kervly_id": "p_Vu_EDQ_nT8W-"
+   },
+   "tiktok": {
+    "tarih": "2026-10-22T23:30:00+04:00",
+    "zernio_id": "6ad987dddd59c78a5782f976"
+   }
+  },
+  "v052": {
+   "instagram": {
+    "tarih": "2026-10-22T16:00:00+04:00",
+    "zernio_id": "6ad9d651e11ecfaa1f301228"
+   }
+  },
+  "v090": {
+   "instagram_iptal": {
+    "tarih": "2026-10-22T18:00:00+04:00",
+    "zernio_id": "6ad988efed658e60f596a90c"
+   },
+   "instagram": {
+    "tarih": "2026-10-22T18:00:00+04:00",
+    "zernio_id": "6ad9d651ab124936c560a002"
+   }
+  },
+  "v038": {
+   "youtube": {
+    "tarih": "2026-10-22T20:30:00+04:00",
+    "kervly_id": "p_3rS6lGigipTr"
+   },
+   "tiktok": {
+    "tarih": "2026-10-22T20:30:00+04:00",
+    "zernio_id": "6ad9fe57b3cecdd2c995e8e0"
+   },
+   "instagram": {
+    "tarih": "2026-10-22T20:30:00+04:00",
+    "zernio_id": "6ad9fe57b3cecdd2c995e8e0"
+   }
+  },
+  "v087": {
+   "instagram": {
+    "tarih": "2026-10-22T23:30:00+04:00",
+    "zernio_id": "6ad9fe59b466d4f7bf505547"
+   }
+  },
+  "v064": {
+   "youtube": {
+    "tarih": "2026-10-23T10:00:00+04:00",
+    "kervly_id": "p_wn-zX1NEr8kq"
+   },
+   "tiktok": {
+    "tarih": "2026-10-23T10:00:00+04:00",
+    "zernio_id": "6adad6053ba9cbd8295b3848"
+   }
+  },
+  "v070": {
+   "youtube": {
+    "tarih": "2026-10-23T18:00:00+04:00",
+    "kervly_id": "p_bIBxyg0PJE3k"
+   },
+   "tiktok": {
+    "tarih": "2026-10-23T18:00:00+04:00",
+    "zernio_id": "6adad6053ba9cbd8295b384c"
+   }
+  },
+  "v099": {
+   "youtube": {
+    "tarih": "2026-10-23T20:30:00+04:00",
+    "kervly_id": "p_6jFTVApXEdsY"
+   },
+   "tiktok": {
+    "tarih": "2026-10-23T20:30:00+04:00",
+    "zernio_id": "6adb5894b361b67a8f763a4f"
+   }
+  },
+  "v100": {
+   "youtube": {
+    "tarih": "2026-10-23T23:30:00+04:00",
+    "kervly_id": "p_en-XMNkand-k"
+   },
+   "tiktok": {
+    "tarih": "2026-10-23T23:30:00+04:00",
+    "zernio_id": "6adb5895b361b67a8f763a55"
+   }
+  },
+  "v068": {
+   "youtube": {
+    "tarih": "2026-10-24T10:00:00+04:00",
+    "kervly_id": "p_nynvP4yMpXvJ"
+   },
+   "tiktok": {
+    "tarih": "2026-10-26T13:00:00+04:00",
+    "zernio_id": "6adeca16f5009a82c917b2ce"
+   }
+  },
+  "v080": {
+   "youtube": {
+    "tarih": "2026-10-24T18:00:00+04:00",
+    "kervly_id": "p_10XpdaGAHtNI"
+   },
+   "tiktok": {
+    "tarih": "2026-10-29T13:00:00+04:00",
+    "zernio_id": "6ae2c0b9400caf25bdac162d"
+   }
+  },
+  "v084": {
+   "instagram": {
+    "tarih": "2026-10-24T10:00:00+04:00",
+    "zernio_id": "6adc27a522e55297ad86cb73"
+   }
+  },
+  "v091": {
+   "instagram": {
+    "tarih": "2026-10-24T18:00:00+04:00",
+    "zernio_id": "6adc27a622e55297ad86cb8c"
+   }
+  },
+  "v101": {
+   "youtube": {
+    "tarih": "2026-10-25T00:30:00+04:00",
+    "kervly_id": "p_vzCZHqxa9lEy",
+    "not": "20:30 yerine — Kervly günlük sınır (24 Ekim 5/5)"
+   },
+   "tiktok": {
+    "tarih": "2026-10-24T20:30:00+04:00",
+    "zernio_id": "6adca13140b11727d2946701"
+   }
+  },
+  "v102": {
+   "youtube": {
+    "tarih": "2026-10-26T00:30:00+04:00",
+    "kervly_id": "p_5x1IaUCr87cZ",
+    "not": "23:30 yerine — Kervly günlük sınır"
+   },
+   "tiktok": {
+    "tarih": "2026-10-24T23:30:00+04:00",
+    "zernio_id": "6adca13102cc85e9c4df88d3"
+   }
+  },
+  "v085": {
+   "instagram": {
+    "tarih": "2026-10-24T20:30:00+04:00",
+    "zernio_id": "6adca13102cc85e9c4df88cf"
+   }
+  },
+  "v082": {
+   "instagram": {
+    "tarih": "2026-10-24T23:30:00+04:00",
+    "zernio_id": "6adca13202cc85e9c4df88d7"
+   }
+  },
+  "v069": {
+   "youtube": {
+    "tarih": "2026-10-25T10:00:00+04:00",
+    "kervly_id": "p_cdeu9e4oesWB"
+   },
+   "tiktok": {
+    "tarih": "2026-10-25T10:00:00+04:00",
+    "zernio_id": "6add795931e71d0c7a5cc4d6"
+   }
+  },
+  "v066": {
+   "youtube": {
+    "tarih": "2026-10-25T18:00:00+04:00",
+    "kervly_id": "p_Qu7W1PvIaCBx"
+   },
+   "tiktok": {
+    "tarih": "2026-10-25T18:00:00+04:00",
+    "zernio_id": "6add795a31e71d0c7a5cc4e6"
+   }
+  },
+  "v086": {
+   "instagram": {
+    "tarih": "2026-10-25T10:00:00+04:00",
+    "zernio_id": "6add795931e71d0c7a5cc4da"
+   }
+  },
+  "v050": {
+   "instagram": {
+    "tarih": "2026-10-25T13:00:00+04:00",
+    "zernio_id": "6add795a31e71d0c7a5cc4de"
+   }
+  },
+  "v056": {
+   "instagram": {
+    "tarih": "2026-10-25T18:00:00+04:00",
+    "zernio_id": "6add795b31e71d0c7a5cc4ea"
+   }
+  },
+  "v103": {
+   "youtube": {
+    "tarih": "2026-10-25T20:30:00+04:00",
+    "kervly_id": "p_lHygG5jNIyA4"
+   },
+   "tiktok": {
+    "tarih": "2026-10-25T20:30:00+04:00",
+    "zernio_id": "6addf28ac577cd7016a7f255"
+   }
+  },
+  "v063": {
+   "youtube": {
+    "tarih": "2026-10-25T23:30:00+04:00",
+    "kervly_id": "p_bE8Tp8JuWha2"
+   },
+   "tiktok": {
+    "tarih": "2026-10-25T23:30:00+04:00",
+    "zernio_id": "6addf28b62d6fa3164709f9d"
+   }
+  },
+  "v094": {
+   "instagram": {
+    "tarih": "2026-10-25T20:30:00+04:00",
+    "zernio_id": "6addf28b62d6fa3164709f99"
+   }
+  },
+  "v088": {
+   "instagram": {
+    "tarih": "2026-10-25T23:30:00+04:00",
+    "zernio_id": "6addf28c62d6fa3164709fa1"
+   }
+  },
+  "v081": {
+   "youtube": {
+    "tarih": "2026-10-26T10:00:00+04:00",
+    "kervly_id": "p_urtDnCS0eQk2"
+   },
+   "tiktok": {
+    "tarih": "2026-10-26T10:00:00+04:00",
+    "zernio_id": "6adeca15f5009a82c917b2c2"
+   }
+  },
+  "v074": {
+   "youtube": {
+    "tarih": "2026-10-26T18:00:00+04:00",
+    "kervly_id": "p_7cxCFtObMBCL"
+   },
+   "tiktok": {
+    "tarih": "2026-10-26T18:00:00+04:00",
+    "zernio_id": "6adeca17f5009a82c917b2d2"
+   }
+  },
+  "v047": {
+   "instagram": {
+    "tarih": "2026-10-26T10:00:00+04:00",
+    "zernio_id": "6adeca16f5009a82c917b2c6"
+   }
+  },
+  "v112": {
+   "instagram": {
+    "tarih": "2026-10-26T13:00:00+04:00",
+    "zernio_id": "6adeca16f5009a82c917b2ca"
+   }
+  },
+  "v092": {
+   "instagram": {
+    "tarih": "2026-10-26T18:00:00+04:00",
+    "zernio_id": "6adeca17b548746026842614"
+   }
+  },
+  "v119": {
+   "youtube": {
+    "tarih": "2026-10-26T20:30:00+04:00",
+    "kervly_id": "p_1A83Yr7CkOp0"
+   },
+   "tiktok": {
+    "tarih": "2026-10-26T20:30:00+04:00",
+    "zernio_id": "6adf421e2be9ca30193916a3"
+   }
+  },
+  "v075": {
+   "youtube": {
+    "tarih": "2026-10-26T23:30:00+04:00",
+    "kervly_id": "p_u0-rG3UxDkiw"
+   },
+   "tiktok": {
+    "tarih": "2026-10-26T23:30:00+04:00",
+    "zernio_id": "6adf421f32a6aabd1deb7726"
+   }
+  },
+  "v105": {
+   "instagram": {
+    "tarih": "2026-10-26T20:30:00+04:00",
+    "zernio_id": "6adf421f2be9ca30193916af"
+   }
+  },
+  "v109": {
+   "instagram": {
+    "tarih": "2026-10-26T23:30:00+04:00",
+    "zernio_id": "6adf42202be9ca30193916b3"
+   }
+  },
+  "v073": {
+   "youtube": {
+    "tarih": "2026-10-27T10:00:00+04:00",
+    "kervly_id": "p_ML6ww3ljw9DG"
+   },
+   "tiktok": {
+    "tarih": "2026-10-30T13:00:00+04:00",
+    "zernio_id": "6ae4140cf0eb256ee652b175"
+   }
+  },
+  "v071": {
+   "youtube": {
+    "tarih": "2026-10-27T18:00:00+04:00",
+    "kervly_id": "p_RFEo7WJqWDJ4"
+   },
+   "tiktok": {
+    "tarih": "2026-10-31T13:00:00+04:00",
+    "zernio_id": "6ae56468c46276ae38273d14"
+   }
+  },
+  "v106": {
+   "instagram": {
+    "tarih": "2026-10-27T10:00:00+04:00",
+    "zernio_id": "6ae01e56a067591e4dc6db75"
+   }
+  },
+  "v110": {
+   "instagram": {
+    "tarih": "2026-10-27T13:00:00+04:00",
+    "zernio_id": "6ae01e57a067591e4dc6db79"
+   }
+  },
+  "v113": {
+   "instagram": {
+    "tarih": "2026-10-27T18:00:00+04:00",
+    "zernio_id": "6ae01e58a067591e4dc6db89"
+   }
+  },
+  "v120": {
+   "youtube": {
+    "tarih": "2026-10-27T20:30:00+04:00",
+    "kervly_id": "p_hrcZ4NKiKSMi"
+   },
+   "tiktok": {
+    "tarih": "2026-10-27T20:30:00+04:00",
+    "zernio_id": "6ae09db1da2148972b8ec309"
+   }
+  },
+  "v072": {
+   "youtube": {
+    "tarih": "2026-10-27T23:30:00+04:00",
+    "kervly_id": "p_oWQHWROncHYb"
+   },
+   "tiktok": {
+    "tarih": "2026-10-27T23:30:00+04:00",
+    "zernio_id": "6ae09db2c71fe67438c906e9"
+   }
+  },
+  "v114": {
+   "instagram": {
+    "tarih": "2026-10-27T20:30:00+04:00",
+    "zernio_id": "6ae09db179ac442445f3de4a"
+   }
+  },
+  "v108": {
+   "instagram": {
+    "tarih": "2026-10-27T23:30:00+04:00",
+    "zernio_id": "6ae09db2da2148972b8ec313"
+   }
+  },
+  "v059": {
+   "instagram": {
+    "tarih": "2026-10-28T10:00:00+04:00",
+    "zernio_id": "6ae16c45854be490daa415be"
+   }
+  },
+  "v057": {
+   "instagram": {
+    "tarih": "2026-10-28T13:00:00+04:00",
+    "zernio_id": "6ae16c46198b280b3bf196cf"
+   }
+  },
+  "v089": {
+   "instagram": {
+    "tarih": "2026-10-28T18:00:00+04:00",
+    "zernio_id": "6ae16c494e0ce730c5b437a4"
+   }
+  },
+  "v121": {
+   "youtube": {
+    "tarih": "2026-10-28T10:00:00+04:00",
+    "kervly_id": "p_jusE7mUYFwgJ"
+   },
+   "tiktok": {
+    "tarih": "2026-11-09T13:00:00+04:00",
+    "zernio_id": "6af144e573c8850cf9e069fe"
+   }
+  },
+  "v079": {
+   "youtube": {
+    "tarih": "2026-10-28T18:00:00+04:00",
+    "kervly_id": "p_7qwFLVKqIirQ"
+   },
+   "tiktok": {
+    "tarih": "2026-11-08T13:00:00+04:00",
+    "zernio_id": "6aefefd10edf5e6fc868454c"
+   }
+  },
+  "v107": {
+   "instagram": {
+    "tarih": "2026-10-28T20:30:00+04:00",
+    "zernio_id": "6ae1e358d4ad7bcdeac4b64c"
+   }
+  },
+  "v116": {
+   "instagram": {
+    "tarih": "2026-10-28T23:30:00+04:00",
+    "zernio_id": "6ae1e359d6de81a046924650"
+   }
+  },
+  "v122": {
+   "youtube": {
+    "tarih": "2026-10-28T20:30:00+04:00",
+    "kervly_id": "p_zIhqKiJXCo5p"
+   },
+   "tiktok": {
+    "tarih": "2026-10-28T20:30:00+04:00",
+    "zernio_id": "6ae1e5d9c2b6604c4cabe169"
+   }
+  },
+  "v077": {
+   "youtube": {
+    "tarih": "2026-10-28T23:30:00+04:00",
+    "kervly_id": "p_XvdbePe-kvhg"
+   },
+   "tiktok": {
+    "tarih": "2026-10-28T23:30:00+04:00",
+    "zernio_id": "6ae1e5dec2b6604c4cabe18d"
+   }
+  },
+  "v138": {
+   "youtube": {
+    "tarih": "2026-10-29T10:00:00+04:00",
+    "kervly_id": "p_GHoLO_u-_p97"
+   },
+   "tiktok": {
+    "tarih": "2026-10-29T10:00:00+04:00",
+    "zernio_id": "6ae2c0b83e50fbe25a54c13e"
+   }
+  },
+  "v139": {
+   "youtube": {
+    "tarih": "2026-10-29T18:00:00+04:00",
+    "kervly_id": "p_MKTJVJVVq4Fu"
+   },
+   "tiktok": {
+    "tarih": "2026-10-29T18:00:00+04:00",
+    "zernio_id": "6ae2c0bb3e50fbe25a54c165"
+   }
+  },
+  "v135": {
+   "instagram": {
+    "tarih": "2026-10-29T10:00:00+04:00",
+    "zernio_id": "6ae2c0b8400caf25bdac1629"
+   }
+  },
+  "v130": {
+   "instagram": {
+    "tarih": "2026-10-29T13:00:00+04:00",
+    "zernio_id": "6ae2c0b93e50fbe25a54c146"
+   }
+  },
+  "v137": {
+   "instagram": {
+    "tarih": "2026-10-29T18:00:00+04:00",
+    "zernio_id": "6ae2c0bb3e50fbe25a54c152"
+   }
+  },
+  "v144": {
+   "youtube": {
+    "tarih": "2026-10-29T20:30:00+04:00",
+    "kervly_id": "p_AM7VJ-xqhZzx"
+   },
+   "tiktok": {
+    "tarih": "2026-10-29T20:30:00+04:00",
+    "zernio_id": "6ae337d9f459ee0c89791f22"
+   }
+  },
+  "v140": {
+   "youtube": {
+    "tarih": "2026-10-29T23:30:00+04:00",
+    "kervly_id": "p_N05ulTh419mD"
+   },
+   "tiktok": {
+    "tarih": "2026-10-29T23:30:00+04:00",
+    "zernio_id": "6ae337da4756fb184b69bca6"
+   }
+  },
+  "v124": {
+   "instagram": {
+    "tarih": "2026-10-29T20:30:00+04:00",
+    "zernio_id": "6ae337da08cb9c487db76fe5"
+   }
+  },
+  "v127": {
+   "instagram": {
+    "tarih": "2026-10-29T23:30:00+04:00",
+    "zernio_id": "6ae337db08cb9c487db76ff1"
+   }
+  },
+  "v141": {
+   "youtube": {
+    "tarih": "2026-10-30T10:00:00+04:00",
+    "kervly_id": "p_txXQ_PK6fEu-"
+   },
+   "tiktok": {
+    "tarih": "2026-10-30T10:00:00+04:00",
+    "zernio_id": "6ae4140be3466f7fd00dbdab"
+   }
+  },
+  "v078": {
+   "youtube": {
+    "tarih": "2026-10-30T18:00:00+04:00",
+    "kervly_id": "p_fUtcnwwNSjt4"
+   },
+   "tiktok": {
+    "tarih": "2026-10-30T18:00:00+04:00",
+    "zernio_id": "6ae4140df50892676d1a6dc4"
+   }
+  },
+  "v125": {
+   "instagram": {
+    "tarih": "2026-10-30T10:00:00+04:00",
+    "zernio_id": "6ae4140bf0eb256ee652b16f"
+   }
+  },
+  "v128": {
+   "instagram": {
+    "tarih": "2026-10-30T13:00:00+04:00",
+    "zernio_id": "6ae4140df0eb256ee652b182"
+   }
+  },
+  "v111": {
+   "instagram": {
+    "tarih": "2026-10-30T18:00:00+04:00",
+    "zernio_id": "6ae4140ef50892676d1a6dca"
+   }
+  },
+  "v155": {
+   "youtube": {
+    "tarih": "2026-10-31T10:00:00+04:00",
+    "kervly_id": "p_bNsWQewV0xgp"
+   },
+   "tiktok": {
+    "tarih": "2026-10-31T10:00:00+04:00",
+    "zernio_id": "6ae56467893051088a4c03d8"
+   }
+  },
+  "v145": {
+   "youtube": {
+    "tarih": "2026-10-31T18:00:00+04:00",
+    "kervly_id": "p_-yWRqqNXiBh5"
+   },
+   "tiktok": {
+    "tarih": "2026-10-31T18:00:00+04:00",
+    "zernio_id": "6ae56469893051088a4c03e4"
+   }
+  },
+  "v131": {
+   "instagram": {
+    "tarih": "2026-10-31T10:00:00+04:00",
+    "zernio_id": "6ae56468c46276ae38273d10"
+   }
+  },
+  "v134": {
+   "instagram": {
+    "tarih": "2026-10-31T13:00:00+04:00",
+    "zernio_id": "6ae56468c46276ae38273d18"
+   }
+  },
+  "v165": {
+   "instagram": {
+    "tarih": "2026-10-31T18:00:00+04:00",
+    "zernio_id": "6ae56469893051088a4c03e8"
+   }
+  },
+  "v166": {
+   "youtube": {
+    "tarih": "2026-10-31T20:30:00+04:00",
+    "kervly_id": "p_zK9grqiksJ0j"
+   },
+   "tiktok": {
+    "tarih": "2026-10-31T20:30:00+04:00",
+    "zernio_id": "6ae5da3dedcafcd180656ec5"
+   }
+  },
+  "v151": {
+   "youtube": {
+    "tarih": "2026-10-31T23:30:00+04:00",
+    "kervly_id": "p_vETg0C9uk0Xx"
+   },
+   "tiktok": {
+    "tarih": "2026-10-31T23:30:00+04:00",
+    "zernio_id": "6ae5da3eedcafcd180656ecd"
+   }
+  },
+  "v123": {
+   "instagram": {
+    "tarih": "2026-10-31T20:30:00+04:00",
+    "zernio_id": "6ae5da3eedcafcd180656ec9"
+   }
+  },
+  "v133": {
+   "instagram": {
+    "tarih": "2026-10-31T23:30:00+04:00",
+    "zernio_id": "6ae5da3fedcafcd180656ed1"
+   }
+  },
+  "v152": {
+   "tiktok": {
+    "tarih": "2026-11-11T13:00:00+04:00",
+    "zernio_id": "6af3e5cab17fbfc37204d0e2"
+   },
+   "youtube": {
+    "tarih": "2026-11-01T10:00:00+04:00",
+    "kervly_id": "p_78auo1jX-kQl"
+   }
+  },
+  "v168": {
+   "instagram": {
+    "tarih": "2026-11-01T10:00:00+04:00",
+    "zernio_id": "6ae6b6b59e91be29c2d4a44c"
+   }
+  },
+  "v146": {
+   "tiktok": {
+    "tarih": "2026-11-01T13:00:00+04:00",
+    "zernio_id": "6ae6b6b69c4578564d637eac"
+   }
+  },
+  "v173": {
+   "instagram": {
+    "tarih": "2026-11-01T13:00:00+04:00",
+    "zernio_id": "6ae6b6b69e91be29c2d4a454"
+   }
+  },
+  "v167": {
+   "tiktok": {
+    "tarih": "2026-11-01T18:00:00+04:00",
+    "zernio_id": "6ae6b6b69e91be29c2d4a45c"
+   },
+   "youtube": {
+    "tarih": "2026-11-01T18:00:00+04:00",
+    "kervly_id": "p_qWe6mF33d2LO"
+   }
+  },
+  "v178": {
+   "instagram": {
+    "tarih": "2026-11-01T18:00:00+04:00",
+    "zernio_id": "6ae6b6b79c4578564d637eb4"
+   }
+  },
+  "v180": {
+   "tiktok": {
+    "tarih": "2026-11-01T20:30:00+04:00",
+    "zernio_id": "6ae72c3d7dc0f80794d8f728"
+   },
+   "youtube": {
+    "tarih": "2026-11-01T20:30:00+04:00",
+    "kervly_id": "p_kT8YGMhcmLH-"
+   }
+  },
+  "v169": {
+   "instagram": {
+    "tarih": "2026-11-01T20:30:00+04:00",
+    "zernio_id": "6ae72c3d11c81b9361604f80"
+   }
+  },
+  "v163": {
+   "tiktok": {
+    "tarih": "2026-11-01T23:30:00+04:00",
+    "zernio_id": "6ae72c3e11c81b9361604f89"
+   },
+   "youtube": {
+    "tarih": "2026-11-01T23:30:00+04:00",
+    "kervly_id": "p_oWHFnywn7xcT"
+   }
+  },
+  "v172": {
+   "instagram": {
+    "tarih": "2026-11-01T23:30:00+04:00",
+    "zernio_id": "6ae72c3e11c81b9361604f8f"
+   }
+  },
+  "v162": {
+   "youtube": {
+    "tarih": "2026-11-02T10:00:00+04:00",
+    "kervly_id": "p_EULFopPCejsg"
+   },
+   "tiktok": {
+    "tarih": "2026-11-13T13:00:00+04:00",
+    "zernio_id": "6af6884e6920aa2d03bede9f"
+   }
+  },
+  "v164": {
+   "youtube": {
+    "tarih": "2026-11-02T18:00:00+04:00",
+    "kervly_id": "p_hgSKtjvIBXu7"
+   },
+   "tiktok": {
+    "tarih": "2026-11-12T13:00:00+04:00",
+    "zernio_id": "6af537389c29ee1a07a963f6"
+   }
+  },
+  "v171": {
+   "instagram": {
+    "tarih": "2026-11-02T10:00:00+04:00",
+    "zernio_id": "6ae8079bb4dba486da461e5c"
+   }
+  },
+  "v150": {
+   "tiktok": {
+    "tarih": "2026-11-02T13:00:00+04:00",
+    "zernio_id": "6ae8079bb4dba486da461e60"
+   }
+  },
+  "v176": {
+   "instagram": {
+    "tarih": "2026-11-02T13:00:00+04:00",
+    "zernio_id": "6ae8079cb4dba486da461e64"
+   }
+  },
+  "v179": {
+   "instagram": {
+    "tarih": "2026-11-02T18:00:00+04:00",
+    "zernio_id": "6ae8079cb4dba486da461e6c"
+   }
+  },
+  "v149": {
+   "tiktok": {
+    "tarih": "2026-11-02T20:30:00+04:00",
+    "zernio_id": "6ae87de9529adb23a02e75b1"
+   },
+   "youtube": {
+    "tarih": "2026-11-02T20:30:00+04:00",
+    "kervly_id": "p_SEg7f1vWyvA3"
+   }
+  },
+  "v153": {
+   "tiktok": {
+    "tarih": "2026-11-02T23:30:00+04:00",
+    "zernio_id": "6ae87de905885f375b643fb3"
+   },
+   "youtube": {
+    "tarih": "2026-11-02T23:30:00+04:00",
+    "kervly_id": "p_iqubHiDNtKjk"
+   }
+  },
+  "v170": {
+   "instagram": {
+    "tarih": "2026-11-02T20:30:00+04:00",
+    "zernio_id": "6ae87dea05885f375b643fbb"
+   }
+  },
+  "v117": {
+   "instagram": {
+    "tarih": "2026-11-02T22:00:00+04:00",
+    "zernio_id": "6ae87dea05885f375b643fc7"
+   }
+  },
+  "v192": {
+   "youtube": {
+    "tarih": "2026-11-03T10:00:00+04:00",
+    "kervly_id": "p_mAVjU8-Img0b"
+   },
+   "tiktok": {
+    "tarih": "2026-11-03T10:00:00+04:00",
+    "zernio_id": "6ae958d97f40abfb769c47ae"
+   }
+  },
+  "v181": {
+   "youtube": {
+    "tarih": "2026-11-03T18:00:00+04:00",
+    "kervly_id": "p_gwPuieodbE3q"
+   },
+   "tiktok": {
+    "tarih": "2026-11-03T18:00:00+04:00",
+    "zernio_id": "6ae958db3a3842025a6ea1a7"
+   }
+  },
+  "v174": {
+   "instagram": {
+    "tarih": "2026-11-03T10:00:00+04:00",
+    "zernio_id": "6ae958d97f40abfb769c47b2"
+   }
+  },
+  "v190": {
+   "tiktok": {
+    "tarih": "2026-11-03T13:00:00+04:00",
+    "zernio_id": "6ae958da7f40abfb769c47b6"
+   }
+  },
+  "v132": {
+   "instagram": {
+    "tarih": "2026-11-03T13:00:00+04:00",
+    "zernio_id": "6ae958da7f40abfb769c47c4"
+   }
+  },
+  "v202": {
+   "instagram": {
+    "tarih": "2026-11-03T18:00:00+04:00",
+    "zernio_id": "6ae958db7f40abfb769c47c9"
+   }
+  },
+  "v182": {
+   "youtube": {
+    "tarih": "2026-11-03T20:30:00+04:00",
+    "kervly_id": "p_-5ZTI-APb-MY"
+   },
+   "tiktok": {
+    "tarih": "2026-11-03T20:30:00+04:00",
+    "zernio_id": "6ae9cf6ab292c0c8134e41a4"
+   }
+  },
+  "v189": {
+   "youtube": {
+    "tarih": "2026-11-03T23:30:00+04:00",
+    "kervly_id": "p_d836d4AkxCxW"
+   },
+   "tiktok": {
+    "tarih": "2026-11-03T23:30:00+04:00",
+    "zernio_id": "6ae9cf6bb292c0c8134e41b3"
+   }
+  },
+  "v207": {
+   "instagram": {
+    "tarih": "2026-11-03T20:30:00+04:00",
+    "zernio_id": "6ae9cf6a10cd558e5a43bea7"
+   }
+  },
+  "v205": {
+   "instagram": {
+    "tarih": "2026-11-03T22:00:00+04:00",
+    "zernio_id": "6ae9cf6ab292c0c8134e41ac"
+   }
+  },
+  "v191": {
+   "youtube": {
+    "tarih": "2026-11-04T10:00:00+04:00",
+    "kervly_id": "p_Swy3MR1L8ZZe"
+   },
+   "tiktok": {
+    "tarih": "2026-11-04T10:00:00+04:00",
+    "zernio_id": "6aeaab262c8f0f7f858d5c82"
+   }
+  },
+  "v187": {
+   "youtube": {
+    "tarih": "2026-11-04T18:00:00+04:00",
+    "kervly_id": "p_vyrlEEEhpXXk"
+   },
+   "tiktok": {
+    "tarih": "2026-11-10T13:00:00+04:00",
+    "zernio_id": "6af2933c66eba159433dc788"
+   }
+  },
+  "v209": {
+   "instagram": {
+    "tarih": "2026-11-04T10:00:00+04:00",
+    "zernio_id": "6aeaab272c8f0f7f858d5c86"
+   }
+  },
+  "v193": {
+   "tiktok": {
+    "tarih": "2026-11-04T13:00:00+04:00",
+    "zernio_id": "6aeaab272c8f0f7f858d5c8a"
+   }
+  },
+  "v204": {
+   "instagram": {
+    "tarih": "2026-11-04T13:00:00+04:00",
+    "zernio_id": "6aeaab272c8f0f7f858d5c8e"
+   }
+  },
+  "v214": {
+   "instagram": {
+    "tarih": "2026-11-04T18:00:00+04:00",
+    "zernio_id": "6aeaab282c8f0f7f858d5c9e"
+   }
+  },
+  "v198": {
+   "youtube": {
+    "tarih": "2026-11-05T10:00:00+04:00",
+    "kervly_id": "p_R6xOO_y9IMlr"
+   },
+   "tiktok": {
+    "tarih": "2026-11-05T10:00:00+04:00",
+    "zernio_id": "6aebfd1efae96bace096fec8"
+   }
+  },
+  "v200": {
+   "youtube": {
+    "tarih": "2026-11-05T18:00:00+04:00",
+    "kervly_id": "p_LrN1XIFHXUdm"
+   },
+   "tiktok": {
+    "tarih": "2026-11-05T18:00:00+04:00",
+    "zernio_id": "6aebfd20fae96bace096fed4"
+   }
+  },
+  "v188": {
+   "youtube": {
+    "tarih": "2026-11-04T20:30:00+04:00",
+    "kervly_id": "p_1fQF8jKAqew4"
+   },
+   "tiktok": {
+    "tarih": "2026-11-06T13:00:00+04:00",
+    "zernio_id": "6aed51309a56d04209c46ba4"
+   }
+  },
+  "v195": {
+   "youtube": {
+    "tarih": "2026-11-04T23:30:00+04:00",
+    "kervly_id": "p_nLrpfoMF61FB"
+   },
+   "tiktok": {
+    "tarih": "2026-11-05T13:00:00+04:00",
+    "zernio_id": "6aebfd1ffae96bace096fecc"
+   }
+  },
+  "v211": {
+   "instagram": {
+    "tarih": "2026-11-05T10:00:00+04:00",
+    "zernio_id": "6aebfd1ee0b9b41880dd4d59"
+   }
+  },
+  "v203": {
+   "instagram": {
+    "tarih": "2026-11-05T13:00:00+04:00",
+    "zernio_id": "6aebfd1ffae96bace096fed0"
+   }
+  },
+  "v217": {
+   "instagram": {
+    "tarih": "2026-11-05T18:00:00+04:00",
+    "zernio_id": "6aebfd20fae96bace096fed8"
+   }
+  },
+  "v213": {
+   "instagram": {
+    "tarih": "2026-11-05T16:45:00+04:00",
+    "zernio_id": "6aec739d4b238a1d2b3e543e"
+   }
+  },
+  "v183": {
+   "youtube": {
+    "tarih": "2026-11-05T20:30:00+04:00",
+    "kervly_id": "p_w1xaA-XVSdlc"
+   },
+   "tiktok": {
+    "tarih": "2026-11-05T20:30:00+04:00",
+    "zernio_id": "6aec75e46e0c828ba618a9fa"
+   }
+  },
+  "v201": {
+   "youtube": {
+    "tarih": "2026-11-05T23:30:00+04:00",
+    "kervly_id": "p_Va63sfCo75-q"
+   },
+   "tiktok": {
+    "tarih": "2026-11-05T23:30:00+04:00",
+    "zernio_id": "6aec75e56e0c828ba618aa07"
+   }
+  },
+  "v206": {
+   "instagram": {
+    "tarih": "2026-11-05T20:30:00+04:00",
+    "zernio_id": "6aec75e46e0c828ba618a9ff"
+   }
+  },
+  "v194": {
+   "youtube": {
+    "tarih": "2026-11-06T10:00:00+04:00",
+    "kervly_id": "p_ngbVaf2A4op3"
+   },
+   "tiktok": {
+    "tarih": "2026-11-06T10:00:00+04:00",
+    "zernio_id": "6aed51319a56d04209c46bb2"
+   }
+  },
+  "v184": {
+   "youtube": {
+    "tarih": "2026-11-06T18:00:00+04:00",
+    "kervly_id": "p_DnQxwq884pWO"
+   },
+   "tiktok": {
+    "tarih": "2026-11-06T18:00:00+04:00",
+    "zernio_id": "6aed51329a56d04209c46bc2"
+   }
+  },
+  "v208": {
+   "instagram": {
+    "tarih": "2026-11-06T10:00:00+04:00",
+    "zernio_id": "6aed51309a56d04209c46ba0"
+   }
+  },
+  "v129": {
+   "instagram": {
+    "tarih": "2026-11-06T13:00:00+04:00",
+    "zernio_id": "6aed51319a56d04209c46ba8"
+   }
+  },
+  "v215": {
+   "instagram": {
+    "tarih": "2026-11-06T18:00:00+04:00",
+    "zernio_id": "6aed52f8325b657c58a6a526"
+   }
+  },
+  "v218": {
+   "instagram": {
+    "tarih": "2026-11-06T16:45:00+04:00",
+    "zernio_id": "6aedc169027f5e0487bcd489"
+   }
+  },
+  "v161": {
+   "youtube": {
+    "tarih": "2026-11-06T20:30:00+04:00",
+    "kervly_id": "p_5mWIfusuyk0w"
+   },
+   "tiktok": {
+    "tarih": "2026-11-06T20:30:00+04:00",
+    "zernio_id": "6aedc7a48b16944614792f26"
+   }
+  },
+  "v199": {
+   "youtube": {
+    "tarih": "2026-11-06T23:30:00+04:00",
+    "kervly_id": "p_qFWS29Nj0U6i"
+   },
+   "tiktok": {
+    "tarih": "2026-11-06T23:30:00+04:00",
+    "zernio_id": "6aedc7a58b16944614792f2e"
+   }
+  },
+  "v220": {
+   "instagram": {
+    "tarih": "2026-11-06T20:30:00+04:00",
+    "zernio_id": "6aedc985bb0964625b397806"
+   }
+  },
+  "v142": {
+   "youtube": {
+    "tarih": "2026-11-07T10:00:00+04:00",
+    "kervly_id": "p_gfnuL3_viV_b"
+   },
+   "tiktok": {
+    "tarih": "2026-11-07T10:00:00+04:00",
+    "zernio_id": "6aee9e70a06bee9a4e66c970"
+   }
+  },
+  "v186": {
+   "youtube": {
+    "tarih": "2026-11-07T18:00:00+04:00",
+    "kervly_id": "p_HNMG0TZZD7yM"
+   },
+   "tiktok": {
+    "tarih": "2026-11-07T18:00:00+04:00",
+    "zernio_id": "6aee9e72ce3d80dbef005f0e"
+   }
+  },
+  "v221": {
+   "instagram": {
+    "tarih": "2026-11-07T10:00:00+04:00",
+    "zernio_id": "6aee9e71ce3d80dbef005f02"
+   }
+  },
+  "v157": {
+   "tiktok": {
+    "tarih": "2026-11-07T13:00:00+04:00",
+    "zernio_id": "6aee9e71ce3d80dbef005f06"
+   }
+  },
+  "v223": {
+   "instagram": {
+    "tarih": "2026-11-07T13:00:00+04:00",
+    "zernio_id": "6aee9e72ce3d80dbef005f0a"
+   }
+  },
+  "v224": {
+   "instagram": {
+    "tarih": "2026-11-07T18:00:00+04:00",
+    "zernio_id": "6aee9e72a06bee9a4e66c986"
+   }
+  },
+  "v230": {
+   "instagram": {
+    "tarih": "2026-11-07T16:45:00+04:00",
+    "zernio_id": "6aef11ebe925dee8b3ace49e"
+   }
+  },
+  "v185": {
+   "youtube": {
+    "tarih": "2026-11-07T20:30:00+04:00",
+    "kervly_id": "p_5Kdzkz1_IT8g"
+   },
+   "tiktok": {
+    "tarih": "2026-11-07T20:30:00+04:00",
+    "zernio_id": "6aef148302b3c7761b7de5b6"
+   }
+  },
+  "v245": {
+   "youtube": {
+    "tarih": "2026-11-07T23:30:00+04:00",
+    "kervly_id": "p_q0qgyhDPKqUp"
+   },
+   "tiktok": {
+    "tarih": "2026-11-07T23:30:00+04:00",
+    "zernio_id": "6aef14841f7edebfc3ba802c"
+   }
+  },
+  "v232": {
+   "instagram": {
+    "tarih": "2026-11-07T20:30:00+04:00",
+    "zernio_id": "6aef148302b3c7761b7de5ba"
+   }
+  },
+  "v235": {
+   "youtube": {
+    "tarih": "2026-11-08T10:00:00+04:00",
+    "kervly_id": "p_aBSIWfHDICw2"
+   },
+   "tiktok": {
+    "tarih": "2026-11-08T10:00:00+04:00",
+    "zernio_id": "6aefefd0a21a0f867c64af96"
+   }
+  },
+  "v247": {
+   "youtube": {
+    "tarih": "2026-11-08T18:00:00+04:00",
+    "kervly_id": "p_V2Ac6lBPdAp6"
+   },
+   "tiktok": {
+    "tarih": "2026-11-08T18:00:00+04:00",
+    "zernio_id": "6aefefd28936ce27219446da"
+   }
+  },
+  "v219": {
+   "instagram": {
+    "tarih": "2026-11-08T10:00:00+04:00",
+    "zernio_id": "6aefefd18936ce27219446d1"
+   }
+  },
+  "v227": {
+   "instagram": {
+    "tarih": "2026-11-08T13:00:00+04:00",
+    "zernio_id": "6aefefd2a21a0f867c64afa3"
+   }
+  },
+  "v225": {
+   "instagram": {
+    "tarih": "2026-11-08T18:00:00+04:00",
+    "zernio_id": "6aefefd3a21a0f867c64afa7"
+   }
+  },
+  "v234": {
+   "youtube": {
+    "tarih": "2026-11-08T23:30:00+04:00",
+    "kervly_id": "p_-0LkTjV_6lw-"
+   },
+   "tiktok": {
+    "tarih": "2026-11-08T23:30:00+04:00",
+    "zernio_id": "6af0bf99da058fbe307f989f"
+   }
+  },
+  "v246": {
+   "youtube": {
+    "tarih": "2026-11-09T20:30:00+04:00",
+    "kervly_id": "p_-9cdpz6dFtzp"
+   },
+   "tiktok": {
+    "tarih": "2026-11-09T20:30:00+04:00",
+    "zernio_id": "6af0bf9ada058fbe307f98b1"
+   }
+  },
+  "v136": {
+   "instagram": {
+    "tarih": "2026-11-09T16:45:00+04:00",
+    "zernio_id": "6af0c0e40f8113ef5994214d"
+   }
+  },
+  "v226": {
+   "instagram": {
+    "tarih": "2026-11-09T20:30:00+04:00",
+    "zernio_id": "6af0c0e46be05fe8708391eb"
+   }
+  },
+  "v233": {
+   "youtube": {
+    "tarih": "2026-11-09T10:00:00+04:00",
+    "kervly_id": "p_UIVCGbX0ktIb"
+   },
+   "tiktok": {
+    "tarih": "2026-11-09T10:00:00+04:00",
+    "zernio_id": "6af144e573c8850cf9e069f5"
+   }
+  },
+  "v237": {
+   "youtube": {
+    "tarih": "2026-11-09T18:00:00+04:00",
+    "kervly_id": "p_JJRM36Y17Ehx"
+   },
+   "tiktok": {
+    "tarih": "2026-11-09T18:00:00+04:00",
+    "zernio_id": "6af144e673c8850cf9e06a06"
+   }
+  },
+  "v118": {
+   "instagram": {
+    "tarih": "2026-11-09T13:00:00+04:00",
+    "zernio_id": "6af144e673c8850cf9e06a02"
+   }
+  },
+  "v253": {
+   "instagram": {
+    "tarih": "2026-11-09T18:00:00+04:00",
+    "zernio_id": "6af144e673c8850cf9e06a0e"
+   }
+  },
+  "v228": {
+   "instagram": {
+    "tarih": "2026-11-09T10:00:00+04:00",
+    "zernio_id": "6af1461a2a44b9bfb856dafe"
+   }
+  },
+  "v250": {
+   "youtube": {
+    "tarih": "2026-11-09T23:30:00+04:00",
+    "kervly_id": "p_E-VTt1EVNDAQ"
+   },
+   "tiktok": {
+    "tarih": "2026-11-09T23:30:00+04:00",
+    "zernio_id": "6af1b7979b5a4ec788d20130"
+   }
+  },
+  "v238": {
+   "youtube": {
+    "tarih": "2026-11-10T10:00:00+04:00",
+    "kervly_id": "p_4IPxnmVFs3OW"
+   },
+   "tiktok": {
+    "tarih": "2026-11-10T10:00:00+04:00",
+    "zernio_id": "6af2933b66eba159433dc77f"
+   }
+  },
+  "v239": {
+   "youtube": {
+    "tarih": "2026-11-10T18:00:00+04:00",
+    "kervly_id": "p_GHxS9fqg072S"
+   },
+   "tiktok": {
+    "tarih": "2026-11-10T18:00:00+04:00",
+    "zernio_id": "6af2933d3c3f58c081a94a06"
+   }
+  },
+  "v216": {
+   "instagram": {
+    "tarih": "2026-11-10T10:00:00+04:00",
+    "zernio_id": "6af2933c3c3f58c081a94a01"
+   }
+  },
+  "v254": {
+   "instagram": {
+    "tarih": "2026-11-10T18:00:00+04:00",
+    "zernio_id": "6af2933d4a9c06770677a0f7"
+   }
+  },
+  "v177": {
+   "instagram": {
+    "tarih": "2026-11-10T13:00:00+04:00",
+    "zernio_id": "6af295623cc09667b84d17ef"
+   }
+  },
+  "v095": {
+   "instagram": {
+    "tarih": "2026-11-10T16:45:00+04:00",
+    "zernio_id": "6af30b4c6f5f91e90d8f80d6"
+   }
+  },
+  "v270": {
+   "youtube": {
+    "tarih": "2026-11-10T20:30:00+04:00",
+    "kervly_id": "p_CROQbBsacoj6"
+   },
+   "tiktok": {
+    "tarih": "2026-11-10T20:30:00+04:00",
+    "zernio_id": "6af31030127e73d09c6be05e"
+   }
+  },
+  "v244": {
+   "youtube": {
+    "tarih": "2026-11-10T23:30:00+04:00",
+    "kervly_id": "p_NHwGJbfAgtKy"
+   },
+   "tiktok": {
+    "tarih": "2026-11-10T23:30:00+04:00",
+    "zernio_id": "6af310316ee091558171c767"
+   }
+  },
+  "v257": {
+   "instagram": {
+    "tarih": "2026-11-10T20:30:00+04:00",
+    "zernio_id": "6af31030cf5c88300202f55c"
+   }
+  },
+  "v154": {
+   "youtube": {
+    "tarih": "2026-11-11T10:00:00+04:00",
+    "kervly_id": "p_oucxYM_z0yXV"
+   },
+   "tiktok": {
+    "tarih": "2026-11-11T10:00:00+04:00",
+    "zernio_id": "6af3e5c9b17fbfc37204d0d8"
+   }
+  },
+  "v160": {
+   "youtube": {
+    "tarih": "2026-11-11T18:00:00+04:00",
+    "kervly_id": "p_c-87oIxpjirF"
+   },
+   "tiktok": {
+    "tarih": "2026-11-11T18:00:00+04:00",
+    "zernio_id": "6af3e5cb1b16fc7466bf83c9"
+   }
+  },
+  "v264": {
+   "instagram": {
+    "tarih": "2026-11-11T10:00:00+04:00",
+    "zernio_id": "6af3e5cab17fbfc37204d0de"
+   }
+  },
+  "v259": {
+   "instagram": {
+    "tarih": "2026-11-11T13:00:00+04:00",
+    "zernio_id": "6af3e5ca1b16fc7466bf83be"
+   }
+  },
+  "v255": {
+   "instagram": {
+    "tarih": "2026-11-11T18:00:00+04:00",
+    "zernio_id": "6af3e5cb1b16fc7466bf83cf"
+   }
+  },
+  "v271": {
+   "youtube": {
+    "tarih": "2026-11-11T20:30:00+04:00",
+    "kervly_id": "p_o-poV7UtIJv1"
+   },
+   "tiktok": {
+    "tarih": "2026-11-11T20:30:00+04:00",
+    "zernio_id": "6af45d58921dc9beb6040aa6"
+   }
+  },
+  "v273": {
+   "youtube": {
+    "tarih": "2026-11-11T23:30:00+04:00",
+    "kervly_id": "p_N_iRZ-udjy3i"
+   },
+   "tiktok": {
+    "tarih": "2026-11-11T23:30:00+04:00",
+    "zernio_id": "6af45d591ca67720c7cd8275"
+   }
+  },
+  "v265": {
+   "instagram": {
+    "tarih": "2026-11-11T16:45:00+04:00",
+    "zernio_id": "6af45d5864a5571df99a6cdc"
+   }
+  },
+  "v256": {
+   "instagram": {
+    "tarih": "2026-11-11T20:30:00+04:00",
+    "zernio_id": "6af45d591ca67720c7cd826e"
+   }
+  },
+  "v274": {
+   "youtube": {
+    "tarih": "2026-11-12T10:00:00+04:00",
+    "kervly_id": "p_EDqiyX5EZGQ_"
+   },
+   "tiktok": {
+    "tarih": "2026-11-12T10:00:00+04:00",
+    "zernio_id": "6af537379c29ee1a07a963ec"
+   }
+  },
+  "v272": {
+   "youtube": {
+    "tarih": "2026-11-12T18:00:00+04:00",
+    "kervly_id": "p_VCFHSsvAxcC0"
+   },
+   "tiktok": {
+    "tarih": "2026-11-12T18:00:00+04:00",
+    "zernio_id": "6af53739490f2cfdef96ee9b"
+   }
+  },
+  "v258": {
+   "instagram": {
+    "tarih": "2026-11-12T10:00:00+04:00",
+    "zernio_id": "6af537379c29ee1a07a963f2"
+   }
+  },
+  "v262": {
+   "instagram": {
+    "tarih": "2026-11-12T13:00:00+04:00",
+    "zernio_id": "6af537399c29ee1a07a963fe"
+   }
+  },
+  "v276": {
+   "instagram": {
+    "tarih": "2026-11-12T18:00:00+04:00",
+    "zernio_id": "6af537399c29ee1a07a96407"
+   }
+  },
+  "v260": {
+   "instagram": {
+    "tarih": "2026-11-12T16:45:00+04:00",
+    "zernio_id": "6af5aaad3c55c6ced0dede13"
+   }
+  },
+  "v279": {
+   "youtube": {
+    "tarih": "2026-11-12T20:30:00+04:00",
+    "kervly_id": "p_ZHQXwAV5UO9Q"
+   },
+   "tiktok": {
+    "tarih": "2026-11-12T20:30:00+04:00",
+    "zernio_id": "6af5af6b6f09779f8220094c"
+   }
+  },
+  "v283": {
+   "youtube": {
+    "tarih": "2026-11-12T23:30:00+04:00",
+    "kervly_id": "p_4905IirdRZ-m"
+   },
+   "tiktok": {
+    "tarih": "2026-11-12T23:30:00+04:00",
+    "zernio_id": "6af5af6c1bbc984754a8a89a"
+   }
+  },
+  "v231": {
+   "instagram": {
+    "tarih": "2026-11-12T20:30:00+04:00",
+    "zernio_id": "6af5af6a1dd2f2b58b539e69"
+   }
+  },
+  "v275": {
+   "tiktok": {
+    "tarih": "2026-11-13T10:00:00+04:00",
+    "zernio_id": "6af6884d6920aa2d03bede9a"
+   },
+   "youtube": {
+    "tarih": "2026-11-13T10:00:00+04:00",
+    "kervly_id": "p_O5FaI0pFNvE2"
+   }
+  },
+  "v266": {
+   "instagram": {
+    "tarih": "2026-11-13T10:00:00+04:00",
+    "zernio_id": "6af6884e9c3230e807469c81"
+   }
+  },
+  "v284": {
+   "youtube": {
+    "tarih": "2026-11-13T18:00:00+04:00",
+    "kervly_id": "p_5OA4vLK6I0_E"
+   },
+   "tiktok_iptal": {
+    "tarih": "2026-11-13T18:00:00+04:00",
+    "zernio_id": "6af6884e6920aa2d03bedea3"
+   }
+  },
+  "v267": {
+   "instagram": {
+    "tarih": "2026-11-13T13:00:00+04:00",
+    "zernio_id": "6af689ec4c1d59ec370d0bb3"
+   }
+  },
+  "v285": {
+   "instagram": {
+    "tarih": "2026-11-13T18:00:00+04:00",
+    "zernio_id": "6af689ec4c1d59ec370d0bb7"
+   }
+  },
+  "v261": {
+   "instagram": {
+    "tarih": "2026-11-13T16:45:00+04:00",
+    "zernio_id": "6af6fa45677f09ee877d32f5"
+   }
+  },
+  "v269": {
+   "instagram": {
+    "tarih": "2026-11-13T20:30:00+04:00",
+    "zernio_id": "6af6fda112641cca54b37e57"
+   }
+  },
+  "v280": {
+   "youtube": {
+    "tarih": "2026-11-13T20:30:00+04:00",
+    "kervly_id": "p_Rhc2n4rbVaii"
+   },
+   "tiktok": {
+    "tarih": "2026-11-16T10:00:00+04:00",
+    "zernio_id": "6afa7d15484e544a861a562c"
+   }
+  },
+  "v278": {
+   "youtube": {
+    "tarih": "2026-11-13T23:30:00+04:00",
+    "kervly_id": "p_fcDpZqUNXxhs"
+   },
+   "tiktok": {
+    "tarih": "2026-11-17T23:30:00+04:00",
+    "zernio_id": "6afc42f2afda27a80814835e"
+   }
+  },
+  "v287": {
+   "tiktok": {
+    "tarih": "2026-11-16T13:00:00+04:00",
+    "zernio_id": "6afa7d16484e544a861a563c"
+   },
+   "youtube": {
+    "tarih": "2026-11-17T10:00:00+04:00",
+    "kervly_id": "p_EcS4Npp-GuZg"
+   }
+  },
+  "v268": {
+   "instagram": {
+    "tarih": "2026-11-14T10:00:00+04:00",
+    "zernio_id": "6af7d9eb3bac29bc999e91dd"
+   }
+  },
+  "v263": {
+   "instagram": {
+    "tarih": "2026-11-14T13:00:00+04:00",
+    "zernio_id": "6af7d9ec3bac29bc999e91e1"
+   }
+  },
+  "v286": {
+   "tiktok": {
+    "tarih": "2026-11-16T20:30:00+04:00",
+    "zernio_id": "6afaf18b3176a1fd2da95d63"
+   },
+   "youtube": {
+    "tarih": "2026-11-17T20:30:00+04:00",
+    "kervly_id": "p_OPxPiIYsbt3w"
+   }
+  },
+  "v294": {
+   "instagram": {
+    "tarih": "2026-11-14T18:00:00+04:00",
+    "zernio_id": "6af7d9eddbec290a6f211412"
+   }
+  },
+  "v307": {
+   "instagram": {
+    "tarih": "2026-11-14T16:45:00+04:00",
+    "zernio_id": "6af84e27f97f33eef3d5b35b"
+   }
+  },
+  "v296": {
+   "instagram": {
+    "tarih": "2026-11-14T20:30:00+04:00",
+    "zernio_id": "6af84e28f97f33eef3d5b362"
+   }
+  },
+  "v290": {
+   "tiktok": {
+    "tarih": "2026-11-16T18:00:00+04:00",
+    "zernio_id": "6afa7d183c36be420494df69"
+   },
+   "youtube": {
+    "tarih": "2026-11-17T18:00:00+04:00",
+    "kervly_id": "p_ZdP07Sp9wqKr"
+   }
+  },
+  "v291": {
+   "tiktok": {
+    "tarih": "2026-11-16T23:30:00+04:00",
+    "zernio_id": "6afaf19008a3d5040c9421df"
+   },
+   "youtube": {
+    "tarih": "2026-11-17T23:30:00+04:00",
+    "kervly_id": "p_QDzmyjzcCD-D"
+   }
+  },
+  "v292": {
+   "tiktok": {
+    "tarih": "2026-11-17T10:00:00+04:00",
+    "zernio_id": "6afbce9e013d51bdb1c3bc41"
+   },
+   "youtube": {
+    "tarih": "2026-11-18T10:00:00+04:00",
+    "kervly_id": "p_X-1oQ-0PIQhy"
+   }
+  },
+  "v297": {
+   "instagram": {
+    "tarih": "2026-11-15T10:00:00+04:00",
+    "zernio_id": "6af92c069ee88ba2b50006ba"
+   }
+  },
+  "v298": {
+   "instagram": {
+    "tarih": "2026-11-15T13:00:00+04:00",
+    "zernio_id": "6af92c0667cbfc6409acded8"
+   }
+  },
+  "v300": {
+   "instagram": {
+    "tarih": "2026-11-15T18:00:00+04:00",
+    "zernio_id": "6af92c0767cbfc6409acdee3"
+   }
+  },
+  "v288": {
+   "tiktok": {
+    "tarih": "2026-11-17T18:00:00+04:00",
+    "zernio_id": "6afbce9f013d51bdb1c3bc4c"
+   },
+   "youtube": {
+    "tarih": "2026-11-18T18:00:00+04:00",
+    "kervly_id": "p_cLMvmq1Hx2z9"
+   }
+  },
+  "v295": {
+   "instagram": {
+    "tarih": "2026-11-15T16:45:00+04:00",
+    "zernio_id": "6af9a16cc047961ce5ec8adb"
+   }
+  },
+  "v301": {
+   "instagram": {
+    "tarih": "2026-11-15T20:30:00+04:00",
+    "zernio_id": "6af9a16cc047961ce5ec8ae0"
+   }
+  },
+  "v299": {
+   "instagram": {
+    "tarih": "2026-11-16T10:00:00+04:00",
+    "zernio_id": "6afa7d16484e544a861a5633"
+   }
+  },
+  "v302": {
+   "instagram": {
+    "tarih": "2026-11-16T13:00:00+04:00",
+    "zernio_id": "6afa7d17484e544a861a5641"
+   }
+  },
+  "v318": {
+   "instagram": {
+    "tarih": "2026-11-16T19:00:00+04:00",
+    "zernio_id": "6afa7d18484e544a861a565b"
+   }
+  },
+  "v305": {
+   "instagram": {
+    "tarih": "2026-11-16T16:45:00+04:00",
+    "zernio_id": "6afaefbd249bff98d8d15416"
+   }
+  },
+  "v304": {
+   "instagram": {
+    "tarih": "2026-11-16T20:30:00+04:00",
+    "zernio_id": "6afaf1904c63d1034693d92d"
+   }
+  },
+  "v323": {
+   "instagram": {
+    "tarih": "2026-11-17T10:00:00+04:00",
+    "zernio_id": "6afbce9f013d51bdb1c3bc46"
+   }
+  },
+  "v319": {
+   "instagram": {
+    "tarih": "2026-11-17T19:00:00+04:00",
+    "zernio_id": "6afbcea0ce106e6182543441"
+   }
+  },
+  "v331": {
+   "instagram": {
+    "tarih": "2026-11-17T13:00:00+04:00",
+    "zernio_id": "6afbd0b70faa3043c28c372a"
+   }
+  },
+  "v303": {
+   "instagram": {
+    "tarih": "2026-11-17T16:45:00+04:00",
+    "zernio_id": "6afc42f124f39a689f191ef8"
+   }
+  },
+  "v322": {
+   "instagram": {
+    "tarih": "2026-11-17T20:30:00+04:00",
+    "zernio_id": "6afc42f17bb582131dea7582"
+   }
+  },
+  "v306": {
+   "instagram": {
+    "tarih": "2026-11-18T10:00:00+04:00",
+    "zernio_id": "6afd1fe3d64dfe4eedef8a33"
+   }
+  },
+  "v308": {
+   "instagram": {
+    "tarih": "2026-11-18T13:00:00+04:00",
+    "zernio_id": "6afd1fe4d64dfe4eedef8a38"
+   }
+  },
+  "v320": {
+   "instagram": {
+    "tarih": "2026-11-18T19:00:00+04:00",
+    "zernio_id": "6afd1fe4d64dfe4eedef8a3d"
+   }
+  },
+  "v341": {
+   "instagram": {
+    "tarih": "2026-11-18T16:45:00+04:00",
+    "zernio_id": "6afd969a2e0aee658badb7bd"
+   }
+  },
+  "v337": {
+   "instagram": {
+    "tarih": "2026-11-18T20:30:00+04:00",
+    "zernio_id": "6afd969a2e0aee658badb7c2"
+   }
+  },
+  "v335": {
+   "instagram": {
+    "tarih": "2026-11-19T10:00:00+04:00",
+    "zernio_id": "6afe72d063a57dd72e32e674"
+   }
+  },
+  "v340": {
+   "instagram": {
+    "tarih": "2026-11-19T13:00:00+04:00",
+    "zernio_id": "6afe72d1adbb55b32dfe0c50"
+   }
+  },
+  "v342": {
+   "instagram": {
+    "tarih": "2026-11-19T19:00:00+04:00",
+    "zernio_id": "6afe72d1adbb55b32dfe0c54"
+   }
+  },
+  "v334": {
+   "instagram": {
+    "tarih": "2026-11-19T16:45:00+04:00",
+    "zernio_id": "6afee57638bac75da8f84457"
+   }
+  },
+  "v336": {
+   "instagram": {
+    "tarih": "2026-11-19T20:30:00+04:00",
+    "zernio_id": "6afee6ffd561659f0fa407f2"
+   }
+  },
+  "v338": {
+   "instagram": {
+    "tarih": "2026-11-20T10:00:00+04:00",
+    "zernio_id": "6affbdef1cd76b4581aef3f6"
+   }
+  },
+  "v343": {
+   "instagram": {
+    "tarih": "2026-11-20T13:00:00+04:00",
+    "zernio_id": "6affbdf03f4427fa0a777989"
+   }
+  },
+  "v333": {
+   "instagram": {
+    "tarih": "2026-11-20T19:00:00+04:00",
+    "zernio_id": "6affbdf0a4c60d9b913a5de7"
+   }
+  },
+  "v349": {
+   "instagram": {
+    "tarih": "2026-11-20T16:45:00+04:00",
+    "zernio_id": "6b0034e1b41455d37377a372"
+   }
+  },
+  "v348": {
+   "instagram": {
+    "tarih": "2026-11-20T20:30:00+04:00",
+    "zernio_id": "6b0034e250a15177c0862418"
+   }
+  },
+  "v350": {
+   "instagram": {
+    "tarih": "2026-11-21T10:00:00+04:00",
+    "zernio_id": "6b01101d5d461b96d6c9b481"
+   }
+  },
+  "v352": {
+   "instagram": {
+    "tarih": "2026-11-21T13:00:00+04:00",
+    "zernio_id": "6b01101d5d461b96d6c9b487"
+   }
+  },
+  "v351": {
+   "instagram": {
+    "tarih": "2026-11-21T19:00:00+04:00",
+    "zernio_id": "6b01101eccb96af41cc2fad8"
+   }
+  },
+  "v353": {
+   "instagram": {
+    "tarih": "2026-11-21T16:45:00+04:00",
+    "zernio_id": "6b01866ac1d5af1d3a53e488"
+   }
+  },
+  "v356": {
+   "instagram": {
+    "tarih": "2026-11-21T20:30:00+04:00",
+    "zernio_id": "6b01866a174a6828963da291"
+   }
+  },
+  "v360": {
+   "instagram": {
+    "tarih": "2026-11-22T10:00:00+04:00",
+    "zernio_id": "6b0261dad0c12e17564a8e69"
+   }
+  },
+  "v357": {
+   "instagram": {
+    "tarih": "2026-11-22T13:00:00+04:00",
+    "zernio_id": "6b0261da975722cfdc91a789"
+   }
+  },
+  "v355": {
+   "instagram": {
+    "tarih": "2026-11-22T19:00:00+04:00",
+    "zernio_id": "6b0261db975722cfdc91a78d"
+   }
+  },
+  "v354": {
+   "instagram": {
+    "tarih": "2026-11-22T16:45:00+04:00",
+    "zernio_id": "6b02d7c6a6534642f047987f"
+   }
+  },
+  "v362": {
+   "instagram": {
+    "tarih": "2026-11-22T20:30:00+04:00",
+    "zernio_id": "6b02d7c6a6534642f0479883"
+   }
+  },
+  "v359": {
+   "instagram": {
+    "tarih": "2026-11-23T10:00:00+04:00",
+    "zernio_id": "6b03b37661fe310f30df520b"
+   }
+  },
+  "v344": {
+   "instagram": {
+    "tarih": "2026-11-23T13:00:00+04:00",
+    "zernio_id": "6b03b37661fe310f30df520f"
+   }
+  },
+  "v358": {
+   "instagram": {
+    "tarih": "2026-11-23T19:00:00+04:00",
+    "zernio_id": "6b03b37661fe310f30df5213"
+   }
+  },
+  "v370": {
+   "instagram": {
+    "tarih": "2026-11-23T20:30:00+04:00",
+    "zernio_id": "6b0429511bd7347437eadbf1"
+   }
+  },
+  "v369": {
+   "instagram": {
+    "tarih": "2026-11-24T10:00:00+04:00",
+    "zernio_id": "6b050b5fa88d0c465df72ca2"
+   }
+  },
+  "v375": {
+   "instagram": {
+    "tarih": "2026-11-24T13:00:00+04:00",
+    "zernio_id": "6b050b5f533b60fb2444d52e"
+   }
+  },
+  "v363": {
+   "instagram": {
+    "tarih": "2026-11-24T19:00:00+04:00",
+    "zernio_id": "6b050b605c1e8c633084209c"
+   }
+  },
+  "v371": {
+   "instagram": {
+    "tarih": "2026-11-24T20:30:00+04:00",
+    "zernio_id": "6b057b2eec604ddce5c2810d"
+   }
+  },
+  "v368": {
+   "instagram": {
+    "tarih": "2026-11-25T10:00:00+04:00",
+    "zernio_id": "6b065663d24e6d7fe034d9ed"
+   }
+  },
+  "v374": {
+   "instagram": {
+    "tarih": "2026-11-25T13:00:00+04:00",
+    "zernio_id": "6b0656645774bfac6ffb0697"
+   }
+  },
+  "v367": {
+   "instagram": {
+    "tarih": "2026-11-25T19:00:00+04:00",
+    "zernio_id": "6b0656647280dae9a7642d51"
+   }
+  },
+  "v380": {
+   "instagram": {
+    "tarih": "2026-11-25T20:30:00+04:00",
+    "zernio_id": "6b06ce10c7a38a2587088830"
+   }
+  },
+  "v378": {
+   "instagram": {
+    "tarih": "2026-11-26T10:00:00+04:00",
+    "zernio_id": "6b07a771549a558ef939e56e"
+   }
+  },
+  "v381": {
+   "instagram": {
+    "tarih": "2026-11-26T13:00:00+04:00",
+    "zernio_id": "6b07a772f9bfe975afbed2db"
+   }
+  },
+  "v365": {
+   "instagram": {
+    "tarih": "2026-11-26T19:00:00+04:00",
+    "zernio_id": "6b07a772e45c4b43e61d699f"
+   }
+  },
+  "v387": {
+   "instagram": {
+    "tarih": "2026-11-26T20:30:00+04:00",
+    "zernio_id": "6b081eedecc6a19000cdf9bf"
+   }
+  },
+  "v382": {
+   "instagram": {
+    "tarih": "2026-11-27T10:00:00+04:00",
+    "zernio_id": "6b08f8c9ae5a04a2e022fbf6"
+   }
+  },
+  "v373": {
+   "instagram": {
+    "tarih": "2026-11-27T13:00:00+04:00",
+    "zernio_id": "6b08f8c93227d211f1708fd5"
+   }
+  },
+  "v376": {
+   "instagram": {
+    "tarih": "2026-11-27T19:00:00+04:00",
+    "zernio_id": "6b08f8caae5a04a2e022fbfc"
+   }
+  },
+  "v366": {
+   "instagram": {
+    "tarih": "2026-11-27T20:30:00+04:00",
+    "zernio_id": "6b097051450ee6857aaf003a"
+   }
+  },
+  "v388": {
+   "instagram": {
+    "tarih": "2026-11-28T10:00:00+04:00",
+    "zernio_id": "6b0a4a473bc382582765d1f3"
+   }
+  },
+  "v383": {
+   "instagram": {
+    "tarih": "2026-11-28T13:00:00+04:00",
+    "zernio_id": "6b0a4a473bc382582765d1f8"
+   }
+  },
+  "v384": {
+   "instagram": {
+    "tarih": "2026-11-28T19:00:00+04:00",
+    "zernio_id": "6b0a4a47f7491173ee4bf7f1"
+   }
+  },
+  "v385": {
+   "instagram": {
+    "tarih": "2026-11-28T20:30:00+04:00",
+    "zernio_id": "6b0ac191221430013144a36e"
+   }
+  },
+  "v393": {
+   "instagram": {
+    "tarih": "2026-11-29T10:00:00+04:00",
+    "zernio_id": "6b0b9c7a3982a88923f27574"
+   }
+  },
+  "v392": {
+   "instagram": {
+    "tarih": "2026-11-29T13:00:00+04:00",
+    "zernio_id": "6b0b9c7a3982a88923f27578"
+   }
+  },
+  "v405": {
+   "instagram": {
+    "tarih": "2026-11-29T19:00:00+04:00",
+    "zernio_id": "6b0b9c7a5207003301e5c729"
+   }
+  },
+  "v379": {
+   "instagram": {
+    "tarih": "2026-11-29T20:30:00+04:00",
+    "zernio_id": "6b0c13212a30346ab59c39ad"
+   }
+  },
+  "v400": {
+   "instagram": {
+    "tarih": "2026-11-30T11:00:00+04:00",
+    "zernio_id": "6b0ced8a379ee3f659bdc293"
+   }
+  },
+  "v386": {
+   "instagram": {
+    "tarih": "2026-11-30T13:00:00+04:00",
+    "zernio_id": "6b0ced8a379ee3f659bdc298"
+   }
+  },
+  "v390": {
+   "instagram": {
+    "tarih": "2026-11-30T19:00:00+04:00",
+    "zernio_id": "6b0ced8b379ee3f659bdc29c"
+   }
+  },
+  "v394": {
+   "instagram": {
+    "tarih": "2026-11-30T20:30:00+04:00",
+    "zernio_id": "6b0d64cfa4e9eb957c7a3993"
+   }
+  },
+  "v398": {
+   "instagram": {
+    "tarih": "2026-12-01T11:00:00+04:00",
+    "zernio_id": "6b0e423872a6d1152c0cb091"
+   }
+  },
+  "v391": {
+   "instagram": {
+    "tarih": "2026-12-01T13:00:00+04:00",
+    "zernio_id": "6b0e4238bd32533e165cf3f9"
+   }
+  },
+  "v404": {
+   "instagram": {
+    "tarih": "2026-12-01T19:00:00+04:00",
+    "zernio_id": "6b0e4238bd32533e165cf3fd"
+   }
+  },
+  "v401": {
+   "instagram": {
+    "tarih": "2026-12-01T20:30:00+04:00",
+    "zernio_id": "6b0eb781fa19e839a4def8bd"
+   }
+  },
+  "v402": {
+   "instagram": {
+    "tarih": "2026-12-02T11:00:00+04:00",
+    "zernio_id": "6b0f954c1864e623db0e9097"
+   }
+  },
+  "v395": {
+   "instagram": {
+    "tarih": "2026-12-02T13:00:00+04:00",
+    "zernio_id": "6b0f954dd9e6720127fb576c"
+   }
+  },
+  "v406": {
+   "instagram": {
+    "tarih": "2026-12-02T19:00:00+04:00",
+    "zernio_id": "6b0f954d1864e623db0e909d"
+   }
+  },
+  "v418": {
+   "instagram": {
+    "tarih": "2026-12-02T20:30:00+04:00",
+    "zernio_id": "6b100a33410f59d0b191988e"
+   }
+  },
+  "v421": {
+   "instagram": {
+    "tarih": "2026-12-03T11:00:00+04:00",
+    "zernio_id": "6b10e239a5ba4bfc594c606e"
+   }
+  },
+  "v422": {
+   "instagram": {
+    "tarih": "2026-12-03T13:00:00+04:00",
+    "zernio_id": "6b10e23aa5ba4bfc594c6075"
+   }
+  },
+  "v408": {
+   "instagram": {
+    "tarih": "2026-12-03T19:00:00+04:00",
+    "zernio_id": "6b10e23aa45cb5bbc25b1768"
+   }
+  },
+  "v420": {
+   "instagram": {
+    "tarih": "2026-12-03T20:30:00+04:00",
+    "zernio_id": "6b115b763538a151acdbfd6c"
+   }
+  },
+  "v423": {
+   "instagram": {
+    "tarih": "2026-12-04T11:00:00+04:00",
+    "zernio_id": "6b1234e0369feb8a1ade7efd"
+   }
+  },
+  "v415": {
+   "instagram": {
+    "tarih": "2026-12-04T13:00:00+04:00",
+    "zernio_id": "6b1234e0c0012d42acaac200"
+   }
+  },
+  "v409": {
+   "instagram": {
+    "tarih": "2026-12-04T19:00:00+04:00",
+    "zernio_id": "6b1234e1e98af65add66a577"
+   }
+  },
+  "v413": {
+   "instagram": {
+    "tarih": "2026-12-04T20:30:00+04:00",
+    "zernio_id": "6b12ab4db17ae2dc4c48fea4"
+   }
+  },
+  "v419": {
+   "instagram": {
+    "tarih": "2026-12-05T11:00:00+04:00",
+    "zernio_id": "6b1385137ba9d05d24da0f02"
+   }
+  },
+  "v416": {
+   "instagram": {
+    "tarih": "2026-12-05T13:00:00+04:00",
+    "zernio_id": "6b1385137ba9d05d24da0f07"
+   }
+  },
+  "v411": {
+   "instagram": {
+    "tarih": "2026-12-05T19:00:00+04:00",
+    "zernio_id": "6b1385137ba9d05d24da0f0d"
+   }
+  },
+  "v417": {
+   "instagram": {
+    "tarih": "2026-12-05T20:30:00+04:00",
+    "zernio_id": "6b13fd0201e0a38892cedee7"
+   }
+  },
+  "v389": {
+   "instagram": {
+    "tarih": "2026-12-06T11:00:00+04:00",
+    "zernio_id": "6b14d85ecdb0e28e75afb575"
+   }
+  },
+  "v425": {
+   "instagram": {
+    "tarih": "2026-12-06T13:00:00+04:00",
+    "zernio_id": "6b14d85ffc4d17a097e4d7c4"
+   }
+  },
+  "v434": {
+   "instagram": {
+    "tarih": "2026-12-06T19:00:00+04:00",
+    "zernio_id": "6b14d85f766255143bca49f5"
+   }
+  },
+  "v312": {
+   "youtube": {
+    "tarih": "2026-12-06T20:30:00+04:00",
+    "kervly_id": "p_4dGgAXxO0Uiu"
+   },
+   "tiktok": {
+    "tarih": "2026-12-08T13:00:00+04:00",
+    "zernio_id": "6b1781eb084c4a209b9256d2"
+   }
+  },
+  "v314": {
+   "youtube": {
+    "tarih": "2026-12-06T23:30:00+04:00",
+    "kervly_id": "p_vhAlep1nc1Wt"
+   },
+   "tiktok": {
+    "tarih": "2026-12-08T23:30:00+04:00",
+    "zernio_id": "6b17f8d096b34a2c48a4ea44"
+   }
+  },
+  "v438": {
+   "instagram": {
+    "tarih": "2026-12-06T20:30:00+04:00",
+    "zernio_id": "6b15525730e95f9d14403103"
+   }
+  },
+  "v315": {
+   "youtube": {
+    "tarih": "2026-12-07T10:00:00+04:00",
+    "kervly_id": "p_EDtxoMnkA0qy"
+   },
+   "tiktok": {
+    "tarih": "2026-12-07T10:00:00+04:00",
+    "zernio_id": "6b162d5f499874fe94bd8094"
+   }
+  },
+  "v310": {
+   "youtube": {
+    "tarih": "2026-12-07T18:00:00+04:00",
+    "kervly_id": "p_6KcQ_8Ru_QEL"
+   },
+   "tiktok": {
+    "tarih": "2026-12-07T18:00:00+04:00",
+    "zernio_id": "6b162d60f0702f98aba9c9ff"
+   }
+  },
+  "v424": {
+   "instagram": {
+    "tarih": "2026-12-07T11:00:00+04:00",
+    "zernio_id": "6b162d5fc829bfa8f8d005be"
+   }
+  },
+  "v427": {
+   "instagram": {
+    "tarih": "2026-12-07T13:00:00+04:00",
+    "zernio_id": "6b162d5f07264354d14c0390"
+   }
+  },
+  "v433": {
+   "instagram": {
+    "tarih": "2026-12-07T19:00:00+04:00",
+    "zernio_id": "6b162d60113de326b6db9c3c"
+   }
+  },
+  "v311": {
+   "youtube": {
+    "tarih": "2026-12-07T20:30:00+04:00",
+    "kervly_id": "p_qq-BedWZMWqD"
+   },
+   "tiktok": {
+    "tarih": "2026-12-07T20:30:00+04:00",
+    "zernio_id": "6b16a88dd5f4f04364ad4f5c"
+   }
+  },
+  "v316": {
+   "youtube": {
+    "tarih": "2026-12-07T23:30:00+04:00",
+    "kervly_id": "p_3OyUR7EWGC9J"
+   },
+   "tiktok": {
+    "tarih": "2026-12-07T23:30:00+04:00",
+    "zernio_id": "6b16a88edd6ee2dbc7144e2a"
+   }
+  },
+  "v430": {
+   "instagram": {
+    "tarih": "2026-12-07T20:30:00+04:00",
+    "zernio_id": "6b16a88ddd6ee2dbc7144e26"
+   }
+  },
+  "v293": {
+   "youtube": {
+    "tarih": "2026-12-08T10:00:00+04:00",
+    "kervly_id": "p_OMJ9PFNL1gTm"
+   },
+   "tiktok": {
+    "tarih": "2026-12-08T10:00:00+04:00",
+    "zernio_id": "6b1781ea82d692e54785290f"
+   }
+  },
+  "v313": {
+   "youtube": {
+    "tarih": "2026-12-08T18:00:00+04:00",
+    "kervly_id": "p_5mod7W4FxIyV"
+   },
+   "tiktok": {
+    "tarih": "2026-12-08T18:00:00+04:00",
+    "zernio_id": "6b1781eb6c4e29641ffa3a6d"
+   }
+  },
+  "v429": {
+   "instagram": {
+    "tarih": "2026-12-08T11:00:00+04:00",
+    "zernio_id": "6b1781ea82d692e547852915"
+   }
+  },
+  "v432": {
+   "instagram": {
+    "tarih": "2026-12-08T13:00:00+04:00",
+    "zernio_id": "6b1781eb084c4a209b9256dd"
+   }
+  },
+  "v435": {
+   "instagram": {
+    "tarih": "2026-12-08T19:00:00+04:00",
+    "zernio_id": "6b1781ec6c4e29641ffa3a72"
+   }
+  },
+  "v317": {
+   "youtube": {
+    "tarih": "2026-12-08T20:30:00+04:00",
+    "kervly_id": "p_ei8kAQhL4tWz"
+   },
+   "tiktok": {
+    "tarih": "2026-12-08T20:30:00+04:00",
+    "zernio_id": "6b17f8cf10731c055f10e293"
+   }
+  },
+  "v437": {
+   "instagram": {
+    "tarih": "2026-12-08T20:30:00+04:00",
+    "zernio_id": "6b17f8d010731c055f10e299"
+   }
   }
+ }
 }
