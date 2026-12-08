@@ -12702,8 +12702,8 @@
   ],
   "hook": "Yaptığın iyiliklerin boşa gittiğini mi düşünüyorsun?",
   "kapanis": "İyiler böyle mükafatlandırılır.",
-  "bg": "tohum",
-  "sahne": "tohum",
+  "bg": "yol",
+  "sahne": "yol",
   "aciklama": "Kasas Suresi 14. ayette, olgunluk çağına gelen Hz. Musa'ya hikmet ve ilim verildiği ve iyi davrananların böyle mükafatlandırıldığı bildiriliyor. Diyanet meali.",
   "etiketler": [
    "iyilik",
@@ -13570,10 +13570,10 @@
    "yildiz"
   ],
   "seslendirme": {
-   "baglam": "Kardeşleri, Hazreti Yusuf'u bir kuyunun derinliklerine bırakmayı kararlaştırmıştı. Sonra o, memleketin hazinelerinin başına geçti. Bir gün kardeşleri yanına geldi.",
+   "baglam": "Kardeşleri, Hazreti Yusuf'u bir kuyunun derinliklerine bırakmayı kararlaştırmıştı. Sonra Allah onu o memlekete yerleştirdi. Bir gün kardeşleri yanına geldi.",
    "kapanis": "Onları tanıdı; sonunda, bugün azarlanacak değilsiniz, Allah sizi bağışlar, dedi. Kırgınlığın sürüyorsa kendine bir daha sor:"
   },
-  "baglam_kaynak": "Yûsuf 15 meali (Yusuf'u bir kuyunun derinliklerine bırakmayı kararlaştırdılar), 55 ('Beni memleketin hazinelerine memur et'); 58: tanımadılar, o tanıdı; 92: 'Bugün azarlanacak değilsiniz, Allah sizi bağışlar'. Belirli nüzul olayı yok — bağlam.",
+  "baglam_kaynak": "Yûsuf 15 meali (Yusuf'u bir kuyunun derinliklerine bırakmayı kararlaştırdılar), 56 ('Yusuf'u böylece o memlekete yerleştirdik'); 58: tanımadılar, o tanıdı; 92: 'Bugün azarlanacak değilsiniz, Allah sizi bağışlar'. Belirli nüzul olayı yok — bağlam.",
   "kurgu": {
    "kamera": [
     "cek",

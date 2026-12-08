@@ -1,0 +1,37 @@
+{
+ "id": "v293",
+ "voice_id": "nA7C14u2DhGhE4ZLOyGF",
+ "voice_name": "Seçkin Yiğit",
+ "model": "eleven_v4",
+ "flow_id": "2iaqGElPb0EPWBUgXy0A",
+ "segments": [
+  {
+   "kind": "hook",
+   "text": "Yaptığın iyiliklerin boşa gittiğini mi düşünüyorsun?",
+   "prompt": "[deep voice] [slowly] Yaptığın iyiliklerin boşa gittiğini mi düşünüyorsun?",
+   "generation_id": "2Fo7lsezQDfzh7jrrFWT",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/EDzHbTJMAFhh0kyJoVUT/2Fo7lsezQDfzh7jrrFWT/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-08T03%3A22%3A04.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-08T03%253A22%253A04.mp3&Expires=1796709600&KeyName=assets-cdn-key-1&Signature=uam2hQIKmvPGo2FdkOQsxJKpiSE="
+  },
+  {
+   "kind": "giris",
+   "text": "Allah, Hazreti Musa'yı annesinin gözü aydın olsun, üzülmesin diye ona geri çevirdi. Annesi Allah'ın sözünün gerçek olduğunu bildi. Musa büyüyünce şu ayet geldi.",
+   "prompt": "[deep voice] [slowly] Allah, Hazreti Musa'yı annesinin gözü aydın olsun, üzülmesin diye ona geri çevirdi. Annesi Allah'ın sözünün gerçek olduğunu bildi. Musa büyüyünce şu ayet geldi.",
+   "generation_id": "HgBvBWJRgnKblNduzbkr",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/xUGkiOuCmnUYaOebrKvT/HgBvBWJRgnKblNduzbkr/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20%5Bs_2026-12-08T03%3A22%3A16.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520%255Bs_2026-12-08T03%253A22%253A16.mp3&Expires=1796709600&KeyName=assets-cdn-key-1&Signature=MxwwsCZvmwm7DPRajs63bih5O98="
+  },
+  {
+   "kind": "meal",
+   "text": "Musa erginlik çağına gelip olgunlaşınca, ona hikmet ve ilim verdik. İyi davrananları böyle mükafatlandırırız.",
+   "prompt": "[softly] [slowly] Musa erginlik çağına gelip olgunlaşınca, ona hikmet ve ilim verdik. İyi davrananları böyle mükafatlandırırız.",
+   "generation_id": "IDcQNE18X85u3t2qdPBL",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/Q5Cp3AUob92GZcDp19Vu/IDcQNE18X85u3t2qdPBL/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bsoftly%5D%20%5Bslowl_2026-12-08T03%3A22%3A16.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bsoftly%255D%2520%255Bslowl_2026-12-08T03%253A22%253A16.mp3&Expires=1796709600&KeyName=assets-cdn-key-1&Signature=U2bMcDKvnbE-sogy8KJSzVtXyRk="
+  },
+  {
+   "kind": "cta",
+   "text": "Olgunlaşan Hazreti Musa'ya hikmet ve ilim verildi; Allah iyi davrananları böyle mükafatlandırır. İyiliğin boşa gitti sanıyorsan kendine bir daha sor:",
+   "prompt": "[deep voice] Olgunlaşan Hazreti Musa'ya hikmet ve ilim verildi; Allah iyi davrananları böyle mükafatlandırır. İyiliğin boşa gitti sanıyorsan kendine bir daha sor:",
+   "generation_id": "64Q6SDU9rDd76OAMqlBL",
+   "url": "https://elevenlabsusercontent.com/database/workspace/caa0c8442445491d885c0ad25d3f472d/content_generation/iJcrqFGSdYI5dzFyBXw3/64Q6SDU9rDd76OAMqlBL/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bdeep%20voice%5D%20Ol_2026-12-08T03%3A22%3A18.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bdeep%2520voice%255D%2520Ol_2026-12-08T03%253A22%253A18.mp3&Expires=1796709600&KeyName=assets-cdn-key-1&Signature=eBxRr6u99tQyGBbHpdaS8Li43bM="
+  }
+ ]
+}
