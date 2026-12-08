@@ -3629,7 +3629,9 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "10:00 nüzul anlatımlısı — Kasas 14 ('Yaptığın iyiliklerin boşa gittiğini mi düşünüyorsun?', Hz. Musa'ya hikmet), 35,5 sn, telifsiz"
+  "not": "10:00 nüzul anlatımlısı — Kasas 14 ('Yaptığın iyiliklerin boşa gittiğini mi düşünüyorsun?', Hz. Musa'ya hikmet), 35,5 sn, telifsiz",
+  "zernio_id": "6b1781ea82d692e54785290f",
+  "status": "scheduled"
  },
  {
   "id": "v429",
@@ -3637,7 +3639,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı — Rûm 6 ('Allah buyuruyor:' — Allah verdiği sözden caymaz), 11,8 sn, yıldız"
+  "not": "11:00 tilavet kartı — Rûm 6 ('Allah buyuruyor:' — Allah verdiği sözden caymaz), 11,8 sn, yıldız",
+  "zernio_id": "6b1781ea82d692e547852915",
+  "status": "scheduled"
  },
  {
   "id": "v312",
@@ -3645,7 +3649,9 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "13:00 TikTok tekrar paylaşım — Şuarâ 52 (ilk TT 6 Aralık 20:30), telifsiz nüzul"
+  "not": "13:00 TikTok tekrar paylaşım — Şuarâ 52 (ilk TT 6 Aralık 20:30), telifsiz nüzul",
+  "zernio_id": "6b1781eb084c4a209b9256d2",
+  "status": "scheduled"
  },
  {
   "id": "v432",
@@ -3653,7 +3659,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — İnsân 11 ('Yoksulu doyuranlar için:'), 9,7 sn, yıldız"
+  "not": "13:00 tilavet kartı — İnsân 11 ('Yoksulu doyuranlar için:'), 9,7 sn, yıldız",
+  "zernio_id": "6b1781eb084c4a209b9256dd",
+  "status": "scheduled"
  },
  {
   "id": "v313",
@@ -3661,7 +3669,9 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "18:00 açık adlı nüzul anlatımlısı — Yûsuf 58 ('Seni yarı yolda bırakanlar hâlâ aklında mı?', Hz. Yusuf), 31,7 sn, telifsiz"
+  "not": "18:00 açık adlı nüzul anlatımlısı — Yûsuf 58 ('Seni yarı yolda bırakanlar hâlâ aklında mı?', Hz. Yusuf), 31,7 sn, telifsiz",
+  "zernio_id": "6b1781eb6c4e29641ffa3a6d",
+  "status": "scheduled"
  },
  {
   "id": "v435",
@@ -3669,6 +3679,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber kartı — Sâd 47 ('Seçilmiş peygamberler için:'), 9,3 sn, yıldız"
+  "not": "19:00 peygamber kartı — Sâd 47 ('Seçilmiş peygamberler için:'), 9,3 sn, yıldız",
+  "zernio_id": "6b1781ec6c4e29641ffa3a72",
+  "status": "scheduled"
  }
 ]
