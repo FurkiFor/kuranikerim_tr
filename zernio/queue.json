@@ -3719,7 +3719,9 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "10:00 TikTok tekrar paylaşım — En'âm 64 (ilk TT 7 Aralık 10:00, 246), telifsiz nüzul; ElevenLabs kotası bitti"
+  "not": "10:00 TikTok tekrar paylaşım — En'âm 64 (ilk TT 7 Aralık 10:00, 246), telifsiz nüzul; ElevenLabs kotası bitti",
+  "zernio_id": "6b18cfbe30ac1bbbf12c104d",
+  "status": "scheduled"
  },
  {
   "id": "v407",
@@ -3727,7 +3729,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı — Mü'min 19 ('Gönlünde gizlediğin şey:'), 8,7 sn, yıldız"
+  "not": "11:00 tilavet kartı — Mü'min 19 ('Gönlünde gizlediğin şey:'), 8,7 sn, yıldız",
+  "zernio_id": "6b18cfc072e9fbf2fcc49041",
+  "status": "scheduled"
  },
  {
   "id": "v310",
@@ -3735,7 +3739,9 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "13:00 TikTok tekrar paylaşım — Yûsuf 52 (ilk TT 7 Aralık 18:00, 161), telifsiz nüzul"
+  "not": "13:00 TikTok tekrar paylaşım — Yûsuf 52 (ilk TT 7 Aralık 18:00, 161), telifsiz nüzul",
+  "zernio_id": "6b18cfc1d6b4d4f2eea9112b",
+  "status": "scheduled"
  },
  {
   "id": "v412",
@@ -3743,7 +3749,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — Enbiyâ 107 ('Allah, Peygamberine buyurdu:' — alemlere rahmet; deney 10 ailesi), 9,0 sn, yıldız"
+  "not": "13:00 tilavet kartı — Enbiyâ 107 ('Allah, Peygamberine buyurdu:' — alemlere rahmet; deney 10 ailesi), 9,0 sn, yıldız",
+  "zernio_id": "6b18cfc330ac1bbbf12c105a",
+  "status": "scheduled"
  },
  {
   "id": "v311",
@@ -3751,7 +3759,9 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "18:00 TikTok tekrar paylaşım — Hûd 77 (ilk TT 7 Aralık 20:30, 105), telifsiz nüzul; ElevenLabs kotası bitti"
+  "not": "18:00 TikTok tekrar paylaşım — Hûd 77 (ilk TT 7 Aralık 20:30, 105), telifsiz nüzul; ElevenLabs kotası bitti",
+  "zernio_id": "6b18cfc472e9fbf2fcc4904f",
+  "status": "scheduled"
  },
  {
   "id": "v414",
@@ -3759,6 +3769,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber kartı — Sâd 40 ('Allah, Hz. Süleyman için buyurdu:'), 8,3 sn, yıldız"
+  "not": "19:00 peygamber kartı — Sâd 40 ('Allah, Hz. Süleyman için buyurdu:'), 8,3 sn, yıldız",
+  "zernio_id": "6b18cfc572e9fbf2fcc4905b",
+  "status": "scheduled"
  }
 ]
