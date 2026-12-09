@@ -3779,7 +3779,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "20:30 tilavet kartı — Muhammed 17 ('Doğru yolu bulanlar için:'), 8,6 sn, yıldız"
+  "not": "20:30 tilavet kartı — Muhammed 17 ('Doğru yolu bulanlar için:'), 8,6 sn, yıldız",
+  "zernio_id": "6b19470fccaf21f822372e9b",
+  "status": "scheduled"
  },
  {
   "id": "v316",
@@ -3787,6 +3789,8 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "23:30 TikTok tekrar paylaşım — Fussilet 35 (ilk TT 7 Aralık 23:30), telifsiz nüzul, gece kapanışlı; ElevenLabs kotası bitti"
+  "not": "23:30 TikTok tekrar paylaşım — Fussilet 35 (ilk TT 7 Aralık 23:30), telifsiz nüzul, gece kapanışlı; ElevenLabs kotası bitti",
+  "zernio_id": "6b194710881c48e259544775",
+  "status": "scheduled"
  }
 ]
