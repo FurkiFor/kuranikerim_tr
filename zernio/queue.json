@@ -3712,5 +3712,53 @@
   "not": "23:30 TikTok tekrar paylaşım — A'râf 55 (ilk TT 6 Aralık 23:30), telifsiz nüzul; ElevenLabs kotası bitti, v444 sesi üretilemedi",
   "zernio_id": "6b17f8d096b34a2c48a4ea44",
   "status": "scheduled"
+ },
+ {
+  "id": "v315",
+  "at": "2026-12-09T10:00:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "10:00 TikTok tekrar paylaşım — En'âm 64 (ilk TT 7 Aralık 10:00, 246), telifsiz nüzul; ElevenLabs kotası bitti"
+ },
+ {
+  "id": "v407",
+  "at": "2026-12-09T11:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "11:00 tilavet kartı — Mü'min 19 ('Gönlünde gizlediğin şey:'), 8,7 sn, yıldız"
+ },
+ {
+  "id": "v310",
+  "at": "2026-12-09T13:00:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "13:00 TikTok tekrar paylaşım — Yûsuf 52 (ilk TT 7 Aralık 18:00, 161), telifsiz nüzul"
+ },
+ {
+  "id": "v412",
+  "at": "2026-12-09T13:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "13:00 tilavet kartı — Enbiyâ 107 ('Allah, Peygamberine buyurdu:' — alemlere rahmet; deney 10 ailesi), 9,0 sn, yıldız"
+ },
+ {
+  "id": "v311",
+  "at": "2026-12-09T18:00:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "18:00 TikTok tekrar paylaşım — Hûd 77 (ilk TT 7 Aralık 20:30, 105), telifsiz nüzul; ElevenLabs kotası bitti"
+ },
+ {
+  "id": "v414",
+  "at": "2026-12-09T19:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "19:00 peygamber kartı — Sâd 40 ('Allah, Hz. Süleyman için buyurdu:'), 8,3 sn, yıldız"
  }
 ]
