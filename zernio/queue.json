@@ -3842,5 +3842,21 @@
   "not": "19:00 peygamber duası kartı — Şuarâ 13 ('Hz. Musa'nın göğsü daraldığında:'), 10,0 sn, yıldız",
   "zernio_id": "6b1a1d4b543b3a03ea89b4c5",
   "status": "scheduled"
+ },
+ {
+  "id": "v317",
+  "at": "2026-12-10T20:30:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "tekrar paylaşım (ilk TT 8 Ara 20:30); ElevenLabs kotası bitik"
+ },
+ {
+  "id": "v452",
+  "at": "2026-12-10T20:30:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "tilavet kartı, normal Reel"
  }
 ]
