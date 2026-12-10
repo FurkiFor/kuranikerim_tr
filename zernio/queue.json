@@ -3849,7 +3849,9 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "tekrar paylaşım (ilk TT 8 Ara 20:30); ElevenLabs kotası bitik"
+  "not": "tekrar paylaşım (ilk TT 8 Ara 20:30); ElevenLabs kotası bitik",
+  "zernio_id": "6b1a983cafeaa286e2240647",
+  "status": "scheduled"
  },
  {
   "id": "v452",
@@ -3857,6 +3859,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "tilavet kartı, normal Reel"
+  "not": "tilavet kartı, normal Reel",
+  "zernio_id": "6b1a983e6f90d22180b0d6f8",
+  "status": "scheduled"
  }
 ]
