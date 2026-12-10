@@ -3799,7 +3799,9 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "10:00 TikTok tekrar paylaşım — Kasas 14 (ilk TT 8 Aralık 10:00, 78), telifsiz nüzul; ElevenLabs kotası bitik"
+  "not": "10:00 TikTok tekrar paylaşım — Kasas 14 (ilk TT 8 Aralık 10:00, 78), telifsiz nüzul; ElevenLabs kotası bitik",
+  "zernio_id": "6b1a1d46714490eb61fb6f0c",
+  "status": "scheduled"
  },
  {
   "id": "v455",
@@ -3807,7 +3809,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı — Âl-i İmrân 196 ('Onların refahı seni üzüyorsa:'; deney 15 haksızlık, ilk kart), 9,0 sn, yıldız"
+  "not": "11:00 tilavet kartı — Âl-i İmrân 196 ('Onların refahı seni üzüyorsa:'; deney 15 haksızlık, ilk kart), 9,0 sn, yıldız",
+  "zernio_id": "6b1a1d47714490eb61fb6f16",
+  "status": "scheduled"
  },
  {
   "id": "v410",
@@ -3815,7 +3819,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — Mü'min 38 ('Firavun ailesinden bir mümin:'), 12,0 sn, yıldız"
+  "not": "13:00 tilavet kartı — Mü'min 38 ('Firavun ailesinden bir mümin:'), 12,0 sn, yıldız",
+  "zernio_id": "6b1a1d48592ac6711446228f",
+  "status": "scheduled"
  },
  {
   "id": "v313",
@@ -3823,7 +3829,9 @@
   "platforms": [
    "tiktok"
   ],
-  "not": "18:00 TikTok tekrar paylaşım — Yûsuf 58 (ilk TT 8 Aralık 18:00, 105), telifsiz nüzul; ElevenLabs kotası bitik"
+  "not": "18:00 TikTok tekrar paylaşım — Yûsuf 58 (ilk TT 8 Aralık 18:00, 105), telifsiz nüzul; ElevenLabs kotası bitik",
+  "zernio_id": "6b1a1d49714490eb61fb6f22",
+  "status": "scheduled"
  },
  {
   "id": "v447",
@@ -3831,6 +3839,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber duası kartı — Şuarâ 13 ('Hz. Musa'nın göğsü daraldığında:'), 10,0 sn, yıldız"
+  "not": "19:00 peygamber duası kartı — Şuarâ 13 ('Hz. Musa'nın göğsü daraldığında:'), 10,0 sn, yıldız",
+  "zernio_id": "6b1a1d4b543b3a03ea89b4c5",
+  "status": "scheduled"
  }
 ]

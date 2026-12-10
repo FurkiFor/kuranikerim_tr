@@ -2860,8 +2860,8 @@
     "kervly_id": "p_OMJ9PFNL1gTm"
    },
    "tiktok": {
-    "tarih": "2026-12-08T10:00:00+04:00",
-    "zernio_id": "6b1781ea82d692e54785290f"
+    "tarih": "2026-12-10T10:00:00+04:00",
+    "zernio_id": "6b1a1d46714490eb61fb6f0c"
    }
   },
   "v313": {
@@ -2870,8 +2870,8 @@
     "kervly_id": "p_5mod7W4FxIyV"
    },
    "tiktok": {
-    "tarih": "2026-12-08T18:00:00+04:00",
-    "zernio_id": "6b1781eb6c4e29641ffa3a6d"
+    "tarih": "2026-12-10T18:00:00+04:00",
+    "zernio_id": "6b1a1d49714490eb61fb6f22"
    }
   },
   "v429": {
@@ -2930,6 +2930,24 @@
    "instagram": {
     "tarih": "2026-12-09T20:30:00+04:00",
     "zernio_id": "6b19470fccaf21f822372e9b"
+   }
+  },
+  "v455": {
+   "instagram": {
+    "tarih": "2026-12-10T11:00:00+04:00",
+    "zernio_id": "6b1a1d47714490eb61fb6f16"
+   }
+  },
+  "v410": {
+   "instagram": {
+    "tarih": "2026-12-10T13:00:00+04:00",
+    "zernio_id": "6b1a1d48592ac6711446228f"
+   }
+  },
+  "v447": {
+   "instagram": {
+    "tarih": "2026-12-10T19:00:00+04:00",
+    "zernio_id": "6b1a1d4b543b3a03ea89b4c5"
    }
   }
  }
