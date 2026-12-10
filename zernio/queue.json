@@ -3792,5 +3792,45 @@
   "not": "23:30 TikTok tekrar paylaşım — Fussilet 35 (ilk TT 7 Aralık 23:30), telifsiz nüzul, gece kapanışlı; ElevenLabs kotası bitti",
   "zernio_id": "6b194710881c48e259544775",
   "status": "scheduled"
+ },
+ {
+  "id": "v293",
+  "at": "2026-12-10T10:00:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "10:00 TikTok tekrar paylaşım — Kasas 14 (ilk TT 8 Aralık 10:00, 78), telifsiz nüzul; ElevenLabs kotası bitik"
+ },
+ {
+  "id": "v455",
+  "at": "2026-12-10T11:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "11:00 tilavet kartı — Âl-i İmrân 196 ('Onların refahı seni üzüyorsa:'; deney 15 haksızlık, ilk kart), 9,0 sn, yıldız"
+ },
+ {
+  "id": "v410",
+  "at": "2026-12-10T13:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "13:00 tilavet kartı — Mü'min 38 ('Firavun ailesinden bir mümin:'), 12,0 sn, yıldız"
+ },
+ {
+  "id": "v313",
+  "at": "2026-12-10T18:00:00+04:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "not": "18:00 TikTok tekrar paylaşım — Yûsuf 58 (ilk TT 8 Aralık 18:00, 105), telifsiz nüzul; ElevenLabs kotası bitik"
+ },
+ {
+  "id": "v447",
+  "at": "2026-12-10T19:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "19:00 peygamber duası kartı — Şuarâ 13 ('Hz. Musa'nın göğsü daraldığında:'), 10,0 sn, yıldız"
  }
 ]
