@@ -2299,12 +2299,16 @@
   "postId": "7717713782830632198",
   "accountId": "6ad42f22301325504552e868",
   "commentId": "7717763918235452161",
-  "message": "Amin, Rabbim dualarını kabul etsin 🤍"
+  "message": "Amin, Rabbim dualarını kabul etsin 🤍",
+  "sent": true,
+  "replyId": "7717866511851324161"
  },
  {
   "postId": "18135143014865496",
   "accountId": "6ad42eb0a87940951247b3ea",
   "commentId": "18122273012078956",
-  "message": "Elhamdülillah 🤍 Rabbim kalbine huzur, gününe bereket versin."
+  "message": "Elhamdülillah 🤍 Rabbim kalbine huzur, gününe bereket versin.",
+  "sent": true,
+  "replyId": "18232943815331536"
  }
 ]
