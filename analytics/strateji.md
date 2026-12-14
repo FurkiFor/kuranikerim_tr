@@ -751,3 +751,5 @@ Bulgular → kararlar:
 5. vidIQ (format, IG/TikTok TR): "Rabbin seni terk etmedi, sana darılmadı da" (Duhâ 3) ilk kare sözü 3. kez outlier (@pasmavisi 1,4 M 15,7x; TikTok @wasd231194 200 B, 10 sn, gri zemin + tek söz) — Duhâ ayetleri bizde kullanıldı (tekrar yok); kalıp "ayetin kendi teselli sözü ilk karede" = mevcut kart iskeleti. Yeni deney yok.
 
 Planlanan (SABAH 14 Aralık): IG **11:00 v457** Şûrâ 39 "Haksızlığa uğrayan müminler:" (deney 15; 11,1 sn) · **13:00 v396** İsrâ 87 "Allah, Peygamberine buyurdu:" · **19:00 v449** Şuarâ 51 "İman eden sihirbazlar dedi ki:" (16,7 sn) — normal Reel, yıldız. YouTube ve TikTok boş (ses yok, tekrar adayı yok).
+
+Planlanan (AKŞAM 14 Aralık): IG **20:30 v399** Fussilet 49 "Umutsuzluğa düşüyorsan:" (15,7 sn, yıldız) — normal Reel. YouTube ve TikTok 20:30/23:30 boş (ElevenLabs kotası bitik — v444 hook 54 kredi reddedildi; tekrar adayı yok). Yeni kart stoku v462–v476.
