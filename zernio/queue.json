@@ -3909,7 +3909,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı (deney 15) — Şûrâ 39 ('Haksızlığa uğrayan müminler:'), 11,1 sn, yıldız"
+  "not": "11:00 tilavet kartı (deney 15) — Şûrâ 39 ('Haksızlığa uğrayan müminler:'), 11,1 sn, yıldız",
+  "zernio_id": "6b1f65d7fadfb567bbf710c6",
+  "status": "scheduled"
  },
  {
   "id": "v396",
@@ -3917,7 +3919,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — İsrâ 87 ('Allah, Peygamberine buyurdu:'), 9,9 sn, yıldız"
+  "not": "13:00 tilavet kartı — İsrâ 87 ('Allah, Peygamberine buyurdu:'), 9,9 sn, yıldız",
+  "zernio_id": "6b1f65d8fadfb567bbf710ca",
+  "status": "scheduled"
  },
  {
   "id": "v449",
@@ -3925,6 +3929,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber sözü kartı — Şuarâ 51 ('İman eden sihirbazlar dedi ki:'), 16,7 sn, yıldız"
+  "not": "19:00 peygamber sözü kartı — Şuarâ 51 ('İman eden sihirbazlar dedi ki:'), 16,7 sn, yıldız",
+  "zernio_id": "6b1f65d9fadfb567bbf710ce",
+  "status": "scheduled"
  }
 ]
