@@ -725,3 +725,29 @@ Bulgular → kararlar:
 6. vidIQ (format, IG/TikTok TR): sabit sahne + metin + okuma/dua kartları yine en büyük outlier'lar (Kasas 24 duası 3,2 M — vaatli "7 defa okuyan zengin olur" ilk karesi, kullanılmaz; "Duânız kabul olundu (Yunus 89)" 328 B; İnşirah sabit gül + tilavet 154 B) → kart iskeletimiz doğru, yeni deney yok.
 
 Planlanan (SABAH 7 Aralık): YouTube + TikTok **10:00 v315** En'âm 64 "Sıkıntıdan kurtulunca Rabbini unutur musun?" (30,1 sn) · **18:00 v310** Yûsuf 52 "Hakkında söylenen bir yalan mı seni yıkıyor?" (Hz. Yusuf, 33,8 sn) — telifsiz nüzul. IG **11:00 v424** İnşikâk 6 · **13:00 v427** Ra'd 29 · **19:00 v433** Yûsuf 22 — normal Reel, yıldız. 13:00 TikTok boş (≥2 gün kuralına uyan telifsiz tekrar adayı yok).
+
+### Haftalık güncelleme — 14 Aralık 2026 (Pazartesi, SABAH)
+Kaynak: Zernio stats 07:21 (IG 246, TikTok 181 gönderi) · Kervly `get_youtube_insights` (7 gün) + `get_youtube_stats` (07:15). Kervly sağlıklı (son 3 günde error yok). **ElevenLabs kotası hâlâ bitik** (v443 hook tek parça, 76 kredi: "exceeds your quota of 10000. You have 3 credits remaining"). **12–13 Aralık'ta hiçbir parti çalışmadı** (GUNLUK kaydı ve commit yok; yalnız Zernio stats iş akışı) → 12–13 Aralık'ta IG kartı da gitmedi (8 kart kaçtı).
+Hesaplar: YouTube **1.140** abone / 336.552 toplam izlenme (7 Aralık 1.110 / 317.321 → +30 abone, +19.231 izlenme/hafta); IG **1.062** (7 Aralık 1.027 → +35); TikTok **1.889** (1.884 → +5).
+
+**YouTube (7–11 Aralık, YouTube Analytics):** 15.734 izlenme, 2.527 izlenme dakikası, +37/−5 abone, ort. izleme 10 sn; kaynak Shorts akışı 14.589 (%93), arama 830. Günlük: 7 Ara 5.805 · 8 Ara 5.255 · 9 Ara 2.745 · 10 Ara 1.461 · 11 Ara 468 → **son yükleme 8 Aralık; yeni Short gelmeyince 3 günde %92 düşüş** (30 Kasım haftasındaki tablonun tekrarı). 6–8 Aralık'ın 9 telifsiz nüzul Short'u: Fussilet 35 3.471 (%88 izlenme oranı) · En'âm 64 3.662 · Neml 47 2.689 · A'râf 55 2.355 · Yûsuf 58 1.927 · Yûsuf 52 1.502 · Hûd 77 1.467 · Şuarâ 52 1.440 · Kasas 14 **8** (8 Ara 10:00, dağıtılmadı) — medyan 1.927.
+**TikTok (7–10 Aralık):** ilk yayınlar 110–297 (v315 297), tekrarlar 79–168 (medyan ~120); 10 Aralık'tan beri gönderi yok (tekrar havuzu bitti).
+
+**Instagram (7–11 Aralık, 20 kart, hepsi yıldız; 12–13 Aralık parti yok):** <300 kalan **3/20** (önceki hafta 4/28); medyan 1.561 (ayakta kalanlar 1.601; önceki hafta 1.812).
+| Slot | Kart | <300 | Çökenler | Ayakta kalanların aralığı |
+|---|---|---|---|---|
+| 11:00 | 5 | 0 | — | 1.548–1.836 |
+| 13:00 | 5 | 1 | v410 227 (10 Ara) | 1.397–1.904 |
+| 19:00 | 5 | 1 | v451 236 (11 Ara) | 1.434–1.695 |
+| 20:30 | 5 | 1 | v452 224 (10 Ara) | 1.375–1.905 |
+11:00 üç haftadır 0 çöküş (7+7+5). Çöken üç karttan ikisi aynı kurgu: **"Hz. … için Allah buyuruyor:" + Sâffât** (v452 Sâffât 79-80, v451 Sâffât 83-84) — 2 kart, karar için az; ort. izleme düşük değil (4,8–5,6 sn) → dağıtılmama.
+Deney 15 (11:00, "…için:" teselli kartı): v455 1.749 · v456 1.836 (2 kart, ikisi de slotun en iyisi) → sürer.
+
+Bulgular → kararlar:
+1. **IG düzeni aynen:** 11:00, 13:00, 19:00, 20:30; hiçbir slot 7'de 3 eşiğine yaklaşmadı.
+2. **Sâffât kartları geçici olarak bekletilir:** iki "… için Allah buyuruyor" Sâffât kartı arka arkaya çöktü; stoktaki v453 (Sâffât 120-121, render'lı) bu hafta planlanmaz, 21 Aralık haftalığında 5 karta ulaşmayan kalıp için karar yok — yalnız art arda aynı sure verilmez.
+3. **Furkan'a (tekrar):** ElevenLabs kotası 9 Aralık'tan beri bitik; YouTube'un günlük izlenmesi yükleme bitince 5.805'ten 468'e indi, TikTok'a 10 Aralık'tan beri gönderi yok. Kota/plan yenilenmeden YouTube ve TikTok büyümesi durur.
+4. **12–13 Aralık partileri çalışmadı** → Furkan'a bildirildi (zamanlanmış görev tarafı).
+5. vidIQ (format, IG/TikTok TR): "Rabbin seni terk etmedi, sana darılmadı da" (Duhâ 3) ilk kare sözü 3. kez outlier (@pasmavisi 1,4 M 15,7x; TikTok @wasd231194 200 B, 10 sn, gri zemin + tek söz) — Duhâ ayetleri bizde kullanıldı (tekrar yok); kalıp "ayetin kendi teselli sözü ilk karede" = mevcut kart iskeleti. Yeni deney yok.
+
+Planlanan (SABAH 14 Aralık): IG **11:00 v457** Şûrâ 39 "Haksızlığa uğrayan müminler:" (deney 15; 11,1 sn) · **13:00 v396** İsrâ 87 "Allah, Peygamberine buyurdu:" · **19:00 v449** Şuarâ 51 "İman eden sihirbazlar dedi ki:" (16,7 sn) — normal Reel, yıldız. YouTube ve TikTok boş (ses yok, tekrar adayı yok).
