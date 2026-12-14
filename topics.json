@@ -19765,5 +19765,628 @@
   ],
   "ust": "Haksızlığa uğratılanlar için:",
   "not": "AKŞAM 9 Aralık stok kartı (97 harf, meal 44 karakter); yıldız; haksızlık teması (vidIQ 9 Ara)"
+ },
+ {
+  "id": "v462",
+  "tur": "kart",
+  "sure": 57,
+  "ayet": [
+   6,
+   6
+  ],
+  "kart_metin": "Geceyi gündüze katar, gündüzü geceye katar; O kalblerde olanı bilendir",
+  "sahne": "yildiz",
+  "hook": "İçini kimseye açamıyorsan:",
+  "tema": "kalp",
+  "etiketler": [
+   "kalp",
+   "dert",
+   "teselli",
+   "hadîd suresi",
+   "tilavet"
+  ],
+  "aciklama": "Hadîd Suresi 6. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Geceyi gündüze katar, gündüzü geceye katar; O kalblerde olanı bilendir",
+  "seo": {
+   "yt_baslik": "İçini kimseye açamıyorsan | Hadîd 6",
+   "ilk_satir": "İçini kimseye açamıyorsan | Hadîd 6: Geceyi gündüze katar, gündüzü geceye katar; O kalblerde olanı bilendir",
+   "aciklama": "Hadîd Suresi 6. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "kalp",
+    "dert",
+    "hadîd 6"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 6,
+    "metin": "Geceyi gündüze katar, gündüzü geceye katar; O kalblerde olanı bilendir"
+   }
+  ],
+  "ust": "İçini kimseye açamıyorsan:",
+  "not": "AKŞAM 14 Aralık stok kartı (103 harf, meal 70 karakter); yıldız; hâl kartı"
+ },
+ {
+  "id": "v463",
+  "tur": "kart",
+  "sure": 10,
+  "ayet": [
+   25,
+   25
+  ],
+  "kart_metin": "Allah, cennete çağırır ve dilediğini doğru yola eriştirir",
+  "sahne": "yildiz",
+  "hook": "Yolunu kaybettiysen:",
+  "tema": "hidayet",
+  "etiketler": [
+   "hidayet",
+   "doğru yol",
+   "teselli",
+   "yûnus suresi",
+   "tilavet"
+  ],
+  "aciklama": "Yûnus Suresi 25. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Allah, cennete çağırır ve dilediğini doğru yola eriştirir",
+  "seo": {
+   "yt_baslik": "Yolunu kaybettiysen | Yûnus 25",
+   "ilk_satir": "Yolunu kaybettiysen | Yûnus 25: Allah, cennete çağırır ve dilediğini doğru yola eriştirir",
+   "aciklama": "Yûnus Suresi 25. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hidayet",
+    "doğru yol",
+    "yûnus 25"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 25,
+    "metin": "Allah, cennete çağırır ve dilediğini doğru yola eriştirir"
+   }
+  ],
+  "ust": "Yolunu kaybettiysen:",
+  "not": "AKŞAM 14 Aralık stok kartı (91 harf, meal 57 karakter); yıldız; hâl kartı"
+ },
+ {
+  "id": "v464",
+  "tur": "kart",
+  "sure": 24,
+  "ayet": [
+   5,
+   5
+  ],
+  "kart_metin": "Şüphesiz Allah bağışlar ve merhamet eder",
+  "sahne": "yildiz",
+  "hook": "Tövbe edip düzelenler için:",
+  "tema": "tövbe",
+  "etiketler": [
+   "tövbe",
+   "bağışlanma",
+   "merhamet",
+   "nûr suresi",
+   "tilavet"
+  ],
+  "aciklama": "Nûr Suresi 5. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Şüphesiz Allah bağışlar ve merhamet eder",
+  "seo": {
+   "yt_baslik": "Tövbe edip düzelenler için | Nûr 5",
+   "ilk_satir": "Tövbe edip düzelenler için | Nûr 5: Şüphesiz Allah bağışlar ve merhamet eder",
+   "aciklama": "Nûr Suresi 5. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "tövbe",
+    "bağışlanma",
+    "nûr 5"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 5,
+    "metin": "Şüphesiz Allah bağışlar ve merhamet eder"
+   }
+  ],
+  "ust": "Tövbe edip düzelenler için:",
+  "not": "AKŞAM 14 Aralık stok kartı (89 harf, meal 40 karakter); yıldız; deney 15 (…için:); ust ayetin ilk cümlesinden"
+ },
+ {
+  "id": "v465",
+  "tur": "kart",
+  "sure": 52,
+  "ayet": [
+   29,
+   29
+  ],
+  "kart_metin": "Öğüt ver; Rabbinin nimetiyle sen, ne kahinsin ne de delisin",
+  "sahne": "yildiz",
+  "hook": "Allah, Peygamberine buyurdu:",
+  "tema": "Peygamberimiz",
+  "etiketler": [
+   "peygamberimiz",
+   "öğüt",
+   "teselli",
+   "tûr suresi",
+   "tilavet"
+  ],
+  "aciklama": "Tûr Suresi 29. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Öğüt ver; Rabbinin nimetiyle sen, ne kahinsin ne de delisin",
+  "seo": {
+   "yt_baslik": "Allah Peygamberine buyurdu | Tûr 29",
+   "ilk_satir": "Allah Peygamberine buyurdu | Tûr 29: Öğüt ver; Rabbinin nimetiyle sen, ne kahinsin ne de delisin",
+   "aciklama": "Tûr Suresi 29. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "peygamberimiz",
+    "öğüt",
+    "tûr 29"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 29,
+    "metin": "Öğüt ver; Rabbinin nimetiyle sen, ne kahinsin ne de delisin"
+   }
+  ],
+  "ust": "Allah, Peygamberine buyurdu:",
+  "not": "AKŞAM 14 Aralık stok kartı (67 harf, meal 59 karakter); yıldız; peygamber kartı"
+ },
+ {
+  "id": "v466",
+  "tur": "kart",
+  "sure": 73,
+  "ayet": [
+   19,
+   19
+  ],
+  "kart_metin": "Dileyen kimse, Rabbine doğru giden bir yol tutar",
+  "sahne": "yildiz",
+  "hook": "Rabbine giden yolu arıyorsan:",
+  "tema": "yol",
+  "etiketler": [
+   "rabbine yol",
+   "öğüt",
+   "teselli",
+   "müzzemmil suresi",
+   "tilavet"
+  ],
+  "aciklama": "Müzzemmil Suresi 19. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Dileyen kimse, Rabbine doğru giden bir yol tutar",
+  "seo": {
+   "yt_baslik": "Rabbine giden yolu arıyorsan | Müzzemmil 19",
+   "ilk_satir": "Rabbine giden yolu arıyorsan | Müzzemmil 19: Dileyen kimse, Rabbine doğru giden bir yol tutar",
+   "aciklama": "Müzzemmil Suresi 19. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "rabbine yol",
+    "öğüt",
+    "müzzemmil 19"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 19,
+    "metin": "Dileyen kimse, Rabbine doğru giden bir yol tutar"
+   }
+  ],
+  "ust": "Rabbine giden yolu arıyorsan:",
+  "not": "AKŞAM 14 Aralık stok kartı (72 harf, meal 48 karakter); yıldız; hâl kartı"
+ },
+ {
+  "id": "v467",
+  "tur": "kart",
+  "sure": 55,
+  "ayet": [
+   46,
+   47
+  ],
+  "kart_metin": "Rabbine karşı durmaktan korkan kimseye iki cennet vardır",
+  "sahne": "yildiz",
+  "hook": "Rabbinin huzurunda durmaktan korkan için:",
+  "tema": "takva",
+  "etiketler": [
+   "takva",
+   "cennet",
+   "rahman suresi",
+   "rahmân suresi",
+   "tilavet"
+  ],
+  "aciklama": "Rahmân Suresi 46-47. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız",
+  "seo": {
+   "yt_baslik": "Rabbinden korkan için | Rahmân 46-47",
+   "ilk_satir": "Rabbinden korkan için | Rahmân 46-47: Rabbine karşı durmaktan korkan kimseye iki cennet vardır",
+   "aciklama": "Rahmân Suresi 46-47. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "takva",
+    "cennet",
+    "rahmân 46-47"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 46,
+    "metin": "Rabbine karşı durmaktan korkan kimseye iki cennet vardır"
+   },
+   {
+    "ayet": 47,
+    "metin": "Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız"
+   }
+  ],
+  "ust": "Rabbinin huzurunda durmaktan korkan için:",
+  "not": "AKŞAM 14 Aralık stok kartı (81 harf, meal 58 karakter); yıldız; deney 15 (…için:); 2 sayfa"
+ },
+ {
+  "id": "v468",
+  "tur": "kart",
+  "sure": 32,
+  "ayet": [
+   17,
+   17
+  ],
+  "kart_metin": "Yaptıklarına karşılık onlar için saklanan müjdeyi kimse bilmez",
+  "sahne": "yildiz",
+  "hook": "Gece kalkıp Rabbine yalvaranlar için:",
+  "tema": "gece ibadeti",
+  "etiketler": [
+   "gece namazı",
+   "dua",
+   "müjde",
+   "secde suresi",
+   "tilavet"
+  ],
+  "aciklama": "Secde Suresi 17. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Yaptıklarına karşılık onlar için saklanan müjdeyi kimse bilmez",
+  "seo": {
+   "yt_baslik": "Gece Rabbine yalvaranlar için | Secde 17",
+   "ilk_satir": "Gece Rabbine yalvaranlar için | Secde 17: Yaptıklarına karşılık onlar için saklanan müjdeyi kimse bilmez",
+   "aciklama": "Secde Suresi 17. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "gece namazı",
+    "dua",
+    "secde 17"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 17,
+    "metin": "Yaptıklarına karşılık onlar için saklanan müjdeyi kimse bilmez"
+   }
+  ],
+  "ust": "Gece kalkıp Rabbine yalvaranlar için:",
+  "not": "AKŞAM 14 Aralık stok kartı (97 harf, meal 62 karakter); yıldız; deney 15 (…için:); ust 16. ayetin mealinden (yataklardan uzak, yalvaranlar)"
+ },
+ {
+  "id": "v469",
+  "tur": "kart",
+  "sure": 12,
+  "ayet": [
+   49,
+   49
+  ],
+  "kart_metin": "Sonra, halkın yağmur göreceği bir yıl gelir, o zaman sıkıp sağarlar",
+  "sahne": "yildiz",
+  "hook": "Hz. Yusuf kurak yıllardan sonrasını söyledi:",
+  "tema": "Hz. Yusuf",
+  "etiketler": [
+   "hz yusuf",
+   "zorluktan sonra",
+   "kıssa",
+   "yûsuf suresi",
+   "tilavet"
+  ],
+  "aciklama": "Yûsuf Suresi 49. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Sonra, halkın yağmur göreceği bir yıl gelir, o zaman sıkıp sağarlar",
+  "seo": {
+   "yt_baslik": "Hz. Yusuf kurak yıllardan sonrası | Yûsuf 49",
+   "ilk_satir": "Hz. Yusuf kurak yıllardan sonrası | Yûsuf 49: Sonra, halkın yağmur göreceği bir yıl gelir, o zaman sıkıp sağarlar",
+   "aciklama": "Yûsuf Suresi 49. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hz yusuf",
+    "zorluktan sonra",
+    "yûsuf 49"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 49,
+    "metin": "Sonra, halkın yağmur göreceği bir yıl gelir, o zaman sıkıp sağarlar"
+   }
+  ],
+  "ust": "Hz. Yusuf kurak yıllardan sonrasını söyledi:",
+  "not": "AKŞAM 14 Aralık stok kartı (82 harf, meal 67 karakter); yıldız; peygamber sözü (47-48. ayet: yedi kurak yıl)"
+ },
+ {
+  "id": "v470",
+  "tur": "kart",
+  "sure": 7,
+  "ayet": [
+   159,
+   159
+  ],
+  "kart_metin": "Musa'nın milletinden bir topluluk hakkı gösterirler ve onunla hükmederlerdi",
+  "sahne": "yildiz",
+  "hook": "Hz. Musa'nın milletinden bir topluluk:",
+  "tema": "Hz. Musa",
+  "etiketler": [
+   "hz musa",
+   "hak",
+   "adalet",
+   "a'râf suresi",
+   "tilavet"
+  ],
+  "aciklama": "A'râf Suresi 159. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Musa'nın milletinden bir topluluk hakkı gösterirler ve onunla hükmederlerdi",
+  "seo": {
+   "yt_baslik": "Hz. Musa'nın milletinden bir topluluk | A'râf 159",
+   "ilk_satir": "Hz. Musa'nın milletinden bir topluluk | A'râf 159: Musa'nın milletinden bir topluluk hakkı gösterirler ve onunla hükmederlerd",
+   "aciklama": "A'râf Suresi 159. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hz musa",
+    "hak",
+    "a'râf 159"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 159,
+    "metin": "Musa'nın milletinden bir topluluk hakkı gösterirler ve onunla hükmederlerdi"
+   }
+  ],
+  "ust": "Hz. Musa'nın milletinden bir topluluk:",
+  "not": "AKŞAM 14 Aralık stok kartı (69 harf, meal 75 karakter); yıldız; peygamber kartı"
+ },
+ {
+  "id": "v471",
+  "tur": "kart",
+  "sure": 36,
+  "ayet": [
+   20,
+   20
+  ],
+  "kart_metin": "Ey Milletim! Gönderilen elçilere uyun",
+  "sahne": "yildiz",
+  "hook": "Şehrin öbür ucundan koşan adam dedi ki:",
+  "tema": "Yâsîn kıssası",
+  "etiketler": [
+   "yasin suresi",
+   "kıssa",
+   "elçiler",
+   "yâsîn suresi",
+   "tilavet"
+  ],
+  "aciklama": "Yâsîn Suresi 20. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Ey Milletim! Gönderilen elçilere uyun",
+  "seo": {
+   "yt_baslik": "Şehrin öbür ucundan koşan adam | Yâsîn 20",
+   "ilk_satir": "Şehrin öbür ucundan koşan adam | Yâsîn 20: Ey Milletim! Gönderilen elçilere uyun",
+   "aciklama": "Yâsîn Suresi 20. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "yasin suresi",
+    "kıssa",
+    "yâsîn 20"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 20,
+    "metin": "Ey Milletim! Gönderilen elçilere uyun"
+   }
+  ],
+  "ust": "Şehrin öbür ucundan koşan adam dedi ki:",
+  "not": "AKŞAM 14 Aralık stok kartı (92 harf, meal 37 karakter); yıldız; kıssa sözü (ayetin ilk yarısı ust'te)"
+ },
+ {
+  "id": "v472",
+  "tur": "kart",
+  "sure": 16,
+  "ayet": [
+   123,
+   123
+  ],
+  "kart_metin": "Doğruya yönelen, puta tapanlardan olmayan İbrahim'in dinine uy",
+  "sahne": "yildiz",
+  "hook": "Allah, Peygamberine vahyetti:",
+  "tema": "Hz. İbrahim",
+  "etiketler": [
+   "hz ibrahim",
+   "peygamberimiz",
+   "tevhid",
+   "nahl suresi",
+   "tilavet"
+  ],
+  "aciklama": "Nahl Suresi 123. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Doğruya yönelen, puta tapanlardan olmayan İbrahim'in dinine uy",
+  "seo": {
+   "yt_baslik": "Allah Peygamberine vahyetti | Nahl 123",
+   "ilk_satir": "Allah Peygamberine vahyetti | Nahl 123: Doğruya yönelen, puta tapanlardan olmayan İbrahim'in dinine uy",
+   "aciklama": "Nahl Suresi 123. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hz ibrahim",
+    "peygamberimiz",
+    "nahl 123"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 123,
+    "metin": "Doğruya yönelen, puta tapanlardan olmayan İbrahim'in dinine uy"
+   }
+  ],
+  "ust": "Allah, Peygamberine vahyetti:",
+  "not": "AKŞAM 14 Aralık stok kartı (104 harf, meal 62 karakter); yıldız; peygamber kartı"
+ },
+ {
+  "id": "v473",
+  "tur": "kart",
+  "sure": 68,
+  "ayet": [
+   28,
+   28
+  ],
+  "kart_metin": "Ben size Allah'ı anmanız gerekmez mi, dememiş miydim?",
+  "sahne": "yildiz",
+  "hook": "Bahçe sahiplerinin ortancası dedi ki:",
+  "tema": "bahçe sahipleri",
+  "etiketler": [
+   "kalem suresi",
+   "kıssa",
+   "zikir",
+   "kalem suresi",
+   "tilavet"
+  ],
+  "aciklama": "Kalem Suresi 28. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Ben size Allah'ı anmanız gerekmez mi, dememiş miydim?",
+  "seo": {
+   "yt_baslik": "Bahçe sahiplerinin ortancası dedi ki | Kalem 28",
+   "ilk_satir": "Bahçe sahiplerinin ortancası dedi ki | Kalem 28: Ben size Allah'ı anmanız gerekmez mi, dememiş miydim?",
+   "aciklama": "Kalem Suresi 28. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "kalem suresi",
+    "kıssa",
+    "kalem 28"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 28,
+    "metin": "Ben size Allah'ı anmanız gerekmez mi, dememiş miydim?"
+   }
+  ],
+  "ust": "Bahçe sahiplerinin ortancası dedi ki:",
+  "not": "AKŞAM 14 Aralık stok kartı (60 harf, meal 53 karakter); yıldız; kıssa sözü (17-27. ayetler: bahçe sahipleri)"
+ },
+ {
+  "id": "v474",
+  "tur": "kart",
+  "sure": 51,
+  "ayet": [
+   30,
+   30
+  ],
+  "kart_metin": "Bu böyledir, Rabbin söylemiştir; doğrusu O, Hakim olandır, bilendir",
+  "sahne": "yildiz",
+  "hook": "Hz. İbrahim'in eşine melekler dedi ki:",
+  "tema": "müjde",
+  "etiketler": [
+   "hz ibrahim",
+   "müjde",
+   "evlat",
+   "zâriyât suresi",
+   "tilavet"
+  ],
+  "aciklama": "Zâriyât Suresi 30. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Bu böyledir, Rabbin söylemiştir; doğrusu O, Hakim olandır, bilendir",
+  "seo": {
+   "yt_baslik": "Hz. İbrahim'in eşine melekler dedi ki | Zâriyât 30",
+   "ilk_satir": "Hz. İbrahim'in eşine melekler dedi ki | Zâriyât 30: Bu böyledir, Rabbin söylemiştir; doğrusu O, Hakim olandır, bilendir",
+   "aciklama": "Zâriyât Suresi 30. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hz ibrahim",
+    "müjde",
+    "zâriyât 30"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 30,
+    "metin": "Bu böyledir, Rabbin söylemiştir; doğrusu O, Hakim olandır, bilendir"
+   }
+  ],
+  "ust": "Hz. İbrahim'in eşine melekler dedi ki:",
+  "not": "AKŞAM 14 Aralık stok kartı (68 harf, meal 67 karakter); yıldız; peygamber kıssası (24-29. ayetler: konuklar, eşi); Zâriyât 25 v360'ta"
+ },
+ {
+  "id": "v475",
+  "tur": "kart",
+  "sure": 26,
+  "ayet": [
+   67,
+   68
+  ],
+  "kart_metin": "Bunda şüphesiz ders vardır, ama çoğu inanmamıştır",
+  "sahne": "yildiz",
+  "hook": "Hz. Musa denizi geçtikten sonra:",
+  "tema": "Hz. Musa",
+  "etiketler": [
+   "hz musa",
+   "denizin yarılması",
+   "merhamet",
+   "şuarâ suresi",
+   "tilavet"
+  ],
+  "aciklama": "Şuarâ Suresi 67-68. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "Doğrusu Rabbin, güçlü olandır, merhamet edendir",
+  "seo": {
+   "yt_baslik": "Hz. Musa denizi geçtikten sonra | Şuarâ 67-68",
+   "ilk_satir": "Hz. Musa denizi geçtikten sonra | Şuarâ 67-68: Bunda şüphesiz ders vardır, ama çoğu inanmamıştır",
+   "aciklama": "Şuarâ Suresi 67-68. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "hz musa",
+    "denizin yarılması",
+    "şuarâ 67-68"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 67,
+    "metin": "Bunda şüphesiz ders vardır, ama çoğu inanmamıştır"
+   },
+   {
+    "ayet": 68,
+    "metin": "Doğrusu Rabbin, güçlü olandır, merhamet edendir"
+   }
+  ],
+  "ust": "Hz. Musa denizi geçtikten sonra:",
+  "not": "AKŞAM 14 Aralık stok kartı (108 harf, meal 49 karakter); yıldız; peygamber kıssası (63-66. ayetler); 2 sayfa"
+ },
+ {
+  "id": "v476",
+  "tur": "kart",
+  "sure": 2,
+  "ayet": [
+   115,
+   115
+  ],
+  "kart_metin": "nereye dönerseniz Allah'ın yönü orasıdır. Doğrusu Allah her yeri kaplar ve her şeyi bilir",
+  "sahne": "yildiz",
+  "hook": "Nereye dönersen dön:",
+  "tema": "Allah her yerde",
+  "etiketler": [
+   "allah her yerde",
+   "teselli",
+   "bakara suresi",
+   "bakara suresi",
+   "tilavet"
+  ],
+  "aciklama": "Bakara Suresi 115. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+  "kapanis": "nereye dönerseniz Allah'ın yönü orasıdır. Doğrusu Allah her yeri kaplar ve her şeyi bilir",
+  "seo": {
+   "yt_baslik": "Nereye dönersen dön | Bakara 115",
+   "ilk_satir": "Nereye dönersen dön | Bakara 115: nereye dönerseniz Allah'ın yönü orasıdır. Doğrusu Allah her yeri kaplar ve her şeyi bilir",
+   "aciklama": "Bakara Suresi 115. ayet, Diyanet meali. Tilavet: Ali el-Huzeyfi.",
+   "anahtar": [
+    "allah her yerde",
+    "teselli",
+    "bakara 115"
+   ]
+  },
+  "ses": "tilavet",
+  "sayfalar": [
+   {
+    "ayet": 115,
+    "metin": "nereye dönerseniz Allah'ın yönü orasıdır. Doğrusu Allah her yeri kaplar ve her şeyi bilir"
+   }
+  ],
+  "ust": "Nereye dönersen dön:",
+  "not": "AKŞAM 14 Aralık stok kartı (114 harf, meal 89 karakter); yıldız; deney 10 (Allah + sen) — günde en fazla 1"
  }
 ]
