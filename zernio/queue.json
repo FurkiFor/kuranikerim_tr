@@ -3942,5 +3942,21 @@
   "not": "20:30 tilavet kartı — Fussilet 49 ('Umutsuzluğa düşüyorsan:'), 15,7 sn, yıldız",
   "zernio_id": "6b1fdd893c52fed929616f9d",
   "status": "scheduled"
+ },
+ {
+  "id": "v469",
+  "at": "2026-12-15T19:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "19:00 peygamber sözü kartı — Yûsuf 49 ('Hz. Yusuf dedi ki:'), 12,6 sn, yıldız; SABAH partisi çalışmadığı için AKŞAM planladı"
+ },
+ {
+  "id": "v462",
+  "at": "2026-12-15T20:30:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "20:30 tilavet kartı — Hadîd 6 ('İçini kimseye açamıyorsan:'), 16,3 sn, yıldız"
  }
 ]
