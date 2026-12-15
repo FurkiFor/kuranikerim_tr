@@ -3949,7 +3949,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber sözü kartı — Yûsuf 49 ('Hz. Yusuf dedi ki:'), 12,6 sn, yıldız; SABAH partisi çalışmadığı için AKŞAM planladı"
+  "not": "19:00 peygamber sözü kartı — Yûsuf 49 ('Hz. Yusuf dedi ki:'), 12,6 sn, yıldız; SABAH partisi çalışmadığı için AKŞAM planladı",
+  "zernio_id": "6b212f7ebb5d6e7937c69664",
+  "status": "scheduled"
  },
  {
   "id": "v462",
@@ -3957,6 +3959,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "20:30 tilavet kartı — Hadîd 6 ('İçini kimseye açamıyorsan:'), 16,3 sn, yıldız"
+  "not": "20:30 tilavet kartı — Hadîd 6 ('İçini kimseye açamıyorsan:'), 16,3 sn, yıldız",
+  "zernio_id": "6b212f802ceb45de54677fba",
+  "status": "scheduled"
  }
 ]
