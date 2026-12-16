@@ -2323,12 +2323,16 @@
   "postId": "17923612821550613",
   "accountId": "6ad42eb0a87940951247b3ea",
   "commentId": "18362241778170513",
-  "message": "Tilavet Ali el-Huzeyfi'ye ait 🤍 Allah dinleyenlerden razı olsun."
+  "message": "Tilavet Ali el-Huzeyfi'ye ait 🤍 Allah dinleyenlerden razı olsun.",
+  "sent": true,
+  "replyId": "17909857857356855"
  },
  {
   "postId": "17923612821550613",
   "accountId": "6ad42eb0a87940951247b3ea",
   "commentId": "18123873898996852",
-  "message": "Amin, Rabbim haksızlığa uğrayan herkese yardım etsin 🤲"
+  "message": "Amin, Rabbim haksızlığa uğrayan herkese yardım etsin 🤲",
+  "sent": true,
+  "replyId": "18477423874139796"
  }
 ]
