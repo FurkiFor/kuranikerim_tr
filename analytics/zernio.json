@@ -1,29 +1,29 @@
 {
- "olusturma": "2026-12-17T07:29+04:00",
+ "olusturma": "2026-12-17T13:02+04:00",
  "hesaplar": {
   "instagram": {
    "kullanici": "kuranikerim_tr",
    "takipci": 1063,
    "profil": {
-    "mediaCount": 288,
+    "mediaCount": 292,
     "accountType": "MEDIA_CREATOR",
     "followsCount": 1,
     "instagramScopedId": "17841469935041900"
    },
    "hesap_metrikleri": {
-    "reach": 98565,
-    "views": 175834,
-    "accounts_engaged": 9332,
-    "total_interactions": 14479
+    "reach": 99260,
+    "views": 177209,
+    "accounts_engaged": 9436,
+    "total_interactions": 14628
    },
    "ortalama": {
-    "izlenme": 1748.892,
-    "begeni": 98.252,
-    "kaydetme": 20.704,
-    "paylasim": 8.152,
+    "izlenme": 1749.224,
+    "begeni": 98.276,
+    "kaydetme": 20.712,
+    "paylasim": 8.156,
     "takip": 0.0,
-    "etkilesim_orani": 7.271,
-    "ort_izleme_sn": 7.687,
+    "etkilesim_orani": 7.298,
+    "ort_izleme_sn": 7.662,
     "kalan_2sn": null,
     "kalan_6sn": null,
     "arama_payi": null
@@ -31,17 +31,36 @@
    "gonderi_sayisi": 250,
    "gonderiler": [
     {
+     "id": "v464",
+     "tarih": "2026-12-17T07:03:35.000Z",
+     "ilk_satir": "Tövbe edip düzelenler için | Nûr 5: Şüphesiz Allah bağışlar ve merhamet eder 🤍",
+     "izlenme": 8,
+     "erisim": 0,
+     "begeni": 1,
+     "yorum": 0,
+     "paylasim": 0,
+     "kaydetme": 0,
+     "takip": 0,
+     "etkilesim_orani": 12.5,
+     "ort_izleme_sn": 0.0,
+     "kalan_2sn": null,
+     "kalan_6sn": null,
+     "kalan_10sn": null,
+     "arama_payi": null,
+     "fyp_payi": null
+    },
+    {
      "id": "v466",
      "tarih": "2026-12-16T16:31:48.000Z",
      "ilk_satir": "Rabbine giden yolu arıyorsan | Müzzemmil 19: Dileyen kimse, Rabbine doğru giden bir yol tu",
-     "izlenme": 1422,
-     "erisim": 1166,
-     "begeni": 123,
-     "yorum": 1,
-     "paylasim": 3,
+     "izlenme": 1452,
+     "erisim": 1191,
+     "begeni": 130,
+     "yorum": 2,
+     "paylasim": 4,
      "kaydetme": 17,
      "takip": 0,
-     "etkilesim_orani": 10.13,
+     "etkilesim_orani": 10.54,
      "ort_izleme_sn": 5.0,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -53,15 +72,15 @@
      "id": "v474",
      "tarih": "2026-12-16T15:03:07.000Z",
      "ilk_satir": "Hz. İbrahim'in eşine melekler dedi ki | Zâriyât 30: Bu böyledir, Rabbin söylemiştir; doğru",
-     "izlenme": 56,
-     "erisim": 32,
+     "izlenme": 60,
+     "erisim": 37,
      "begeni": 7,
      "yorum": 0,
      "paylasim": 1,
      "kaydetme": 0,
      "takip": 0,
-     "etkilesim_orani": 14.29,
-     "ort_izleme_sn": 7.0,
+     "etkilesim_orani": 13.33,
+     "ort_izleme_sn": 6.5,
      "kalan_2sn": null,
      "kalan_6sn": null,
      "kalan_10sn": null,
@@ -73,7 +92,7 @@
      "tarih": "2026-12-16T09:03:11.000Z",
      "ilk_satir": "Yolunu kaybettiysen | Yûnus 25: Allah, cennete çağırır ve dilediğini doğru yola eriştirir ",
      "izlenme": 1376,
-     "erisim": 1133,
+     "erisim": 1134,
      "begeni": 132,
      "yorum": 0,
      "paylasim": 2,
@@ -91,8 +110,8 @@
      "id": "v461",
      "tarih": "2026-12-16T07:03:10.000Z",
      "ilk_satir": "Haksızlığa uğratılanlar için | Hac 39: Allah onlara yardım etmeğe elbette Kadir'dir 🤍",
-     "izlenme": 1516,
-     "erisim": 1218,
+     "izlenme": 1518,
+     "erisim": 1220,
      "begeni": 78,
      "yorum": 4,
      "paylasim": 1,
@@ -110,15 +129,15 @@
      "id": "v462",
      "tarih": "2026-12-15T16:32:07.000Z",
      "ilk_satir": "İçini kimseye açamıyorsan | Hadîd 6: Geceyi gündüze katar, gündüzü geceye katar; O kalbler",
-     "izlenme": 1461,
+     "izlenme": 1466,
      "erisim": 1191,
      "begeni": 117,
      "yorum": 0,
      "paylasim": 2,
      "kaydetme": 12,
      "takip": 0,
-     "etkilesim_orani": 8.97,
-     "ort_izleme_sn": 14.2,
+     "etkilesim_orani": 8.94,
+     "ort_izleme_sn": 18.9,
      "kalan_2sn": null,
      "kalan_6sn": null,
      "kalan_10sn": null,
@@ -148,14 +167,14 @@
      "id": "v399",
      "tarih": "2026-12-14T16:32:45.000Z",
      "ilk_satir": "İnsan umutsuzluğa düşünce | Fussilet 49: İnsan, iyilik istemekten usanmaz da, kendisine bi",
-     "izlenme": 1445,
-     "erisim": 1183,
+     "izlenme": 1447,
+     "erisim": 1184,
      "begeni": 162,
      "yorum": 0,
      "paylasim": 15,
-     "kaydetme": 19,
+     "kaydetme": 20,
      "takip": 0,
-     "etkilesim_orani": 13.56,
+     "etkilesim_orani": 13.61,
      "ort_izleme_sn": 6.4,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -167,14 +186,14 @@
      "id": "v449",
      "tarih": "2026-12-14T15:04:21.000Z",
      "ilk_satir": "İman eden sihirbazlar dedi ki | Şuarâ 51: Rabbimizin kusurlarımızı bize bağışlayacağını um",
-     "izlenme": 1367,
+     "izlenme": 1368,
      "erisim": 1136,
      "begeni": 171,
      "yorum": 2,
      "paylasim": 4,
      "kaydetme": 12,
      "takip": 0,
-     "etkilesim_orani": 13.83,
+     "etkilesim_orani": 13.82,
      "ort_izleme_sn": 5.2,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -224,14 +243,14 @@
      "id": "v454",
      "tarih": "2026-12-11T16:32:36.000Z",
      "ilk_satir": "Peygamberimize öğretilen dua | Mü'minûn 93-94: Rabbim! Onların tehdit olundukları şeyi ban",
-     "izlenme": 1535,
+     "izlenme": 1536,
      "erisim": 1193,
      "begeni": 120,
      "yorum": 0,
      "paylasim": 4,
      "kaydetme": 17,
      "takip": 0,
-     "etkilesim_orani": 9.19,
+     "etkilesim_orani": 9.18,
      "ort_izleme_sn": 6.5,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -338,14 +357,14 @@
      "id": "v410",
      "tarih": "2026-12-10T09:05:05.000Z",
      "ilk_satir": "Firavun ailesinden müminin sözü | Mü'min 38: Ey milletim! Bana uyun, sizi doğru yola erişt",
-     "izlenme": 235,
-     "erisim": 194,
+     "izlenme": 236,
+     "erisim": 195,
      "begeni": 19,
      "yorum": 0,
      "paylasim": 1,
      "kaydetme": 3,
      "takip": 0,
-     "etkilesim_orani": 9.79,
+     "etkilesim_orani": 9.75,
      "ort_izleme_sn": 3.8,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -414,14 +433,14 @@
      "id": "v412",
      "tarih": "2026-12-09T09:04:07.000Z",
      "ilk_satir": "Alemlere rahmet | Peygamberimiz | Enbiyâ 107: Biz seni ancak alemlere rahmet olarak gönder",
-     "izlenme": 1413,
-     "erisim": 1134,
+     "izlenme": 1415,
+     "erisim": 1136,
      "begeni": 108,
      "yorum": 0,
      "paylasim": 3,
      "kaydetme": 13,
      "takip": 0,
-     "etkilesim_orani": 8.78,
+     "etkilesim_orani": 8.76,
      "ort_izleme_sn": 4.4,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -585,14 +604,14 @@
      "id": "v424",
      "tarih": "2026-12-07T07:04:02.000Z",
      "ilk_satir": "Sonunda O'na kavuşacaksın | İnşikâk 6: Ey insanoğlu! Sen Rabbine kavuşuncaya kadar çalışıp",
-     "izlenme": 1774,
-     "erisim": 1483,
+     "izlenme": 1775,
+     "erisim": 1484,
      "begeni": 110,
      "yorum": 0,
      "paylasim": 4,
      "kaydetme": 13,
      "takip": 0,
-     "etkilesim_orani": 7.16,
+     "etkilesim_orani": 7.15,
      "ort_izleme_sn": 7.1,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -851,14 +870,14 @@
      "id": "v408",
      "tarih": "2026-12-03T15:26:50.000Z",
      "ilk_satir": "Hz. Nuh'un duasına gelen cevap | Şuarâ 119: Bunun üzerine onu ve beraberinde bulunanları, ",
-     "izlenme": 297,
-     "erisim": 208,
+     "izlenme": 301,
+     "erisim": 210,
      "begeni": 13,
      "yorum": 0,
      "paylasim": 1,
      "kaydetme": 4,
      "takip": 0,
-     "etkilesim_orani": 6.06,
+     "etkilesim_orani": 5.98,
      "ort_izleme_sn": 4.6,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -1421,14 +1440,14 @@
      "id": "v378",
      "tarih": "2026-11-26T06:01:47.000Z",
      "ilk_satir": "Hz. İbrahim'in teslimiyeti | Bakara 131: Rabbi ona: \"Teslim ol\" buyurduğunda, \"Alemlerin R",
-     "izlenme": 261,
-     "erisim": 195,
+     "izlenme": 264,
+     "erisim": 196,
      "begeni": 39,
      "yorum": 1,
      "paylasim": 4,
      "kaydetme": 6,
      "takip": 0,
-     "etkilesim_orani": 19.16,
+     "etkilesim_orani": 18.94,
      "ort_izleme_sn": 6.4,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -1858,14 +1877,14 @@
      "id": "v348",
      "tarih": "2026-11-20T16:31:45.000Z",
      "ilk_satir": "Hz. Meryem'e: Sakın üzülme | Meryem 24: Sakın üzülme, Rabbin içinde bulunanı şerefli kılmı",
-     "izlenme": 2073,
-     "erisim": 1641,
+     "izlenme": 2077,
+     "erisim": 1643,
      "begeni": 206,
      "yorum": 0,
      "paylasim": 11,
      "kaydetme": 16,
      "takip": 0,
-     "etkilesim_orani": 11.24,
+     "etkilesim_orani": 11.22,
      "ort_izleme_sn": 6.4,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -2067,15 +2086,15 @@
      "id": "v320",
      "tarih": "2026-11-18T15:01:22.000Z",
      "ilk_satir": "Hz. Yusuf'un hükümdara sözü | Yûsuf 55: Yusuf: \"Beni memleketin hazinelerine memur et, çün",
-     "izlenme": 2059,
+     "izlenme": 2061,
      "erisim": 1518,
      "begeni": 108,
      "yorum": 0,
      "paylasim": 7,
      "kaydetme": 21,
      "takip": 0,
-     "etkilesim_orani": 6.61,
-     "ort_izleme_sn": 10.8,
+     "etkilesim_orani": 6.6,
+     "ort_izleme_sn": 10.7,
      "kalan_2sn": null,
      "kalan_6sn": null,
      "kalan_10sn": null,
@@ -2998,14 +3017,14 @@
      "id": "v225",
      "tarih": "2026-11-08T14:03:17.000Z",
      "ilk_satir": "Duanın kabulü | Yûnus 89: İkinizin duası kabul olundu. Dürüst hareket edin; bilmeyenlerin ",
-     "izlenme": 1395,
-     "erisim": 953,
-     "begeni": 93,
+     "izlenme": 1398,
+     "erisim": 955,
+     "begeni": 92,
      "yorum": 2,
      "paylasim": 13,
      "kaydetme": 33,
      "takip": 0,
-     "etkilesim_orani": 10.11,
+     "etkilesim_orani": 10.01,
      "ort_izleme_sn": 8.9,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -3055,14 +3074,14 @@
      "id": "v232",
      "tarih": "2026-11-07T16:32:10.000Z",
      "ilk_satir": "Adalet ayeti | Sebe' 26: Rabbimiz sonunda hepimizi toplar, sonra aramızda adaletle hükmede",
-     "izlenme": 1907,
-     "erisim": 1597,
+     "izlenme": 1909,
+     "erisim": 1599,
      "begeni": 97,
      "yorum": 0,
      "paylasim": 4,
      "kaydetme": 25,
      "takip": 0,
-     "etkilesim_orani": 6.61,
+     "etkilesim_orani": 6.6,
      "ort_izleme_sn": 6.2,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -3207,7 +3226,7 @@
      "id": "v129",
      "tarih": "2026-11-06T09:01:55.000Z",
      "ilk_satir": "Hakkı yenmek ayeti | Taha 112: İnanmış olarak, yararlı işler işleyen kimse, haksızlıktan v",
-     "izlenme": 3774,
+     "izlenme": 3775,
      "erisim": 2598,
      "begeni": 178,
      "yorum": 0,
@@ -3549,14 +3568,14 @@
      "id": "v176",
      "tarih": "2026-11-02T09:03:44.000Z",
      "ilk_satir": "Şeytandan korunma ayeti | İsra 65: Doğrusu Benim mümin kullarım üzerinde senin bir hakimiy",
-     "izlenme": 1900,
-     "erisim": 1366,
+     "izlenme": 1903,
+     "erisim": 1368,
      "begeni": 73,
      "yorum": 0,
      "paylasim": 8,
      "kaydetme": 25,
      "takip": 0,
-     "etkilesim_orani": 5.58,
+     "etkilesim_orani": 5.57,
      "ort_izleme_sn": 16.5,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -3625,14 +3644,14 @@
      "id": "v178",
      "tarih": "2026-11-01T14:05:10.000Z",
      "ilk_satir": "Hz. Musa duası | Taha 45: Rabbimiz! Onun bize kötülük etmesinden veya azgınlığının artması",
-     "izlenme": 1704,
-     "erisim": 1384,
+     "izlenme": 1707,
+     "erisim": 1386,
      "begeni": 77,
      "yorum": 0,
      "paylasim": 4,
      "kaydetme": 17,
      "takip": 0,
-     "etkilesim_orani": 5.75,
+     "etkilesim_orani": 5.74,
      "ort_izleme_sn": 6.2,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -3720,7 +3739,7 @@
      "id": "v165",
      "tarih": "2026-10-31T14:04:00.000Z",
      "ilk_satir": "Hz. Lut'un duası | Şuara 169: Rabbim! Beni ve ailemi bunların yapageldiği kötülükten kurta",
-     "izlenme": 5899,
+     "izlenme": 5900,
      "erisim": 4135,
      "begeni": 364,
      "yorum": 8,
@@ -3872,14 +3891,14 @@
      "id": "v137",
      "tarih": "2026-10-29T14:01:39.000Z",
      "ilk_satir": "Haksızlık karşısında dua | Enbiya 112: Rabbim! Aramızda gerçekle hükmet 🤍",
-     "izlenme": 1525,
-     "erisim": 1306,
+     "izlenme": 1527,
+     "erisim": 1308,
      "begeni": 59,
      "yorum": 2,
      "paylasim": 2,
      "kaydetme": 19,
      "takip": 0,
-     "etkilesim_orani": 5.38,
+     "etkilesim_orani": 5.37,
      "ort_izleme_sn": 4.9,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -3891,14 +3910,14 @@
      "id": "v130",
      "tarih": "2026-10-29T09:04:03.000Z",
      "ilk_satir": "Tövbe ayeti | Taha 82: Doğrusu Ben, tevbe edeni, inanıp yararlı iş işleyerek doğru yola gi",
-     "izlenme": 1744,
+     "izlenme": 1747,
      "erisim": 1307,
      "begeni": 84,
      "yorum": 2,
      "paylasim": 5,
      "kaydetme": 15,
      "takip": 0,
-     "etkilesim_orani": 6.08,
+     "etkilesim_orani": 6.07,
      "ort_izleme_sn": 6.8,
      "kalan_2sn": null,
      "kalan_6sn": null,
@@ -3948,12 +3967,12 @@
      "id": "v107",
      "tarih": "2026-10-28T16:31:54.000Z",
      "ilk_satir": "Üzülme ayeti | Neml 70: Onlara üzülme. Hilelerine karşı da sıkılma 🤍",
-     "izlenme": 58793,
+     "izlenme": 58830,
      "erisim": 37913,
      "begeni": 2834,
      "yorum": 123,
      "paylasim": 685,
-     "kaydetme": 1648,
+     "kaydetme": 1650,
      "takip": 0,
      "etkilesim_orani": 9,
      "ort_izleme_sn": 9.4,
@@ -4760,25 +4779,6 @@
      "kalan_10sn": null,
      "arama_payi": null,
      "fyp_payi": null
-    },
-    {
-     "id": "v012",
-     "tarih": "2026-10-18T19:02:43.000Z",
-     "ilk_satir": "Başına gelenleri anlamlandıramıyorsan 🤍",
-     "izlenme": 42,
-     "erisim": 32,
-     "begeni": 1,
-     "yorum": 0,
-     "paylasim": 0,
-     "kaydetme": 1,
-     "takip": 0,
-     "etkilesim_orani": 4.76,
-     "ort_izleme_sn": 10.3,
-     "kalan_2sn": null,
-     "kalan_6sn": null,
-     "kalan_10sn": null,
-     "arama_payi": null,
-     "fyp_payi": null
     }
    ],
    "saat_analizi": {
@@ -4788,8 +4788,8 @@
      "ort_kalan_2sn": null
     },
     "11": {
-     "gonderi": 14,
-     "ort_izlenme": 1791,
+     "gonderi": 15,
+     "ort_izlenme": 1672,
      "ort_kalan_2sn": null
     },
     "12": {
@@ -4819,12 +4819,12 @@
     },
     "19": {
      "gonderi": 29,
-     "ort_izlenme": 1479,
+     "ort_izlenme": 1480,
      "ort_kalan_2sn": null
     },
     "20": {
      "gonderi": 52,
-     "ort_izlenme": 2591,
+     "ort_izlenme": 2593,
      "ort_kalan_2sn": null
     },
     "21": {
@@ -4838,8 +4838,8 @@
      "ort_kalan_2sn": null
     },
     "23": {
-     "gonderi": 12,
-     "ort_izlenme": 1230,
+     "gonderi": 11,
+     "ort_izlenme": 1338,
      "ort_kalan_2sn": null
     }
    },
@@ -4849,7 +4849,7 @@
       {
        "day_of_week": 2,
        "hour": 16,
-       "avg_engagement": 876.2857142857143,
+       "avg_engagement": 877.8571428571429,
        "post_count": 7
       },
       {
@@ -4875,12 +4875,6 @@
        "hour": 15,
        "avg_engagement": 150.4,
        "post_count": 5
-      },
-      {
-       "day_of_week": 3,
-       "hour": 7,
-       "avg_engagement": 149,
-       "post_count": 2
       },
       {
        "day_of_week": 0,
@@ -4915,7 +4909,7 @@
       {
        "day_of_week": 0,
        "hour": 16,
-       "avg_engagement": 127.55555555555556,
+       "avg_engagement": 127.66666666666667,
        "post_count": 9
       },
       {
@@ -5028,6 +5022,12 @@
       },
       {
        "day_of_week": 3,
+       "hour": 7,
+       "avg_engagement": 99.66666666666667,
+       "post_count": 3
+      },
+      {
+       "day_of_week": 3,
        "hour": 9,
        "avg_engagement": 98.71428571428571,
        "post_count": 7
@@ -5083,7 +5083,7 @@
       {
        "day_of_week": 6,
        "hour": 14,
-       "avg_engagement": 86.25,
+       "avg_engagement": 86,
        "post_count": 4
       },
       {
@@ -5129,16 +5129,16 @@
        "post_count": 4
       },
       {
-       "day_of_week": 4,
-       "hour": 14,
-       "avg_engagement": 71.5,
-       "post_count": 4
-      },
-      {
        "day_of_week": 0,
        "hour": 19,
        "avg_engagement": 71.5,
        "post_count": 2
+      },
+      {
+       "day_of_week": 4,
+       "hour": 14,
+       "avg_engagement": 71.5,
+       "post_count": 4
       },
       {
        "day_of_week": 1,
@@ -5249,22 +5249,22 @@
       },
       {
        "platform": "instagram",
-       "posts_per_week": 10,
-       "avg_engagement_rate": 10.869729246650119,
-       "avg_engagement": 135.5,
+       "posts_per_week": 11,
+       "avg_engagement_rate": 10.968788640387025,
+       "avg_engagement": 124.18181818181819,
        "weeks_count": 1
       },
       {
        "platform": "instagram",
        "posts_per_week": 20,
-       "avg_engagement_rate": 8.459595670800924,
+       "avg_engagement_rate": 8.456401243113756,
        "avg_engagement": 115.7,
        "weeks_count": 1
       },
       {
        "platform": "instagram",
        "posts_per_week": 28,
-       "avg_engagement_rate": 7.812811609242403,
+       "avg_engagement_rate": 7.807486005695353,
        "avg_engagement": 122.80357142857143,
        "weeks_count": 2
       },
@@ -5278,21 +5278,21 @@
       {
        "platform": "instagram",
        "posts_per_week": 31,
-       "avg_engagement_rate": 7.218161960783468,
-       "avg_engagement": 98.29032258064517,
+       "avg_engagement_rate": 7.2145862479469605,
+       "avg_engagement": 98.25806451612904,
        "weeks_count": 1
       },
       {
        "platform": "instagram",
        "posts_per_week": 33,
-       "avg_engagement_rate": 7.1068636777584,
-       "avg_engagement": 316.3333333333333,
+       "avg_engagement_rate": 7.105907600785908,
+       "avg_engagement": 316.3939393939394,
        "weeks_count": 1
       },
       {
        "platform": "instagram",
        "posts_per_week": 35,
-       "avg_engagement_rate": 6.969399903696479,
+       "avg_engagement_rate": 6.968999106892417,
        "avg_engagement": 91.62857142857143,
        "weeks_count": 2
       }
@@ -5303,44 +5303,44 @@
       {
        "bucket_order": 0,
        "bucket_label": "0-6h",
-       "avg_pct_of_final": 66.17887824348662,
-       "post_count": 251
+       "avg_pct_of_final": 66.28946371858342,
+       "post_count": 252
       },
       {
        "bucket_order": 1,
        "bucket_label": "6-12h",
-       "avg_pct_of_final": 77.42839287950298,
+       "avg_pct_of_final": 77.40560687807104,
        "post_count": 251
       },
       {
        "bucket_order": 2,
        "bucket_label": "12-24h",
-       "avg_pct_of_final": 84.19402345684104,
-       "post_count": 249
+       "avg_pct_of_final": 84.31795409222758,
+       "post_count": 251
       },
       {
        "bucket_order": 3,
        "bucket_label": "1-2d",
-       "avg_pct_of_final": 88.86049141519501,
-       "post_count": 247
+       "avg_pct_of_final": 88.90332844006859,
+       "post_count": 248
       },
       {
        "bucket_order": 4,
        "bucket_label": "2-7d",
-       "avg_pct_of_final": 95.31406539693373,
+       "avg_pct_of_final": 95.31398246572489,
        "post_count": 245
       },
       {
        "bucket_order": 5,
        "bucket_label": "7-30d",
-       "avg_pct_of_final": 99.67606554673188,
-       "post_count": 229
+       "avg_pct_of_final": 99.67871609404651,
+       "post_count": 231
       },
       {
        "bucket_order": 6,
        "bucket_label": "30d+",
-       "avg_pct_of_final": 99.70292461490479,
-       "post_count": 127
+       "avg_pct_of_final": 99.70437924052608,
+       "post_count": 129
       }
      ]
     }
@@ -5348,18 +5348,18 @@
   },
   "tiktok": {
    "kullanici": "kuranikerim_tr",
-   "takipci": 1891,
+   "takipci": 1892,
    "profil": {
-    "likesCount": 14345,
+    "likesCount": 14371,
     "videoCount": 219,
     "followingCount": 2,
     "isBusinessAccount": false
    },
    "hesap_metrikleri": {
     "follower_count": 1892,
-    "likes_count": 14368,
+    "likes_count": 14371,
     "video_count": 219,
-    "followers_gained": 48,
+    "followers_gained": 49,
     "followers_lost": 2
    },
    "ortalama": {
@@ -8960,16 +8960,16 @@
        "post_count": 1
       },
       {
-       "day_of_week": 3,
-       "hour": 16,
-       "avg_engagement": 33,
-       "post_count": 5
-      },
-      {
        "day_of_week": 0,
        "hour": 8,
        "avg_engagement": 33,
        "post_count": 1
+      },
+      {
+       "day_of_week": 3,
+       "hour": 16,
+       "avg_engagement": 33,
+       "post_count": 5
       },
       {
        "day_of_week": 2,
@@ -9056,16 +9056,16 @@
        "post_count": 2
       },
       {
-       "day_of_week": 6,
-       "hour": 6,
-       "avg_engagement": 22,
-       "post_count": 5
-      },
-      {
        "day_of_week": 3,
        "hour": 6,
        "avg_engagement": 22,
        "post_count": 6
+      },
+      {
+       "day_of_week": 6,
+       "hour": 6,
+       "avg_engagement": 22,
+       "post_count": 5
       },
       {
        "day_of_week": 6,
@@ -9117,15 +9117,15 @@
       },
       {
        "day_of_week": 2,
-       "hour": 17,
-       "avg_engagement": 19,
-       "post_count": 1
-      },
-      {
-       "day_of_week": 2,
        "hour": 14,
        "avg_engagement": 19,
        "post_count": 4
+      },
+      {
+       "day_of_week": 2,
+       "hour": 17,
+       "avg_engagement": 19,
+       "post_count": 1
       },
       {
        "day_of_week": 3,
@@ -9176,16 +9176,16 @@
        "post_count": 1
       },
       {
-       "day_of_week": 1,
-       "hour": 11,
-       "avg_engagement": 14,
-       "post_count": 1
-      },
-      {
        "day_of_week": 3,
        "hour": 9,
        "avg_engagement": 14,
        "post_count": 3
+      },
+      {
+       "day_of_week": 1,
+       "hour": 11,
+       "avg_engagement": 14,
+       "post_count": 1
       },
       {
        "day_of_week": 2,
@@ -9227,7 +9227,7 @@
       {
        "platform": "tiktok",
        "posts_per_week": 11,
-       "avg_engagement_rate": 13.273839814466108,
+       "avg_engagement_rate": 13.273839814466111,
        "avg_engagement": 23.09090909090909,
        "weeks_count": 1
       },
@@ -9241,21 +9241,21 @@
       {
        "platform": "tiktok",
        "posts_per_week": 30,
-       "avg_engagement_rate": 10.180318801506058,
+       "avg_engagement_rate": 10.180318801506056,
        "avg_engagement": 23.733333333333334,
        "weeks_count": 1
       },
       {
        "platform": "tiktok",
        "posts_per_week": 32,
-       "avg_engagement_rate": 11.661962137004338,
+       "avg_engagement_rate": 11.661962137004334,
        "avg_engagement": 28.28125,
        "weeks_count": 1
       },
       {
        "platform": "tiktok",
        "posts_per_week": 33,
-       "avg_engagement_rate": 13.412308718061421,
+       "avg_engagement_rate": 13.41230871806142,
        "avg_engagement": 27.848484848484848,
        "weeks_count": 1
       },
@@ -9273,7 +9273,7 @@
       {
        "bucket_order": 0,
        "bucket_label": "0-6h",
-       "avg_pct_of_final": 59.699806025480605,
+       "avg_pct_of_final": 59.69980602548062,
        "post_count": 161
       },
       {
@@ -9291,7 +9291,7 @@
       {
        "bucket_order": 3,
        "bucket_label": "1-2d",
-       "avg_pct_of_final": 93.74182126137245,
+       "avg_pct_of_final": 93.74182126137246,
        "post_count": 164
       },
       {
@@ -9303,7 +9303,7 @@
       {
        "bucket_order": 5,
        "bucket_label": "7-30d",
-       "avg_pct_of_final": 98.23689124145568,
+       "avg_pct_of_final": 98.23689124145567,
        "post_count": 159
       },
       {

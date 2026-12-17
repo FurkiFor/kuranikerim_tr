@@ -1,17 +1,17 @@
-# Zernio özeti — 2026-12-17T07:29+04:00
+# Zernio özeti — 2026-12-17T13:02+04:00
 
 ## instagram @kuranikerim_tr — 1063 takipçi, 250 gönderi (son 90 gün)
 - Takipçi değişimi (kayıtlı ilk gün → bugün): 9 → 1063 (+1054, 60 gün)
-- Ortalama: 1748.892 izlenme, 98.252 beğeni, 20.704 kaydetme, 8.152 paylaşım, 0.0 takip/video, ort. izleme 7.687 sn
-- Saat (Dubai) → ort. izlenme [gönderi]: 10:00 → 1706 [39], 11:00 → 1791 [14], 12:00 → 52 [2], 13:00 → 1568 [53], 15:00 → 68 [1], 16:00 → 1203 [18], 18:00 → 1829 [26], 19:00 → 1479 [29], 20:00 → 2591 [52], 21:00 → 61 [2], 22:00 → 298 [2], 23:00 → 1230 [12]
+- Ortalama: 1749.224 izlenme, 98.276 beğeni, 20.712 kaydetme, 8.156 paylaşım, 0.0 takip/video, ort. izleme 7.662 sn
+- Saat (Dubai) → ort. izlenme [gönderi]: 10:00 → 1706 [39], 11:00 → 1672 [15], 12:00 → 52 [2], 13:00 → 1568 [53], 15:00 → 68 [1], 16:00 → 1203 [18], 18:00 → 1829 [26], 19:00 → 1480 [29], 20:00 → 2593 [52], 21:00 → 61 [2], 22:00 → 298 [2], 23:00 → 1338 [11]
 
 | id | tarih | izl. | beğ. | kay. | paylş | 2sn | ilk satır |
 |---|---|---|---|---|---|---|---|
-| v107 | 2026-10-28 | 58793 | 2834 | 1648 | 685 |  | Üzülme ayeti | Neml 70: Onlara üzülme. Hilelerine  |
+| v107 | 2026-10-28 | 58830 | 2834 | 1650 | 685 |  | Üzülme ayeti | Neml 70: Onlara üzülme. Hilelerine  |
 | v125 | 2026-10-30 | 10053 | 665 | 212 | 94 |  | Allah yeter ayeti | Nisa 45: Allah, düşmanlarınızı |
-| v165 | 2026-10-31 | 5899 | 364 | 139 | 82 |  | Hz. Lut'un duası | Şuara 169: Rabbim! Beni ve aile |
+| v165 | 2026-10-31 | 5900 | 364 | 139 | 82 |  | Hz. Lut'un duası | Şuara 169: Rabbim! Beni ve aile |
 | v214 | 2026-11-04 | 4252 | 232 | 89 | 28 |  | Dua | Mü'minûn 39-40: Rabbim! Beni yalancı saymala |
-| v129 | 2026-11-06 | 3774 | 178 | 75 | 19 |  | Hakkı yenmek ayeti | Taha 112: İnanmış olarak, yar |
+| v129 | 2026-11-06 | 3775 | 178 | 75 | 19 |  | Hakkı yenmek ayeti | Taha 112: İnanmış olarak, yar |
 | v168 | 2026-11-01 | 3652 | 176 | 53 | 11 |  | Söz ayeti | Yasin 76: Bunların sözü seni üzmesin.  |
 | v092 | 2026-10-26 | 3376 | 167 | 74 | 21 |  | Kötülükten korunma duası | Ankebut 30: Rabbim! Boz |
 | v228 | 2026-11-09 | 3269 | 205 | 35 | 12 |  | Hz. İbrahim'in sözü | Meryem 47: Senin için Rabbim |
@@ -20,8 +20,8 @@
 | v134 | 2026-10-31 | 2734 | 119 | 40 | 21 |  | Vesvese ayeti | Nahl 99: Doğrusu şeytanın, inananl |
 | v047 | 2026-10-26 | 2565 | 213 | 22 | 5 |  | Herkes seni bıraktı sanıyorsan — Rabbin seni ne bı |
 
-## tiktok @kuranikerim_tr — 1891 takipçi, 181 gönderi (son 90 gün)
-- Takipçi değişimi (kayıtlı ilk gün → bugün): 1660 → 1891 (+231, 60 gün)
+## tiktok @kuranikerim_tr — 1892 takipçi, 181 gönderi (son 90 gün)
+- Takipçi değişimi (kayıtlı ilk gün → bugün): 1660 → 1892 (+232, 60 gün)
 - Ortalama: 412.105 izlenme, 44.619 beğeni, 12.586 kaydetme, 2.602 paylaşım, 1.707 takip/video, ort. izleme 5.222 sn
 - 2. saniyede kalan izleyici: %44 · 6. saniyede: %18 · aramadan gelen pay: %14
 - Saat (Dubai) → ort. izlenme [gönderi]: 03:00 → 192 [3], 05:00 → 182 [1], 10:00 → 224 [38], 12:00 → 293 [5], 13:00 → 176 [27], 15:00 → 170 [3], 18:00 → 224 [35], 19:00 → 186 [1], 20:00 → 219 [30], 21:00 → 5583 [6], 22:00 → 203 [1], 23:00 → 332 [31]
