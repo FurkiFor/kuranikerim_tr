@@ -4009,7 +4009,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı (deney 15) — Nûr 5 ('Tövbe edip düzelenler için:'), 12,1 sn, yıldız"
+  "not": "11:00 tilavet kartı (deney 15) — Nûr 5 ('Tövbe edip düzelenler için:'), 12,1 sn, yıldız",
+  "zernio_id": "6b235ef3b73b7440fe61764f",
+  "status": "scheduled"
  },
  {
   "id": "v472",
@@ -4017,7 +4019,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — Nahl 123 ('Allah, Peygamberine vahyetti:'), 14,6 sn, yıldız"
+  "not": "13:00 tilavet kartı — Nahl 123 ('Allah, Peygamberine vahyetti:'), 14,6 sn, yıldız",
+  "zernio_id": "6b235ef52c352494fbc517a6",
+  "status": "scheduled"
  },
  {
   "id": "v471",
@@ -4025,6 +4029,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber kıssası kartı — Yâsîn 20 ('Koşarak gelen adam dedi ki:'), 12,4 sn, yıldız"
+  "not": "19:00 peygamber kıssası kartı — Yâsîn 20 ('Koşarak gelen adam dedi ki:'), 12,4 sn, yıldız",
+  "zernio_id": "6b235ef65f1772587126fa77",
+  "status": "scheduled"
  }
 ]
