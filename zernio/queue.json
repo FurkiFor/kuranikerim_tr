@@ -4002,5 +4002,29 @@
   "not": "20:30 tilavet kartı — Müzzemmil 19 ('Rabbine giden yolu arıyorsan:'), 12,6 sn, yıldız",
   "zernio_id": "6b2280f8cd6a2e134b653d12",
   "status": "scheduled"
+ },
+ {
+  "id": "v464",
+  "at": "2026-12-17T11:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "11:00 tilavet kartı (deney 15) — Nûr 5 ('Tövbe edip düzelenler için:'), 12,1 sn, yıldız"
+ },
+ {
+  "id": "v472",
+  "at": "2026-12-17T13:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "13:00 tilavet kartı — Nahl 123 ('Allah, Peygamberine vahyetti:'), 14,6 sn, yıldız"
+ },
+ {
+  "id": "v471",
+  "at": "2026-12-17T19:00:00+04:00",
+  "platforms": [
+   "instagram"
+  ],
+  "not": "19:00 peygamber kıssası kartı — Yâsîn 20 ('Koşarak gelen adam dedi ki:'), 12,4 sn, yıldız"
  }
 ]
