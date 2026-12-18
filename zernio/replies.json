@@ -2355,12 +2355,16 @@
   "postId": "17920810065500338",
   "accountId": "6ad42eb0a87940951247b3ea",
   "commentId": "17918590089285086",
-  "message": "Sadakallahül azîm 🤲 Rabbim ayetlerinden kalbine huzur versin 🤍"
+  "message": "Sadakallahül azîm 🤲 Rabbim ayetlerinden kalbine huzur versin 🤍",
+  "sent": true,
+  "replyId": "18135724312850394"
  },
  {
   "postId": "7717389286340939016",
   "accountId": "6ad42f22301325504552e868",
   "commentId": "7719977039201567506",
-  "message": "Kalbine sağlık 🤍 Rabbim gönlünü ferah eylesin."
+  "message": "Kalbine sağlık 🤍 Rabbim gönlünü ferah eylesin.",
+  "sent": true,
+  "replyId": "7720472611621733128"
  }
 ]

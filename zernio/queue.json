@@ -4049,7 +4049,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "11:00 tilavet kartı (deney 15) — Âl-i İmrân 107 ('Yüzü ak olanlar için:'), 10,7 sn, yıldız"
+  "not": "11:00 tilavet kartı (deney 15) — Âl-i İmrân 107 ('Yüzü ak olanlar için:'), 10,7 sn, yıldız",
+  "zernio_id": "6b24abfa878f4a08bf7da8bf",
+  "status": "scheduled"
  },
  {
   "id": "v478",
@@ -4057,7 +4059,9 @@
   "platforms": [
    "instagram"
   ],
-  "not": "13:00 tilavet kartı — Hicr 21 ('Bir şeyi bekliyorsan:'; vidIQ bekleme teması), 16,3 sn, yıldız"
+  "not": "13:00 tilavet kartı — Hicr 21 ('Bir şeyi bekliyorsan:'; vidIQ bekleme teması), 16,3 sn, yıldız",
+  "zernio_id": "6b24abfba50bd87d910dd602",
+  "status": "scheduled"
  },
  {
   "id": "v489",
@@ -4065,6 +4069,8 @@
   "platforms": [
    "instagram"
   ],
-  "not": "19:00 peygamber kıssası kartı — Kehf 72 ('Hz. Musa sabredemeyince:'), 7,9 sn, yıldız"
+  "not": "19:00 peygamber kıssası kartı — Kehf 72 ('Hz. Musa sabredemeyince:'), 7,9 sn, yıldız",
+  "zernio_id": "6b24abfc878f4a08bf7da8ca",
+  "status": "scheduled"
  }
 ]
