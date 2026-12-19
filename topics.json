@@ -20484,7 +20484,7 @@
   "hook": "Gelecek kaygın varsa:",
   "tema": "gelecek kaygısı",
   "etiketler": [
-   "kaygı",
+   "kaygı", "endişe",
    "gelecek",
    "tevekkül",
    "tâhâ suresi",
@@ -20499,7 +20499,8 @@
    "anahtar": [
     "kaygı",
     "gelecek",
-    "tâhâ 110"
+    "endişe",
+      "tâhâ 110"
    ]
   },
   "ses": "tilavet",
