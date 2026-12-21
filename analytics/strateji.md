@@ -753,3 +753,23 @@ Bulgular → kararlar:
 Planlanan (SABAH 14 Aralık): IG **11:00 v457** Şûrâ 39 "Haksızlığa uğrayan müminler:" (deney 15; 11,1 sn) · **13:00 v396** İsrâ 87 "Allah, Peygamberine buyurdu:" · **19:00 v449** Şuarâ 51 "İman eden sihirbazlar dedi ki:" (16,7 sn) — normal Reel, yıldız. YouTube ve TikTok boş (ses yok, tekrar adayı yok).
 
 Planlanan (AKŞAM 14 Aralık): IG **20:30 v399** Fussilet 49 "Umutsuzluğa düşüyorsan:" (15,7 sn, yıldız) — normal Reel. YouTube ve TikTok 20:30/23:30 boş (ElevenLabs kotası bitik — v444 hook 54 kredi reddedildi; tekrar adayı yok). Yeni kart stoku v462–v476.
+
+### Haftalık güncelleme — 21 Aralık 2026 (Pazartesi, SABAH)
+Kaynak: yalnız vidIQ `ig_profile_reels` (@kuranikerim_tr, herkese açık, 03:20 UTC). **Zernio stats yok** (GitHub Actions 19 Aralık'tan beri kilitli — 21 Aralık 03:15 UTC `stats` dispatch'i 50719856792: "The job was not started because your account is locked due to a billing issue"; ozet.md 18 Aralık'ta kaldı: IG 1.065, TikTok 1.892). **Kervly yok** (bağlayıcı 17 Aralık'tan beri kopuk; 9. parti) → YouTube verisi yok. ElevenLabs kotası 9 Aralık'tan beri bitik (son deneme 19 Aralık "workspace is out of credits").
+
+**Instagram (16–18 Aralık, 12 kart, hepsi yıldız, normal Reel; 15 Aralık SABAH partisi çalışmadı, 19 Aralık'tan beri hiç kart gitmedi):** <300 kalan **1/12**; medyan ≈1.450 (ayakta kalanlar 1,3–1,9 B; önceki hafta medyan 1.561).
+| Slot | Kart | <300 | Çöken | Ayakta kalanlar |
+|---|---|---|---|---|
+| 11:00 | 3 (v461, v464, v485) | 0 | — | 1,4–1,6 B |
+| 13:00 | 3 (v463, v472, v478) | 0 | — | 1,3–1,4 B |
+| 19:00 | 3 (v474, v471, v489) | 1 | v474 Zâriyât 30 "Hz. İbrahim'in eşine melekler dedi ki" 76 | 1,3–1,9 B |
+| 20:30 | 3 (v466, v428, v477) | 0 | — | 1,5–1,6 B |
+Kart/anlatımlı ayrımı: bu hafta IG'ye yalnız kart gitti (23 Ekim kararı aynen). Deney 15 ("…için:") 11:00'te 3 kart 1,4–1,6 B (önceki hafta 1.749 / 1.836) → sürer. En iyi kart v489 Kehf 72 "Hz. Musa sabredemeyince" (7,9 sn) 1,9 B — kısa peygamber kartları yine iyi.
+
+Bulgular → kararlar:
+1. **IG düzeni aynen** (11:00, 13:00, 19:00, 20:30); hiçbir slot 7'de 3 eşiğine yaklaşmadı (veri 3 gün).
+2. **Asıl sorun dağıtım değil yayın:** 19–21 Aralık 3 gün boyunca hiç gönderi yok (Actions kilidi) → IG/TikTok/YouTube üçü de durdu. Kilit açılmadan karar değiştirilmez.
+3. **Furkan'a:** GitHub faturalama kilidi (github.com → Settings → Billing), Kervly bağlantısı (claude.ai bağlayıcıları) ve ElevenLabs kotası — üçü çözülmeden hesaplar büyüyemez.
+4. vidIQ keyword "sabır ayeti" (TR): tohum <750/ay; "sabır" 104.500/ay (TR %95), "ayet" 144.579/ay, "dini shorts" 3.767/ay → sabır kartlarında başlık/anahtar "Sabır" kelimesiyle başlasın.
+
+Planlanan (SABAH 21 Aralık): **hiçbiri** — Actions kilitli; IG 11:00 v486 / 13:00 v481 / 19:00 v475 bekliyor, queue.json'a geçmiş saatli kayıt eklenmedi. YouTube/TikTok boş.
