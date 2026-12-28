@@ -773,3 +773,7 @@ Bulgular → kararlar:
 4. vidIQ keyword "sabır ayeti" (TR): tohum <750/ay; "sabır" 104.500/ay (TR %95), "ayet" 144.579/ay, "dini shorts" 3.767/ay → sabır kartlarında başlık/anahtar "Sabır" kelimesiyle başlasın.
 
 Planlanan (SABAH 21 Aralık): **hiçbiri** — Actions kilitli; IG 11:00 v486 / 13:00 v481 / 19:00 v475 bekliyor, queue.json'a geçmiş saatli kayıt eklenmedi. YouTube/TikTok boş.
+
+### Haftalık güncelleme — 28 Aralık 2026 (Pazartesi, SABAH)
+Veri yok: GitHub Actions 19 Aralık'tan beri faturalama kilidinde (28 Aralık 03:15 UTC `stats` dispatch'i 52215462060 başlamadı) → 19–28 Aralık arasında Instagram, TikTok ve YouTube'a **hiç gönderi gitmedi**, Zernio stats 18 Aralık'ta kaldı (IG 1.065, TikTok 1.892). Kervly bağlayıcısı 17 Aralık'tan beri kopuk → YouTube verisi yok. vidIQ bakiyesi 35 (14 Ocak'ta yenilenir) → IG profil taraması yapılmadı.
+Kararlar: düzen aynen (IG 11:00, 13:00, 19:00, 20:30 kart; YouTube/TikTok Türkçe sesli). Kilit açılınca ilk iş bekleyen kartlar (v486, v481, v475, v479) ve ozet.md'nin yenilenmesi; 10 günlük duraklamanın IG dağıtımına etkisi ilk haftada ayrıca ölçülür.
