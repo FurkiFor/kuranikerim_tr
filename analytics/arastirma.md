@@ -254,3 +254,4 @@ Kullanılmayacak viral kalıplar: "anında etkisini gösteren dua", hafızadan h
 - 27 Aralık 2026 AKŞAM (Paz): **bakiye düşük (35 < 40) → vidIQ araması yapılmadı** (14 Ocak'ta yenilenir).
 - 28 Aralık 2026 SABAH (Pzt): **bakiye düşük (35 < 40) → vidIQ araması yapılmadı** (14 Ocak'ta yenilenir).
 - 28 Aralık 2026 AKŞAM (Pzt): **bakiye düşük (35 < 40) → vidIQ araması yapılmadı** (14 Ocak'ta yenilenir).
+- 29 Aralık 2026 SABAH (Sal): **bakiye düşük (35 < 40) → vidIQ araması yapılmadı** (14 Ocak'ta yenilenir).
